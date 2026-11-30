@@ -1,0 +1,2121 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Add ${link} to ${server}": {
+      "comment": "07-36 device rerun (copywriter, intent.add.summary). The sentence the Shortcuts editor shows for the Add Download action; its parameters are written ${name}, and the one-time password and any parameter left out of it sit under Show More. The key is the sentence in the intent's parameterSummary, as App Intents require. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Add ${link} to ${server}" } },
+        "de": { "stringUnit": { "state": "translated", "value": "${link} zu ${server} hinzufügen" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Añadir ${link} a ${server}" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Ajouter ${link} à ${server}" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Aggiungi ${link} a ${server}" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "${link} を ${server} に追加" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Добавить ${link} в ${server}" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "将 ${link} 添加到 ${server}" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "將 ${link} 新增到 ${server}" } }
+      }
+    },
+    "Check the status of ${task}": {
+      "comment": "07-36 device round 11 (copywriter, intent.check_status.summary). The sentence the Shortcuts editor shows for the Check Download Status action; its parameters are written ${name}, and the name sits under Show More; the three narrow-word parameters are left out of the summary and show nowhere. The key is the sentence in the intent's parameterSummary, as App Intents require. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Check the status of ${task}" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Status von ${task} prüfen" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Consultar el estado de ${task}" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Vérifier l’état de ${task}" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Controlla lo stato di ${task}" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "${task} の状態を確認" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Проверить статус загрузки ${task}" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "查看 ${task} 的状态" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "檢查 ${task} 的狀態" } }
+      }
+    },
+    "Monitor ${task}": {
+      "comment": "07-36 device round 11 (copywriter, intent.monitor.summary). The sentence the Shortcuts editor shows for the Monitor Download action; its parameters are written ${name}, and the name sits under Show More; the three narrow-word parameters are left out of the summary and show nowhere. The key is the sentence in the intent's parameterSummary, as App Intents require. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Monitor ${task}" } },
+        "de": { "stringUnit": { "state": "translated", "value": "${task} überwachen" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Supervisar ${task}" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Surveiller ${task}" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Monitora ${task}" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "${task} を監視" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Следить за загрузкой ${task}" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "监控 ${task}" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "監控 ${task}" } }
+      }
+    },
+    "Open ${target}": {
+      "comment": "07-36 device round 11 (copywriter, intent.open.summary). The sentence the Shortcuts editor shows for the Open Download action; its parameters are written ${target} (the action's parameter is named target, so the key says so; the copywriter's sentence names it ${task}) and ${name}, which sits under Show More; the three narrow-word parameters are left out of the summary and show nowhere. The key is the sentence in the intent's parameterSummary, as App Intents require. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Open ${target}" } },
+        "de": { "stringUnit": { "state": "translated", "value": "${target} öffnen" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Abrir ${target}" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Ouvrir ${target}" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Apri ${target}" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "${target} を開く" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Открыть ${target}" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "打开 ${target}" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "打開 ${target}" } }
+      }
+    },
+    "Pause ${task}": {
+      "comment": "07-36 device rerun (copywriter, intent.pause.summary). The sentence the Shortcuts editor shows for the Pause Download action; its parameters are written ${name}, and the one-time password and any parameter left out of it sit under Show More. The key is the sentence in the intent's parameterSummary, as App Intents require. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Pause ${task}" } },
+        "de": { "stringUnit": { "state": "translated", "value": "${task} pausieren" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Pausar ${task}" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Mettre en pause ${task}" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Sospendi ${task}" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "${task} を一時停止" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Приостановить ${task}" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "暂停 ${task}" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "暫停 ${task}" } }
+      }
+    },
+    "Pause everything on ${server}": {
+      "comment": "07-36 device rerun (copywriter, intent.pause_all.summary). The sentence the Shortcuts editor shows for the Pause Everything on a Server action; its parameters are written ${name}, and the one-time password and any parameter left out of it sit under Show More. The key is the sentence in the intent's parameterSummary, as App Intents require. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Pause everything on ${server}" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Alles auf ${server} pausieren" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Pausar todo en ${server}" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Tout mettre en pause sur ${server}" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Sospendi tutto su ${server}" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "${server} 上のすべてを一時停止" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Приостановить все на ${server}" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "暂停 ${server} 上的所有下载" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "暫停 ${server} 上的所有下載" } }
+      }
+    },
+    "Resume ${task}": {
+      "comment": "07-36 device rerun (copywriter, intent.resume.summary). The sentence the Shortcuts editor shows for the Resume Download action; its parameters are written ${name}, and the one-time password and any parameter left out of it sit under Show More. The key is the sentence in the intent's parameterSummary, as App Intents require. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Resume ${task}" } },
+        "de": { "stringUnit": { "state": "translated", "value": "${task} fortsetzen" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Reanudar ${task}" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Reprendre ${task}" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Riprendi ${task}" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "${task} を再開" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Возобновить ${task}" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "继续 ${task}" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "繼續 ${task}" } }
+      }
+    },
+    "app_menu_title.about_app": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@について"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "О %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关于 %@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "關於 %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Über %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acerca de %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À propos de %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informazioni su %@"
+          }
+        }
+      }
+    },
+    "intent.action.failure": {
+      "comment": "Siri (spoken and shown): the server refused a pause or resume, or did not answer: server name (07-31 deviation, not in the Strings table). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "%@ konnte das nicht ausführen. BitRemote öffnen, um den Grund zu sehen?" } },
+        "en": { "stringUnit": { "state": "translated", "value": "%@ couldn't do that. Open BitRemote to see why?" } },
+        "es": { "stringUnit": { "state": "translated", "value": "%@ no pudo hacerlo. ¿Abrir BitRemote para ver el motivo?" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "%@ n’a pas pu effectuer cette action. Ouvrir BitRemote pour en connaître la raison ?" } },
+        "it": { "stringUnit": { "state": "translated", "value": "%@ non è riuscito a farlo. Vuoi aprire BitRemote per scoprire il motivo?" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%@ はその操作を実行できませんでした。BitRemote を開いて理由を確認しますか？" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Не удалось выполнить это действие в %@. Открыть BitRemote, чтобы узнать причину?" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%@ 无法执行此操作。要打开 BitRemote 查看原因吗？" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%@ 無法執行該操作。要打開 BitRemote 查看原因嗎？" } }
+      }
+    },
+    "intent.add.declined.dialog": {
+      "comment": "07-35 follow-up (owner decision, product lead). Siri (spoken and shown): the user said no to the NAS's default folder; nothing was added and the app does not open. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "OK, I didn't add the download." } },
+        "de": { "stringUnit": { "state": "translated", "value": "OK, der Download wurde nicht hinzugefügt." } },
+        "es": { "stringUnit": { "state": "translated", "value": "De acuerdo, no se añadió la descarga." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "D’accord, je n’ai pas ajouté le téléchargement." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Va bene, non ho aggiunto il download." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "わかりました。ダウンロードは追加していません。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Хорошо, загрузка не добавлена." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "好的，未添加下载。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "好的，未新增下載。" } }
+      }
+    },
+    "intent.add.failure": {
+      "comment": "Siri (spoken and shown): the server refused the download: server name (07-31 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "%@ konnte diesen Download nicht hinzufügen. BitRemote öffnen, um den Grund zu sehen?" } },
+        "en": { "stringUnit": { "state": "translated", "value": "%@ couldn't add that download. Open BitRemote to see why?" } },
+        "es": { "stringUnit": { "state": "translated", "value": "%@ no pudo añadir esa descarga. ¿Abrir BitRemote para ver el motivo?" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "%@ n’a pas pu ajouter ce téléchargement. Ouvrir BitRemote pour en connaître la raison ?" } },
+        "it": { "stringUnit": { "state": "translated", "value": "%@ non è riuscito ad aggiungere questo download. Vuoi aprire BitRemote per scoprire il motivo?" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%@ はそのダウンロードを追加できませんでした。BitRemote を開いて理由を確認しますか？" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Не удалось добавить загрузку в %@. Открыть BitRemote, чтобы узнать причину?" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%@ 无法添加该下载。要打开 BitRemote 查看原因吗？" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%@ 無法新增該下載。要打開 BitRemote 查看原因嗎？" } }
+      }
+    },
+    "intent.add.link_invalid.prompt": {
+      "comment": "07-36 (owner decision). Siri (spoken and shown) re-asks the link field of Add Download when what was given is not a magnet or web link. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "That isn't a magnet or web link. What's the link?" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Das ist kein Magnet- oder Web-Link. Wie lautet der Link?" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Eso no es un enlace magnet ni web. ¿Cuál es el enlace?" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Ce n’est pas un lien magnet ou web. Quel est le lien ?" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Questo non è un link magnet o web. Qual è il link?" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "マグネットリンクでも Web リンクでもありません。リンクを教えてください。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Это не magnet-ссылка и не веб-ссылка. Какая ссылка?" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "这不是磁力链接或网页链接。链接是什么？" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "這不是磁力連結或網頁連結。連結是什麼？" } }
+      }
+    },
+    "intent.add.nas_default.action": {
+      "comment": "07-35 follow-up (owner decision, product lead). Siri confirmation button: add to the NAS's default folder. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Use NAS Default" } },
+        "de": { "stringUnit": { "state": "translated", "value": "NAS-Standard verwenden" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Usar ajuste del NAS" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Utiliser le réglage du NAS" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Usa impostazione del NAS" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "NAS の既定値を使用" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Использовать настройки NAS" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "使用 NAS 默认值" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "使用 NAS 預設值" } }
+      }
+    },
+    "intent.add.nas_default.cancel": {
+      "comment": "07-35 follow-up (owner decision, product lead). Siri confirmation button: do not add. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Cancel" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Abbrechen" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Cancelar" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Annuler" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Annulla" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "キャンセル" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Отмена" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "取消" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "取消" } }
+      }
+    },
+    "intent.add.nas_default.confirm": {
+      "comment": "07-35 follow-up (owner decision, product lead). Siri confirmation before Add Download uses the QNAP NAS's own default folder when the user saved none: server name (%1$@), folder name (%2$@). Asked every time. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Use %2$@, the default folder on %1$@?" } },
+        "de": { "stringUnit": { "state": "translated", "value": "%2$@ verwenden, den Standardordner auf %1$@?" } },
+        "es": { "stringUnit": { "state": "translated", "value": "¿Usar %2$@, la carpeta predeterminada de %1$@?" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Utiliser %2$@, le dossier par défaut de %1$@ ?" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Vuoi usare %2$@, la cartella predefinita di %1$@?" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%1$@ の既定のフォルダ %2$@ を使用しますか？" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Использовать \"%2$@\", папку по умолчанию в %1$@?" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "要使用 %1$@ 的默认文件夹 %2$@ 吗？" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "要使用 %1$@ 的預設資料夾 %2$@ 嗎？" } }
+      }
+    },
+    "intent.add.nas_default.confirm.move": {
+      "comment": "07-35 follow-up (owner decision, product lead). Same question when the NAS's download folder (%2$@) and move-to folder (%3$@) differ: server name (%1$@). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "On %1$@, downloads go to %2$@ and move to %3$@ when done. Use these default folders?" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Auf %1$@ werden Downloads in %2$@ gespeichert und nach Abschluss nach %3$@ verschoben. Diese Standardordner verwenden?" } },
+        "es": { "stringUnit": { "state": "translated", "value": "En %1$@, las descargas van a %2$@ y pasan a %3$@ al terminar. ¿Usar estas carpetas predeterminadas?" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Sur %1$@, les téléchargements vont dans %2$@, puis dans %3$@ une fois terminés. Utiliser ces dossiers par défaut ?" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Su %1$@ i download vanno in %2$@ e, una volta completati, in %3$@. Vuoi usare queste cartelle predefinite?" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%1$@ では、ダウンロードは %2$@ に保存され、完了後に %3$@ へ移動されます。これらの既定のフォルダを使用しますか？" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "В %1$@ загрузки сохраняются в \"%2$@\", а после завершения перемещаются в \"%3$@\". Использовать эти папки по умолчанию?" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@ 会先将下载保存到 %2$@，完成后再移到 %3$@。要使用这些默认文件夹吗？" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@ 會先將下載儲存到 %2$@，完成後再移到 %3$@。要使用這些預設資料夾嗎？" } }
+      }
+    },
+    "intent.add.nas_default.missing.final": {
+      "comment": "07-36 (product lead; copywriter). Siri (spoken and shown): Add Download on QNAP with no saved default, and the folder the NAS names as its default does not exist on the NAS; nothing was added: server name (%1$@), folder name (%2$@). Same order as intent.add.nas_default.confirm. `no_default` stays for a NAS that names no folder. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "%2$@, the default folder on %1$@, doesn't exist. Set a Default Savepath in BitRemote, then try again." } },
+        "de": { "stringUnit": { "state": "translated", "value": "%2$@, der Standardordner auf %1$@, existiert nicht. Legen Sie in BitRemote einen Standard-Speicherpfad fest und versuchen Sie es dann erneut." } },
+        "es": { "stringUnit": { "state": "translated", "value": "%2$@, la carpeta predeterminada de %1$@, no existe. Define una ruta de guardado predeterminada en BitRemote y vuelve a intentarlo." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "%2$@, le dossier par défaut de %1$@, n’existe pas. Définissez un chemin d’enregistrement par défaut dans BitRemote, puis réessayez." } },
+        "it": { "stringUnit": { "state": "translated", "value": "%2$@, la cartella predefinita di %1$@, non esiste. Imposta un percorso di salvataggio predefinito in BitRemote, poi riprova." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%1$@ の既定のフォルダ %2$@ が存在しません。BitRemote で「既定のファイルの保存先」を設定してから、もう一度お試しください。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Папки по умолчанию \"%2$@\" в %1$@ не существует. Укажите путь сохранения по умолчанию в BitRemote и повторите попытку." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@ 的默认文件夹 %2$@ 不存在。请在 BitRemote 中设置默认文件保存位置，然后再试一次。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@ 的預設資料夾 %2$@ 不存在。請在 BitRemote 中設定預設檔案儲存位置，然後再試一次。" } }
+      }
+    },
+    "intent.add.no_default.dialog": {
+      "comment": "07-35 follow-up (owner decision, product lead). Siri (spoken and shown): the QNAP NAS names no default folder, or it could not be read, and the user saved none; nothing was added, the app does not open: server name (%1$@). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "%1$@ has no default folder. Set a Default Savepath in BitRemote, then try again." } },
+        "de": { "stringUnit": { "state": "translated", "value": "%1$@ hat keinen Standardordner. Legen Sie in BitRemote einen Standard-Speicherpfad fest und versuchen Sie es dann erneut." } },
+        "es": { "stringUnit": { "state": "translated", "value": "%1$@ no tiene carpeta predeterminada. Define una ruta de guardado predeterminada en BitRemote y vuelve a intentarlo." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "%1$@ n’a pas de dossier par défaut. Définissez un chemin d’enregistrement par défaut dans BitRemote, puis réessayez." } },
+        "it": { "stringUnit": { "state": "translated", "value": "%1$@ non ha una cartella predefinita. Imposta un percorso di salvataggio predefinito in BitRemote, poi riprova." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%1$@ には既定のフォルダがありません。BitRemote で「既定のファイルの保存先」を設定してから、もう一度お試しください。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "В %1$@ нет папки по умолчанию. Укажите путь сохранения по умолчанию в BitRemote и повторите попытку." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@ 没有默认文件夹。请在 BitRemote 中设置默认文件保存位置，然后再试一次。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@ 沒有預設資料夾。請在 BitRemote 中設定預設檔案儲存位置，然後再試一次。" } }
+      }
+    },
+    "intent.add.no_default_destination.dialog": {
+      "comment": "07-36 (owner decision). Siri (spoken and shown): Add Download to a Synology server that has no default destination; nothing was added: server name (%@). Same shape as intent.add.no_default.dialog. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "%@ has no default destination. Set one in Download Station, then try again." } },
+        "de": { "stringUnit": { "state": "translated", "value": "%@ hat kein Standardziel. Legen Sie eines in Download Station fest und versuchen Sie es dann erneut." } },
+        "es": { "stringUnit": { "state": "translated", "value": "%@ no tiene un destino predeterminado. Configura uno en Download Station y vuelve a intentarlo." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "%@ n’a pas de destination par défaut. Définissez-en une dans Download Station, puis réessayez." } },
+        "it": { "stringUnit": { "state": "translated", "value": "%@ non ha una destinazione predefinita. Impostane una in Download Station, poi riprova." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%@ には既定の保存先がありません。Download Station で設定してから、もう一度お試しください。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "В %@ не задана папка назначения по умолчанию. Укажите её в Download Station и повторите попытку." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%@ 没有默认目的地。请在 Download Station 中设置后再试一次。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%@ 沒有預設目的地。請在 Download Station 中設定後再試一次。" } }
+      }
+    },
+    "intent.add.not_task_file.dialog": {
+      "comment": "07-36 (owner decision). Siri (spoken and shown): the file given to Add Download is not a task file BitRemote can add. Never says torrent. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "That file isn't a task file BitRemote can add." } },
+        "de": { "stringUnit": { "state": "translated", "value": "Diese Datei ist keine Auftragsdatei, die BitRemote hinzufügen kann." } },
+        "es": { "stringUnit": { "state": "translated", "value": "Ese archivo no es un archivo de tarea que BitRemote pueda añadir." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Ce fichier n’est pas un fichier de tâche que BitRemote peut ajouter." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Questo file non è un file di attività che BitRemote può aggiungere." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "そのファイルは、BitRemote で追加できるタスクファイルではありません。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Этот файл не является файлом задачи, который BitRemote может добавить." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "该文件不是 BitRemote 可添加的任务文件。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "該檔案不是 BitRemote 可新增的任務檔案。" } }
+      }
+    },
+    "intent.add.success": {
+      "comment": "Siri (spoken and shown): after Add Download: download name, server name (07-31 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "%1$@ wurde zu %2$@ hinzugefügt." } },
+        "en": { "stringUnit": { "state": "translated", "value": "Added %1$@ to %2$@." } },
+        "es": { "stringUnit": { "state": "translated", "value": "Se añadió %1$@ a %2$@." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "J’ai ajouté %1$@ à %2$@." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Ho aggiunto %1$@ a %2$@." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%1$@ を %2$@ に追加しました。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%1$@\" добавлена в %2$@." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "已将 %1$@ 添加到 %2$@。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "已將 %1$@ 加入 %2$@。" } }
+      }
+    },
+    "intent.add.success.unnamed": {
+      "comment": "Siri (spoken and shown): after Add Download when the download has no name to show (a link with no name is never said back, SECURITY U-02): %@ is the server name. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Der Download wurde zu %@ hinzugefügt." } },
+        "en": { "stringUnit": { "state": "translated", "value": "Added the download to %@." } },
+        "es": { "stringUnit": { "state": "translated", "value": "Se añadió la descarga a %@." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "J’ai ajouté le téléchargement à %@." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Ho aggiunto il download a %@." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを %@ に追加しました。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Загрузка добавлена в %@." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "已将下载添加到 %@。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "已將下載加入 %@。" } }
+      }
+    },
+    "intent.add.title": {
+      "comment": "Shortcuts action title: (07-31 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Download hinzufügen" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Add Download" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Añadir descarga" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Ajouter un téléchargement" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Aggiungi download" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを追加" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Добавить загрузку" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "添加下载" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "新增下載" } }
+      }
+    },
+    "intent.check_status.title": {
+      "comment": "Shortcuts action title: (07-31 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Downloadstatus prüfen" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Check Download Status" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Consultar estado de la descarga" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Vérifier l’état du téléchargement" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Controlla stato download" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードの状態を確認" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Проверить статус загрузки" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "查看下载状态" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "檢查下載狀態" } }
+      }
+    },
+    "intent.code.prompt": {
+      "comment": "07-36 (owner decision, Q2: Siri and Shortcuts ask for the one-time code). Siri asks (spoken and shown) for the one-time code a Synology or QNAP sign-in wants: server name (%@). The code is used for one sign-in and never saved. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "What's the one-time password for %@?" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Wie lautet das Einmalkennwort für %@?" } },
+        "es": { "stringUnit": { "state": "translated", "value": "¿Cuál es la contraseña de un solo uso de %@?" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Quel est le mot de passe à usage unique pour %@ ?" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Qual è la password monouso per %@?" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%@ のワンタイムパスワードを教えてください。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Какой одноразовый пароль для %@?" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%@ 的一次性密码是什么？" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%@ 的一次性密碼是什麼？" } }
+      }
+    },
+    "intent.code.refused.dialog": {
+      "comment": "07-36 (owner decision, Q2: Siri and Shortcuts ask for the one-time code). Siri (spoken and shown): the server asked for a code again after the one given, so the run ends and nothing is retried: server name (%@). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "%@ didn't accept that one-time password. Try again." } },
+        "de": { "stringUnit": { "state": "translated", "value": "%@ hat dieses Einmalkennwort nicht akzeptiert. Versuchen Sie es erneut." } },
+        "es": { "stringUnit": { "state": "translated", "value": "%@ no aceptó esa contraseña de un solo uso. Vuelve a intentarlo." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "%@ n’a pas accepté ce mot de passe à usage unique. Réessayez." } },
+        "it": { "stringUnit": { "state": "translated", "value": "%@ non ha accettato questa password monouso. Riprova." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%@ はそのワンタイムパスワードを受け付けませんでした。もう一度お試しください。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Сервер \"%@\" не принял этот одноразовый пароль. Повторите попытку." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%@ 未接受该一次性密码。请再试一次。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%@ 未接受該一次性密碼。請再試一次。" } }
+      }
+    },
+    "intent.could_not_read.dialog": {
+      "comment": "07-36 (owner decision). Siri (spoken and shown): the list of servers or the Keychain could not be read. Generic; never a blank name. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "BitRemote couldn't load your servers. Try again." } },
+        "de": { "stringUnit": { "state": "translated", "value": "BitRemote konnte Ihre Server nicht laden. Versuchen Sie es erneut." } },
+        "es": { "stringUnit": { "state": "translated", "value": "BitRemote no pudo cargar tus servidores. Vuelve a intentarlo." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "BitRemote n’a pas pu charger vos serveurs. Réessayez." } },
+        "it": { "stringUnit": { "state": "translated", "value": "BitRemote non è riuscito a caricare i tuoi server. Riprova." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "BitRemote でサーバを読み込めませんでした。もう一度お試しください。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "BitRemote не удалось загрузить ваши серверы. Повторите попытку." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "BitRemote 无法加载你的服务器。请再试一次。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "BitRemote 無法載入你的伺服器。請再試一次。" } }
+      }
+    },
+    "intent.entity.property.download_speed": {
+      "comment": "Shortcuts (system UI): the download's current download speed, in bytes per second, as a property a shortcut can read (07-30, TaskEntity; research §6.2). Not in the 07-30 Strings table: every entity property needs a title.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Downloadgeschwindigkeit" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Download Speed" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Velocidad de descarga" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Vitesse de téléchargement" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Velocità di download" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "下り速度" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Скорость скачивания" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "下载速度" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "下載速度" } }
+      }
+    },
+    "intent.entity.property.eta": {
+      "comment": "Shortcuts (system UI): the download's estimated time remaining, in seconds, as a property a shortcut can read (07-30, TaskEntity; research §6.2). Not in the 07-30 Strings table: every entity property needs a title.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Verbleibende Zeit" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Time Remaining" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Tiempo restante" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Temps restant" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Tempo rimanente" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "残り時間" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Осталось" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "剩余时间" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "剩餘時間" } }
+      }
+    },
+    "intent.entity.property.ratio": {
+      "comment": "Shortcuts (system UI): the download's share ratio, as a property a shortcut can read (07-30, TaskEntity; research §6.2). Not in the 07-30 Strings table: every entity property needs a title.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Verhältnis" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Ratio" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Ratio" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Ratio" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Rapporto" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "共有比" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Соотношение" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "分享率" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "分享率" } }
+      }
+    },
+    "intent.entity.property.size": {
+      "comment": "Shortcuts (system UI): the download's size, in bytes, as a property a shortcut can read (07-30, TaskEntity; research §6.2). Not in the 07-30 Strings table: every entity property needs a title.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Größe" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Size" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Tamaño" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Taille" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Dimensioni" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "サイズ" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Размер" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "容量" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "容量" } }
+      }
+    },
+    "intent.entity.property.upload_speed": {
+      "comment": "Shortcuts (system UI): the download's current upload speed, in bytes per second, as a property a shortcut can read (07-30, TaskEntity; research §6.2). Not in the 07-30 Strings table: every entity property needs a title.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Uploadgeschwindigkeit" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Upload Speed" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Velocidad de subida" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Vitesse d’envoi" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Velocità di upload" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "上り速度" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Скорость отдачи" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "上传速度" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "上傳速度" } }
+      }
+    },
+    "intent.entity.type_name": {
+      "comment": "Shortcuts (system UI): the name of the download entity type, one task on one of the user's servers (07-30 Strings, UI-SPEC §8 rev 5; TaskEntity). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Download" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Download" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Descarga" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Téléchargement" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Download" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ダウンロード" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Загрузка" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "下载" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "下載" } }
+      }
+    },
+    "intent.followup.choice": {
+      "comment": "Siri (spoken and shown): the follow-up after Check Download Status (07-31 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Pausieren, überwachen oder fertig?" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Pause, monitor, or done?" } },
+        "es": { "stringUnit": { "state": "translated", "value": "¿Pausar, supervisar o listo?" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Mettre en pause, surveiller, ou c’est terminé ?" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Vuoi sospendere, monitorare o hai finito?" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "一時停止、監視、完了のどれにしますか？" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Приостановить, следить или закончить?" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "要暂停、监控，还是完成？" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "要暫停、監控，還是完成？" } }
+      }
+    },
+    "intent.get_status.dialog": {
+      "comment": "Siri (spoken and shown): Get Server Status, per server: total, server name, active, paused (07-31 Strings). In the app's catalog because App Intents read it from the app bundle. Plural on the total (%1$lld) through the substitution `total`, as Xcode needs when a string has more than one %lld.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%#@total@"
+          },
+          "substitutions": {
+            "total": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": { "stringUnit": { "state": "translated", "value": "%arg Download auf %2$@: %3$lld aktiv, %4$lld pausiert." } },
+                  "other": { "stringUnit": { "state": "translated", "value": "%arg Downloads auf %2$@: %3$lld aktiv, %4$lld pausiert." } }
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%#@total@"
+          },
+          "substitutions": {
+            "total": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": { "stringUnit": { "state": "translated", "value": "%arg download on %2$@: %3$lld active, %4$lld paused." } },
+                  "other": { "stringUnit": { "state": "translated", "value": "%arg downloads on %2$@: %3$lld active, %4$lld paused." } }
+                }
+              }
+            }
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%#@total@"
+          },
+          "substitutions": {
+            "total": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": { "stringUnit": { "state": "translated", "value": "%arg descarga en %2$@ (activas: %3$lld, en pausa: %4$lld)." } },
+                  "other": { "stringUnit": { "state": "translated", "value": "%arg descargas en %2$@ (activas: %3$lld, en pausa: %4$lld)." } }
+                }
+              }
+            }
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%#@total@"
+          },
+          "substitutions": {
+            "total": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": { "stringUnit": { "state": "translated", "value": "%arg téléchargement sur %2$@ (actifs : %3$lld, en pause : %4$lld)." } },
+                  "other": { "stringUnit": { "state": "translated", "value": "%arg téléchargements sur %2$@ (actifs : %3$lld, en pause : %4$lld)." } }
+                }
+              }
+            }
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%#@total@"
+          },
+          "substitutions": {
+            "total": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": { "stringUnit": { "state": "translated", "value": "%arg download su %2$@: attivi %3$lld, in pausa %4$lld." } },
+                  "other": { "stringUnit": { "state": "translated", "value": "%arg download su %2$@: attivi %3$lld, in pausa %4$lld." } }
+                }
+              }
+            }
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%#@total@"
+          },
+          "substitutions": {
+            "total": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "other": { "stringUnit": { "state": "translated", "value": "%2$@ には %arg 件のダウンロードがあり、%3$lld 件が稼働中、%4$lld 件が一時停止中です。" } }
+                }
+              }
+            }
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%#@total@"
+          },
+          "substitutions": {
+            "total": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "few": { "stringUnit": { "state": "translated", "value": "%arg загрузки в %2$@: активных: %3$lld, на паузе: %4$lld." } },
+                  "many": { "stringUnit": { "state": "translated", "value": "%arg загрузок в %2$@: активных: %3$lld, на паузе: %4$lld." } },
+                  "one": { "stringUnit": { "state": "translated", "value": "%arg загрузка в %2$@: активных: %3$lld, на паузе: %4$lld." } },
+                  "other": { "stringUnit": { "state": "translated", "value": "%arg загрузки в %2$@: активных: %3$lld, на паузе: %4$lld." } }
+                }
+              }
+            }
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%#@total@"
+          },
+          "substitutions": {
+            "total": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "other": { "stringUnit": { "state": "translated", "value": "%2$@ 上有 %arg 个下载：%3$lld 个工作中，%4$lld 个暂停中。" } }
+                }
+              }
+            }
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%#@total@"
+          },
+          "substitutions": {
+            "total": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "other": { "stringUnit": { "state": "translated", "value": "%2$@ 上有 %arg 個下載：%3$lld 個運作中，%4$lld 個已暫停。" } }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "intent.get_status.empty": {
+      "comment": "Siri (spoken and shown): Get Server Status for a server with no downloads: server name (07-31 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Keine Downloads auf %@." } },
+        "en": { "stringUnit": { "state": "translated", "value": "No downloads on %@." } },
+        "es": { "stringUnit": { "state": "translated", "value": "No hay descargas en %@." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Aucun téléchargement sur %@." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Nessun download su %@." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%@ にダウンロードはありません。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "В %@ нет загрузок." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%@ 上没有下载。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%@ 上沒有下載。" } }
+      }
+    },
+    "intent.get_status.title": {
+      "comment": "Shortcuts action title: (07-31 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Serverstatus abrufen" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Get Server Status" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Obtener estado del servidor" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Obtenir l’état du serveur" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Ottieni stato del server" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "サーバの状態を取得" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Получить статус сервера" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "获取服务器状态" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "取得伺服器狀態" } }
+      }
+    },
+    "intent.locked.error": {
+      "comment": "07-36 (owner decision). The message a query throws for a user without BitRemote+ (the system reads it instead of a generic error), when it resolves a server or download before the intent runs. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Siri and Shortcuts need BitRemote+." } },
+        "de": { "stringUnit": { "state": "translated", "value": "Siri und Kurzbefehle erfordern BitRemote+." } },
+        "es": { "stringUnit": { "state": "translated", "value": "Siri y Atajos requieren BitRemote+." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Siri et Raccourcis nécessitent BitRemote+." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Siri e Comandi rapidi richiedono BitRemote+." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "Siri とショートカットを使うには BitRemote+ が必要です。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Для Siri и Команд требуется BitRemote+." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "Siri 与快捷指令需要 BitRemote+。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "Siri 與捷徑需要 BitRemote+。" } }
+      }
+    },
+    "intent.monitor.confirmation": {
+      "comment": "Siri (spoken and shown): after Monitor Download starts monitoring: download name (07-32 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "%@ wird überwacht." } },
+        "en": { "stringUnit": { "state": "translated", "value": "Monitoring %@." } },
+        "es": { "stringUnit": { "state": "translated", "value": "Supervisando %@." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Je surveille %@." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Monitoraggio di %@ avviato." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%@ を監視しています。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Слежу за загрузкой \"%@\"." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "正在监控 %@。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "正在監控 %@。" } }
+      }
+    },
+    "intent.monitor.live_activities_off.dialog": {
+      "comment": "07-36 (owner decision). Siri (spoken and shown), iOS: Live Activities are off for BitRemote, so Monitor Download cannot start. The one fix is in Settings. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Turn on Live Activities for BitRemote in Settings, then try again." } },
+        "de": { "stringUnit": { "state": "translated", "value": "Aktivieren Sie Live-Aktivitäten für BitRemote in den Einstellungen und versuchen Sie es dann erneut." } },
+        "es": { "stringUnit": { "state": "translated", "value": "Activa las Actividades en directo de BitRemote en Ajustes y vuelve a intentarlo." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Activez les Activités en direct pour BitRemote dans Réglages, puis réessayez." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Attiva le Attività in tempo reale per BitRemote in Impostazioni, poi riprova." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "設定で BitRemote のライブアクティビティをオンにしてから、もう一度お試しください。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Включите Live Activities для BitRemote в Настройках и повторите попытку." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "请在“设置”中为 BitRemote 打开实时活动，然后再试一次。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "請在「設定」中為 BitRemote 開啟即時動態，然後再試一次。" } }
+      }
+    },
+    "intent.monitor.not_started.dialog": {
+      "comment": "07-36 (owner decision). Siri (spoken and shown): the app did not start the monitor, so Siri does not say it is monitoring: download name (%@). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Couldn't start monitoring %@. Try again." } },
+        "de": { "stringUnit": { "state": "translated", "value": "Die Überwachung von %@ konnte nicht gestartet werden. Versuchen Sie es erneut." } },
+        "es": { "stringUnit": { "state": "translated", "value": "No se pudo empezar a supervisar %@. Vuelve a intentarlo." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Impossible de commencer à surveiller %@. Réessayez." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Impossibile avviare il monitoraggio di %@. Riprova." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%@ の監視を開始できませんでした。もう一度お試しください。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Не удалось начать следить за загрузкой \"%@\". Повторите попытку." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "无法开始监控 %@。请再试一次。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "無法開始監控 %@。請再試一次。" } }
+      }
+    },
+    "intent.monitor.title": {
+      "comment": "Shortcuts action title (07-32 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Download überwachen" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Monitor Download" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Supervisar descarga" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Surveiller le téléchargement" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Monitora download" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを監視" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Следить за загрузкой" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "监控下载" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "監控下載" } }
+      }
+    },
+    "intent.narrow.option": {
+      "comment": "07-36 (owner decision, copywriter). The last row of the picker of the first 10 downloads when more than 10 match: asks for another word. It is not a download. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Try Another Word" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Anderes Wort versuchen" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Probar otra palabra" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Essayer un autre mot" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Prova un’altra parola" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "別の単語で探す" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Попробовать другое слово" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "换个关键词" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "換個關鍵字" } }
+      }
+    },
+    "intent.narrow.prompt": {
+      "comment": "07-36 (owner decision, copywriter). Siri (spoken and shown): asked after Try Another Word is picked; the answer runs the same search again. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "What's a more specific word from its name?" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Welches genauere Wort aus dem Namen möchten Sie verwenden?" } },
+        "es": { "stringUnit": { "state": "translated", "value": "¿Qué palabra más concreta del nombre quieres usar?" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Quel mot plus précis de son nom voulez-vous utiliser ?" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Quale parola più specifica del nome vuoi usare?" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "名前に含まれる、もっと絞り込める単語は何ですか？" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Какое более точное слово из названия использовать?" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "名称中更具体的关键词是什么？" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "名稱中更具體的關鍵字是什麼？" } }
+      }
+    },
+    "intent.no_match.ask": {
+      "comment": "07-36 (owner decision, copywriter). Siri asks (spoken and shown) after a word that matches no download: the word (%@). Asks for another word from the name; the user gets one more try without leaving Siri. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "No download matches \"%@\". Try another word from its name." } },
+        "de": { "stringUnit": { "state": "translated", "value": "Kein Download passt zu \"%@\". Versuchen Sie ein anderes Wort aus dem Namen." } },
+        "es": { "stringUnit": { "state": "translated", "value": "Ninguna descarga coincide con \"%@\". Prueba con otra palabra del nombre." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Aucun téléchargement ne correspond à \"%@\". Essayez un autre mot de son nom." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Nessun download corrisponde a \"%@\". Prova con un’altra parola del nome." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "\"%@\" に一致するダウンロードはありません。名前の別の単語を試してください。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Ни одна загрузка не соответствует \"%@\". Попробуйте другое слово из названия." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "没有与 \"%@\" 匹配的下载。请换一个名称中的关键词试试。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "沒有符合 \"%@\" 的下載。請換一個名稱中的關鍵字試試。" } }
+      }
+    },
+    "intent.no_match.final": {
+      "comment": "07-36 (owner decision). Siri (spoken and shown): final line after the second miss: the keyword (%@). Replaces intent.no_match.dialog. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "No download matches \"%@\"." } },
+        "de": { "stringUnit": { "state": "translated", "value": "Kein Download passt zu \"%@\"." } },
+        "es": { "stringUnit": { "state": "translated", "value": "Ninguna descarga coincide con \"%@\"." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Aucun téléchargement ne correspond à \"%@\"." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Nessun download corrisponde a \"%@\"." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "\"%@\" に一致するダウンロードはありません。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Ни одна загрузка не соответствует \"%@\"." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "没有与 \"%@\" 匹配的下载。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "沒有符合 \"%@\" 的下載。" } }
+      }
+    },
+    "intent.no_server.dialog": {
+      "comment": "Siri (spoken and shown): Pause Everything with no saved server, or a named server the app no longer has; not in the 07-32 Strings table (07-32 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Fügen Sie zuerst in BitRemote einen Server hinzu." } },
+        "en": { "stringUnit": { "state": "translated", "value": "Add a server in BitRemote first." } },
+        "es": { "stringUnit": { "state": "translated", "value": "Primero añade un servidor en BitRemote." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Ajoutez d’abord un serveur dans BitRemote." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Prima aggiungi un server in BitRemote." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "先に BitRemote でサーバを追加してください。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Сначала добавьте сервер в BitRemote." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "请先在 BitRemote 中添加服务器。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "請先在 BitRemote 中新增伺服器。" } }
+      }
+    },
+    "intent.no_word.final": {
+      "comment": "07-36 device round 9 follow-up (copywriter). Siri (spoken and shown): final line after \"Which download?\" was answered with nothing twice. Sends nothing and opens nothing. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Es wurde kein Download ausgewählt, daher ist nichts passiert." } },
+        "en": { "stringUnit": { "state": "translated", "value": "No download was chosen, so nothing was done." } },
+        "es": { "stringUnit": { "state": "translated", "value": "No se eligió ninguna descarga, así que no se hizo nada." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Aucun téléchargement choisi, je n’ai donc rien fait." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Nessun download scelto, quindi non ho fatto nulla." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードが選ばれなかったため、何も行いませんでした。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Загрузка не выбрана, поэтому ничего не сделано." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "未选择下载，因此没有执行任何操作。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "未選擇下載，因此沒有執行任何操作。" } }
+      }
+    },
+    "intent.open.title": {
+      "comment": "Shortcuts action title (07-32 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Download öffnen" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Open Download" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Abrir descarga" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Ouvrir le téléchargement" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Apri download" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを開く" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Открыть загрузку" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "打开下载" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "打開下載" } }
+      }
+    },
+    "intent.open_app.action": {
+      "comment": "07-36 (owner decisions: Siri asks, and opens BitRemote only on a yes). Siri confirmation button: open the app. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Open BitRemote" } },
+        "de": { "stringUnit": { "state": "translated", "value": "BitRemote öffnen" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Abrir BitRemote" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Ouvrir BitRemote" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Apri BitRemote" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "BitRemote を開く" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Открыть BitRemote" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "打开 BitRemote" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "打開 BitRemote" } }
+      }
+    },
+    "intent.open_app.ask.locked": {
+      "comment": "07-36 (owner decisions: Siri asks, and opens BitRemote only on a yes). Siri confirmation (spoken and shown): the user has no BitRemote+ and only the app can buy it. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Siri and Shortcuts need BitRemote+. Open BitRemote to get it?" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Siri und Kurzbefehle erfordern BitRemote+. BitRemote öffnen, um es zu erhalten?" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Siri y Atajos requieren BitRemote+. ¿Abrir BitRemote para conseguirlo?" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Siri et Raccourcis nécessitent BitRemote+. Ouvrir BitRemote pour l’obtenir ?" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Siri e Comandi rapidi richiedono BitRemote+. Vuoi aprire BitRemote per ottenerlo?" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "Siri とショートカットを使うには BitRemote+ が必要です。BitRemote を開いて入手しますか？" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Для Siri и Команд требуется BitRemote+. Открыть BitRemote, чтобы получить его?" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "Siri 与快捷指令需要 BitRemote+。要打开 BitRemote 获取吗？" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "Siri 與捷徑需要 BitRemote+。要打開 BitRemote 取得嗎？" } }
+      }
+    },
+    "intent.open_app.ask.monitor": {
+      "comment": "07-36 device rerun (copywriter). Siri confirmation (spoken and shown): a monitor asked for with the app in the background, which only starts from the foreground; the download's name (%@). Yes opens BitRemote, which starts monitoring it. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Open BitRemote to start monitoring %@?" } },
+        "de": { "stringUnit": { "state": "translated", "value": "BitRemote öffnen, um die Überwachung von %@ zu starten?" } },
+        "es": { "stringUnit": { "state": "translated", "value": "¿Abrir BitRemote para empezar a supervisar %@?" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Ouvrir BitRemote pour commencer à surveiller %@ ?" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Vuoi aprire BitRemote per avviare il monitoraggio di %@?" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "BitRemote を開いて、%@ の監視を開始しますか？" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Открыть BitRemote, чтобы начать следить за загрузкой \"%@\"?" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "要打开 BitRemote 开始监控 %@ 吗？" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "要打開 BitRemote 開始監控 %@ 嗎？" } }
+      }
+    },
+    "intent.open_app.ask.no_server": {
+      "comment": "07-36 (owner decisions: Siri asks, and opens BitRemote only on a yes). Siri confirmation (spoken and shown): Pause Everything with no server saved; yes lands on Add Server. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "You haven't added a server yet. Open BitRemote to add one?" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Sie haben noch keinen Server hinzugefügt. BitRemote öffnen, um einen hinzuzufügen?" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Aún no has añadido ningún servidor. ¿Abrir BitRemote para añadir uno?" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Vous n’avez encore ajouté aucun serveur. Ouvrir BitRemote pour en ajouter un ?" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Non hai ancora aggiunto nessun server. Vuoi aprire BitRemote per aggiungerne uno?" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "まだサーバが追加されていません。BitRemote を開いてサーバを追加しますか？" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Вы ещё не добавили ни одного сервера. Открыть BitRemote, чтобы добавить его?" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "你还没有添加服务器。要打开 BitRemote 添加吗？" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "你還沒有新增伺服器。要打開 BitRemote 新增嗎？" } }
+      }
+    },
+    "intent.open_app.ask.sign_in": {
+      "comment": "07-36 (owner decisions: Siri asks, and opens BitRemote only on a yes). Siri confirmation (spoken and shown): the server needs a password typed again, which only the app takes: server name (%@). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Open BitRemote to sign in to %@ again?" } },
+        "de": { "stringUnit": { "state": "translated", "value": "BitRemote öffnen, um sich erneut bei %@ anzumelden?" } },
+        "es": { "stringUnit": { "state": "translated", "value": "¿Abrir BitRemote para volver a iniciar sesión en %@?" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Ouvrir BitRemote pour vous reconnecter à %@ ?" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Vuoi aprire BitRemote per accedere di nuovo a %@?" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "BitRemote を開いて、%@ にもう一度サインインしますか？" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Открыть BitRemote, чтобы снова войти в %@?" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "要打开 BitRemote 重新登录 %@ 吗？" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "要打開 BitRemote 重新登入 %@ 嗎？" } }
+      }
+    },
+    "intent.open_app.ask.unsupported": {
+      "comment": "07-36 (owner decisions: Siri asks, and opens BitRemote only on a yes). Siri confirmation (spoken and shown): a QNAP folder the add cannot use (07-35's leftover); yes opens the server's tasks. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "This server can't do that. Open BitRemote?" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Dieser Server kann das nicht. BitRemote öffnen?" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Este servidor no puede hacer eso. ¿Abrir BitRemote?" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Ce serveur ne prend pas en charge cette action. Ouvrir BitRemote ?" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Questo server non può farlo. Vuoi aprire BitRemote?" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "このサーバではその操作を実行できません。BitRemote を開きますか？" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Этот сервер не поддерживает это действие. Открыть BitRemote?" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "此服务器无法执行此操作。要打开 BitRemote 吗？" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "此伺服器無法執行該操作。要打開 BitRemote 嗎？" } }
+      }
+    },
+    "intent.open_app.cancel": {
+      "comment": "07-36 (owner decisions: Siri asks, and opens BitRemote only on a yes). Siri confirmation button: do not open the app. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Not Now" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Nicht jetzt" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Ahora no" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Plus tard" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Non ora" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "今はしない" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Не сейчас" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "以后" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "現在不要" } }
+      }
+    },
+    "intent.open_app.declined": {
+      "comment": "07-36 (owner decisions: Siri asks, and opens BitRemote only on a yes). Siri (spoken and shown) after Not Now: the app stayed closed. Mirrors intent.add.declined.dialog. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "OK, I didn't open BitRemote." } },
+        "de": { "stringUnit": { "state": "translated", "value": "OK, BitRemote wurde nicht geöffnet." } },
+        "es": { "stringUnit": { "state": "translated", "value": "De acuerdo, no se abrió BitRemote." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "D’accord, je n’ai pas ouvert BitRemote." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Va bene, non ho aperto BitRemote." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "わかりました。BitRemote は開いていません。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Хорошо, BitRemote не открыт." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "好的，未打开 BitRemote。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "好的，未打開 BitRemote。" } }
+      }
+    },
+    "intent.open_app.opening": {
+      "comment": "07-36 (owner decision). Siri (spoken and shown) after the user said yes to \"Open BitRemote\": the app is opening. Replaces the line each reason used to say after a yes. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Opening BitRemote." } },
+        "de": { "stringUnit": { "state": "translated", "value": "BitRemote wird geöffnet." } },
+        "es": { "stringUnit": { "state": "translated", "value": "Abriendo BitRemote." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Ouverture de BitRemote." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Apro BitRemote." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "BitRemote を開きます。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Открываю BitRemote." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "正在打开 BitRemote。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "正在打開 BitRemote。" } }
+      }
+    },
+    "intent.parameter.code": {
+      "comment": "07-36 (owner decision, Q2: Siri and Shortcuts ask for the one-time code). Title of a hidden parameter of Pause, Resume, Add Download and Pause Everything (Shortcuts shows it under Show More). Siri asks for it with intent.code.prompt.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "One-Time Password" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Einmalkennwort" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Contraseña de un solo uso" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Mot de passe à usage unique" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Password monouso" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ワンタイムパスワード" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Одноразовый пароль" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "一次性密码" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "一次性密碼" } }
+      }
+    },
+    "intent.parameter.file": {
+      "comment": "Shortcuts action parameter: a task file for Add Download (07-31 deviation, not in the Strings table). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Auftragsdatei" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Task File" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Archivo de la tarea" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Fichier de la tâche" } },
+        "it": { "stringUnit": { "state": "translated", "value": "File dell’attività" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "タスクファイル" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Файл задачи" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "任务文件" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "任務檔案" } }
+      }
+    },
+    "intent.parameter.link": {
+      "comment": "Shortcuts action parameter: a magnet or web link for Add Download (07-31 deviation, not in the Strings table). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Link" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Link" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Enlace" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Lien" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Link" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "リンク" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Ссылка" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "链接" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "連結" } }
+      }
+    },
+    "intent.parameter.name": {
+      "comment": "Shortcuts action parameter: part of a download's name, said or typed (07-31 deviation, not in the Strings table). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Name" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Name" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Nombre" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Nom" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Nome" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "名前" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Имя" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "名称" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "名稱" } }
+      }
+    },
+    "intent.parameter.narrow_word": {
+      "comment": "Shortcuts action parameter: a more specific word from a download's name, asked by Try Another Word. A separate title from the Name parameter so the opened card and the prompt's grey placeholder do not read Name four times. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Genaueres Wort" } },
+        "en": { "stringUnit": { "state": "translated", "value": "More Specific Word" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Palabra más concreta" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Mot plus précis" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Parola più specifica" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "絞り込む単語" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Более точное слово" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "更具体的关键词" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "更具體的關鍵字" } }
+      }
+    },
+    "intent.parameter.server": {
+      "comment": "Shortcuts action parameter: the server Add Download and Get Server Status use (07-31 deviation, not in the Strings table). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Server" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Server" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Servidor" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Serveur" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Server" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "サーバ" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Сервер" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "服务器" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "伺服器" } }
+      }
+    },
+    "intent.parameter.task": {
+      "comment": "Shortcuts action parameter: the download an action acts on (07-31 deviation, not in the Strings table). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Download" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Download" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Descarga" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Téléchargement" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Download" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ダウンロード" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Загрузка" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "下载" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "下載" } }
+      }
+    },
+    "intent.pause.title": {
+      "comment": "Shortcuts action title: (07-31 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Download pausieren" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Pause Download" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Pausar descarga" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Mettre en pause le téléchargement" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Sospendi download" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを一時停止" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Приостановить загрузку" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "暂停下载" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "暫停下載" } }
+      }
+    },
+    "intent.pause_all.action": {
+      "comment": "Button of the Pause Everything confirmation (07-32 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Alle pausieren" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Pause All" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Pausar todo" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Tout mettre en pause" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Sospendi tutto" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "すべて一時停止" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Приостановить все" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "全部暂停" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "全部暫停" } }
+      }
+    },
+    "intent.pause_all.cancel": {
+      "comment": "Cancel button of the Pause Everything confirmation; not in the 07-32 Strings table (the custom confirmation needs a deny label) (07-32 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Abbrechen" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Cancel" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Cancelar" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Annuler" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Annulla" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "キャンセル" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Отмена" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "取消" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "取消" } }
+      }
+    },
+    "intent.pause_all.confirm": {
+      "comment": "Siri confirmation before Pause Everything pauses: count of active downloads, server name (07-32 Strings). In the app's catalog because App Intents read it from the app bundle. Plural on the count (%1$lld).",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": { "stringUnit": { "state": "translated", "value": "%1$lld Download auf %2$@ pausieren?" } },
+              "other": { "stringUnit": { "state": "translated", "value": "Alle %1$lld Downloads auf %2$@ pausieren?" } }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": { "stringUnit": { "state": "translated", "value": "Pause %1$lld download on %2$@?" } },
+              "other": { "stringUnit": { "state": "translated", "value": "Pause all %1$lld downloads on %2$@?" } }
+            }
+          }
+        },
+        "es": {
+          "variations": {
+            "plural": {
+              "one": { "stringUnit": { "state": "translated", "value": "¿Pausar %1$lld descarga en %2$@?" } },
+              "other": { "stringUnit": { "state": "translated", "value": "¿Pausar las %1$lld descargas en %2$@?" } }
+            }
+          }
+        },
+        "fr": {
+          "variations": {
+            "plural": {
+              "one": { "stringUnit": { "state": "translated", "value": "Mettre en pause %1$lld téléchargement sur %2$@ ?" } },
+              "other": { "stringUnit": { "state": "translated", "value": "Mettre en pause les %1$lld téléchargements sur %2$@ ?" } }
+            }
+          }
+        },
+        "it": {
+          "variations": {
+            "plural": {
+              "one": { "stringUnit": { "state": "translated", "value": "Vuoi sospendere %1$lld download su %2$@?" } },
+              "other": { "stringUnit": { "state": "translated", "value": "Vuoi sospendere tutti i %1$lld download su %2$@?" } }
+            }
+          }
+        },
+        "ja": {
+          "variations": {
+            "plural": {
+              "other": { "stringUnit": { "state": "translated", "value": "%2$@ のダウンロード %1$lld 件を一時停止しますか？" } }
+            }
+          }
+        },
+        "ru": {
+          "variations": {
+            "plural": {
+              "few": { "stringUnit": { "state": "translated", "value": "Приостановить все %1$lld загрузки в %2$@?" } },
+              "many": { "stringUnit": { "state": "translated", "value": "Приостановить все %1$lld загрузок в %2$@?" } },
+              "one": { "stringUnit": { "state": "translated", "value": "Приостановить %1$lld загрузку в %2$@?" } },
+              "other": { "stringUnit": { "state": "translated", "value": "Приостановить все %1$lld загрузки в %2$@?" } }
+            }
+          }
+        },
+        "zh-Hans": {
+          "variations": {
+            "plural": {
+              "other": { "stringUnit": { "state": "translated", "value": "要暂停 %2$@ 上的 %1$lld 个下载吗？" } }
+            }
+          }
+        },
+        "zh-Hant": {
+          "variations": {
+            "plural": {
+              "other": { "stringUnit": { "state": "translated", "value": "要暫停 %2$@ 上的 %1$lld 個下載嗎？" } }
+            }
+          }
+        }
+      }
+    },
+    "intent.pause_all.done": {
+      "comment": "Siri (spoken and shown): after Pause Everything: count, server name (07-32 Strings). In the app's catalog because App Intents read it from the app bundle. Plural on the count (%1$lld).",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": { "stringUnit": { "state": "translated", "value": "%1$lld Download auf %2$@ pausiert." } },
+              "other": { "stringUnit": { "state": "translated", "value": "%1$lld Downloads auf %2$@ pausiert." } }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": { "stringUnit": { "state": "translated", "value": "Paused %1$lld download on %2$@." } },
+              "other": { "stringUnit": { "state": "translated", "value": "Paused %1$lld downloads on %2$@." } }
+            }
+          }
+        },
+        "es": {
+          "variations": {
+            "plural": {
+              "one": { "stringUnit": { "state": "translated", "value": "Se pausó %1$lld descarga en %2$@." } },
+              "other": { "stringUnit": { "state": "translated", "value": "Se pausaron %1$lld descargas en %2$@." } }
+            }
+          }
+        },
+        "fr": {
+          "variations": {
+            "plural": {
+              "one": { "stringUnit": { "state": "translated", "value": "%1$lld téléchargement mis en pause sur %2$@." } },
+              "other": { "stringUnit": { "state": "translated", "value": "%1$lld téléchargements mis en pause sur %2$@." } }
+            }
+          }
+        },
+        "it": {
+          "variations": {
+            "plural": {
+              "one": { "stringUnit": { "state": "translated", "value": "Ho sospeso %1$lld download su %2$@." } },
+              "other": { "stringUnit": { "state": "translated", "value": "Ho sospeso %1$lld download su %2$@." } }
+            }
+          }
+        },
+        "ja": {
+          "variations": {
+            "plural": {
+              "other": { "stringUnit": { "state": "translated", "value": "%2$@ のダウンロード %1$lld 件を一時停止しました。" } }
+            }
+          }
+        },
+        "ru": {
+          "variations": {
+            "plural": {
+              "few": { "stringUnit": { "state": "translated", "value": "Приостановлены %1$lld загрузки в %2$@." } },
+              "many": { "stringUnit": { "state": "translated", "value": "Приостановлено %1$lld загрузок в %2$@." } },
+              "one": { "stringUnit": { "state": "translated", "value": "Приостановлена %1$lld загрузка в %2$@." } },
+              "other": { "stringUnit": { "state": "translated", "value": "Приостановлено %1$lld загрузки в %2$@." } }
+            }
+          }
+        },
+        "zh-Hans": {
+          "variations": {
+            "plural": {
+              "other": { "stringUnit": { "state": "translated", "value": "已暂停 %2$@ 上的 %1$lld 个下载。" } }
+            }
+          }
+        },
+        "zh-Hant": {
+          "variations": {
+            "plural": {
+              "other": { "stringUnit": { "state": "translated", "value": "已暫停 %2$@ 上的 %1$lld 個下載。" } }
+            }
+          }
+        }
+      }
+    },
+    "intent.pause_all.none": {
+      "comment": "Siri (spoken and shown): Pause Everything when nothing is active on the server, no confirmation: server name (07-32 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Auf %@ läuft gerade kein Download." } },
+        "en": { "stringUnit": { "state": "translated", "value": "Nothing is downloading on %@." } },
+        "es": { "stringUnit": { "state": "translated", "value": "No se está descargando nada en %@." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Aucun téléchargement en cours sur %@." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Nessun download in corso su %@." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%@ でダウンロード中のものはありません。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "В %@ сейчас ничего не загружается." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%@ 上没有正在进行的下载。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%@ 上沒有正在下載的項目。" } }
+      }
+    },
+    "intent.pause_all.title": {
+      "comment": "Shortcuts action title (07-32 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Alles auf einem Server pausieren" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Pause Everything on a Server" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Pausar todo en un servidor" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Tout mettre en pause sur un serveur" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Sospendi tutto su un server" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "サーバ上のすべてを一時停止" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Приостановить все на сервере" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "暂停服务器上的所有下载" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "暫停伺服器上的所有下載" } }
+      }
+    },
+    "intent.paused.confirmation": {
+      "comment": "Siri (spoken and shown): after Pause Download: name (07-31 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "%@ wurde pausiert." } },
+        "en": { "stringUnit": { "state": "translated", "value": "Paused %@." } },
+        "es": { "stringUnit": { "state": "translated", "value": "Se pausó %@." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "J’ai mis en pause %@." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Ho sospeso %@." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%@ を一時停止しました。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%@\" приостановлена." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "已暂停 %@。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "已暫停 %@。" } }
+      }
+    },
+    "intent.resume.title": {
+      "comment": "Shortcuts action title: (07-31 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Download fortsetzen" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Resume Download" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Reanudar descarga" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Reprendre le téléchargement" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Riprendi download" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを再開" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Возобновить загрузку" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "继续下载" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "繼續下載" } }
+      }
+    },
+    "intent.resumed.confirmation": {
+      "comment": "Siri (spoken and shown): after Resume Download: name (07-31 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "%@ wurde fortgesetzt." } },
+        "en": { "stringUnit": { "state": "translated", "value": "Resumed %@." } },
+        "es": { "stringUnit": { "state": "translated", "value": "Se reanudó %@." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "J’ai repris %@." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Ho ripreso %@." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%@ を再開しました。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%@\" возобновлена." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "已继续 %@。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "已繼續 %@。" } }
+      }
+    },
+    "intent.server.property.active": {
+      "comment": "Shortcuts (system UI): a server's moving downloads, a Get Server Status value (07-31 deviation, not in the Strings table). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Aktiv" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Active" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Activas" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Actifs" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Attivi" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "稼働中" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Активные" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "工作中" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "運作中" } }
+      }
+    },
+    "intent.server.property.completed": {
+      "comment": "Shortcuts (system UI): a server's finished downloads, a Get Server Status value (07-31 deviation, not in the Strings table). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Abgeschlossen" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Completed" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Completadas" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Terminés" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Completati" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "完了済み" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Завершённые" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "已完成" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "已完成" } }
+      }
+    },
+    "intent.server.property.paused": {
+      "comment": "Shortcuts (system UI): a server's paused downloads, a Get Server Status value (07-31 deviation, not in the Strings table). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Pausiert" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Paused" } },
+        "es": { "stringUnit": { "state": "translated", "value": "En pausa" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "En pause" } },
+        "it": { "stringUnit": { "state": "translated", "value": "In pausa" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "一時停止中" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Приостановленные" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "暂停中" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "已暫停" } }
+      }
+    },
+    "intent.server.property.total": {
+      "comment": "Shortcuts (system UI): a server's download count, a Get Server Status value (07-31 deviation, not in the Strings table). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Downloads" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Downloads" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Descargas" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Téléchargements" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Download" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ダウンロード" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Загрузки" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "下载总数" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "下載數量" } }
+      }
+    },
+    "intent.server.type_name": {
+      "comment": "Shortcuts (system UI): the server entity type Get Server Status returns (07-31 deviation, not in the Strings table). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Server" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Server" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Servidor" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Serveur" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Server" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "サーバ" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Сервер" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "服务器" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "伺服器" } }
+      }
+    },
+    "intent.server_removed.ask": {
+      "comment": "07-36 (owner decision). Siri asks (spoken and shown) which server, when the server the action named is gone and others remain. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "That server isn't in BitRemote anymore. Which server?" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Dieser Server ist nicht mehr in BitRemote vorhanden. Welcher Server?" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Ese servidor ya no está en BitRemote. ¿Qué servidor?" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Ce serveur n’est plus dans BitRemote. Quel serveur ?" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Questo server non è più in BitRemote. Quale server?" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "そのサーバは BitRemote から削除されています。どのサーバですか？" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Этого сервера больше нет в BitRemote. Какой сервер?" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "该服务器已不在 BitRemote 中。哪台服务器？" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "該伺服器已不在 BitRemote 中。哪台伺服器？" } }
+      }
+    },
+    "intent.server_removed.dialog": {
+      "comment": "Siri (spoken and shown): the server Add Download was sent to is no longer in BitRemote, though other servers may be. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Dieser Server ist nicht mehr in BitRemote vorhanden." } },
+        "en": { "stringUnit": { "state": "translated", "value": "That server isn't in BitRemote anymore." } },
+        "es": { "stringUnit": { "state": "translated", "value": "Ese servidor ya no está en BitRemote." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Ce serveur n’est plus dans BitRemote." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Questo server non è più in BitRemote." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "そのサーバは BitRemote から削除されています。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Этого сервера больше нет в BitRemote." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "该服务器已不在 BitRemote 中。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "該伺服器已不在 BitRemote 中。" } }
+      }
+    },
+    "intent.status.complete.dialog": {
+      "comment": "Siri (spoken and shown): a finished download's status: name (07-31 deviation, not in the Strings table). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "%@ ist fertig." } },
+        "en": { "stringUnit": { "state": "translated", "value": "%@ is complete." } },
+        "es": { "stringUnit": { "state": "translated", "value": "%@ ha terminado." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Le téléchargement %@ est terminé." } },
+        "it": { "stringUnit": { "state": "translated", "value": "%@ è completato." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%@ は完了しました。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%@\" завершена." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%@ 已完成。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%@ 已完成。" } }
+      }
+    },
+    "intent.status.dialog": {
+      "comment": "Siri (spoken and shown): a moving download's status: name, percent, speed, time left (07-31 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "%1$@ steht bei %2$@, %3$@, noch etwa %4$@." } },
+        "en": { "stringUnit": { "state": "translated", "value": "%1$@ is at %2$@, %3$@, about %4$@ left." } },
+        "es": { "stringUnit": { "state": "translated", "value": "%1$@ está al %2$@, a %3$@. Quedan alrededor de %4$@." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "%1$@ en est à %2$@, à %3$@, il reste environ %4$@." } },
+        "it": { "stringUnit": { "state": "translated", "value": "%1$@ è al %2$@ a %3$@, mancano circa %4$@." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%1$@ は %2$@ 完了、速度 %3$@、残り約 %4$@ です。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%1$@\": %2$@, %3$@, до завершения примерно %4$@." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@ 已下载 %2$@，速度 %3$@，大约还剩 %4$@。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@ 已完成 %2$@，速度 %3$@，大約還剩 %4$@。" } }
+      }
+    },
+    "intent.status.no_eta.dialog": {
+      "comment": "Siri (spoken and shown): a moving download's status when the server gives no time left: name, percent, speed (07-31 deviation, not in the Strings table). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "%1$@ steht bei %2$@, %3$@." } },
+        "en": { "stringUnit": { "state": "translated", "value": "%1$@ is at %2$@, %3$@." } },
+        "es": { "stringUnit": { "state": "translated", "value": "%1$@ está al %2$@, a %3$@." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "%1$@ en est à %2$@, à %3$@." } },
+        "it": { "stringUnit": { "state": "translated", "value": "%1$@ è al %2$@ a %3$@." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%1$@ は %2$@ 完了、速度 %3$@ です。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%1$@\": %2$@, %3$@." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@ 已下载 %2$@，速度 %3$@。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@ 已完成 %2$@，速度 %3$@。" } }
+      }
+    },
+    "intent.status.paused.dialog": {
+      "comment": "Siri (spoken and shown): a paused download's status: name, percent (07-31 deviation, not in the Strings table). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "%1$@ ist bei %2$@ pausiert." } },
+        "en": { "stringUnit": { "state": "translated", "value": "%1$@ is paused at %2$@." } },
+        "es": { "stringUnit": { "state": "translated", "value": "%1$@ está en pausa al %2$@." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "%1$@ est en pause à %2$@." } },
+        "it": { "stringUnit": { "state": "translated", "value": "%1$@ è in pausa al %2$@." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%1$@ は %2$@ で一時停止中です。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%1$@\" приостановлена на отметке %2$@." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@ 已暂停，进度 %2$@。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@ 已暫停，進度 %2$@。" } }
+      }
+    },
+    "intent.status.saved.dialog": {
+      "comment": "Siri (spoken and shown): a status line when its server did not answer in time, so the numbers are the last saved ones: server name, then the usual status line. Used for one download's status (WR-04) and for a server's counts (DW-05). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "%1$@ hat nicht geantwortet. Hier ist der zuletzt gespeicherte Status: %2$@" } },
+        "en": { "stringUnit": { "state": "translated", "value": "%1$@ didn't answer, so here's the last saved status: %2$@" } },
+        "es": { "stringUnit": { "state": "translated", "value": "%1$@ no respondió, así que este es el último estado guardado: %2$@" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "%1$@ n’a pas répondu ; voici le dernier état enregistré : %2$@" } },
+        "it": { "stringUnit": { "state": "translated", "value": "%1$@ non ha risposto, quindi questo è l’ultimo stato salvato: %2$@" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%1$@ から応答がなかったため、最後に保存された状態をお伝えします。%2$@" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Клиент \"%1$@\" не ответил, поэтому вот последний сохранённый статус: %2$@" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@ 没有响应，以下是最后保存的状态：%2$@" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@ 沒有回應，以下是最後儲存的狀態：%2$@" } }
+      }
+    },
+    "intent.status.state.dialog": {
+      "comment": "Siri (spoken and shown): the status of a download seeding, checking, moving or in error: name, state name, percent (07-31 deviation, not in the Strings table). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "%1$@: %2$@, %3$@." } },
+        "en": { "stringUnit": { "state": "translated", "value": "%1$@: %2$@, %3$@." } },
+        "es": { "stringUnit": { "state": "translated", "value": "%1$@: %2$@, %3$@." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "%1$@ : %2$@, %3$@." } },
+        "it": { "stringUnit": { "state": "translated", "value": "%1$@: %2$@, %3$@." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%1$@: %2$@、%3$@ です。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%1$@\": %2$@, %3$@." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@：%2$@，%3$@。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@：%2$@，進度 %3$@。" } }
+      }
+    },
+    "intent.stopped.pause.dialog": {
+      "comment": "07-36 (owner decision). Siri (spoken and shown): aria2 holds the download only as a result (complete, error or removed), so it cannot be paused: download name (%1$@), server name (%2$@). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "%1$@ has stopped, so %2$@ can't pause it." } },
+        "de": { "stringUnit": { "state": "translated", "value": "%1$@ wurde bereits beendet, deshalb kann %2$@ den Download nicht pausieren." } },
+        "es": { "stringUnit": { "state": "translated", "value": "%1$@ se ha detenido, así que %2$@ no puede pausar la descarga." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Le téléchargement %1$@ est arrêté, %2$@ ne peut donc pas le mettre en pause." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Il download %1$@ si è fermato, quindi %2$@ non può sospenderlo." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%1$@ は停止しているため、%2$@ で一時停止できません。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%1$@\" остановлена, поэтому %2$@ не может её приостановить." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@ 已停止，因此 %2$@ 无法暂停。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@ 已停止，因此 %2$@ 無法暫停。" } }
+      }
+    },
+    "intent.stopped.resume.dialog": {
+      "comment": "07-36 (owner decision). Siri (spoken and shown): the same for resume: server name (%1$@), download name (%2$@). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "%2$@ has stopped, so %1$@ can't resume it." } },
+        "de": { "stringUnit": { "state": "translated", "value": "%2$@ wurde bereits beendet, deshalb kann %1$@ den Download nicht fortsetzen." } },
+        "es": { "stringUnit": { "state": "translated", "value": "%2$@ se ha detenido, así que %1$@ no puede reanudar la descarga." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Le téléchargement %2$@ est arrêté, %1$@ ne peut donc pas le reprendre." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Il download %2$@ si è fermato, quindi %1$@ non può riprenderlo." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%2$@ は停止しているため、%1$@ で再開できません。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%2$@\" остановлена, поэтому %1$@ не может её возобновить." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%2$@ 已停止，因此 %1$@ 无法继续。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%2$@ 已停止，因此 %1$@ 無法繼續。" } }
+      }
+    },
+    "intent.task_gone.dialog": {
+      "comment": "07-36 (owner decision). Siri (spoken and shown): the download a tile, shortcut or monitor points at is no longer on its server: download name (%1$@), server name (%2$@). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "%1$@ isn't on %2$@ anymore." } },
+        "de": { "stringUnit": { "state": "translated", "value": "%1$@ ist nicht mehr auf %2$@." } },
+        "es": { "stringUnit": { "state": "translated", "value": "%1$@ ya no está en %2$@." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "%1$@ n’est plus sur %2$@." } },
+        "it": { "stringUnit": { "state": "translated", "value": "%1$@ non è più su %2$@." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%1$@ は %2$@ にもうありません。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Загрузки \"%1$@\" больше нет в %2$@." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@ 已不在 %2$@ 上。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@ 已不在 %2$@ 上。" } }
+      }
+    },
+    "intent.too_many.dialog": {
+      "comment": "07-36 (owner decision, copywriter). Siri (spoken and shown): the line above the picker of the first 10 downloads when more than 10 match: the word said (%@). The picker ends with intent.narrow.option. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "\"%@\" passt zu mehr als 10 Downloads. Wählen Sie einen dieser 10 aus oder versuchen Sie ein genaueres Wort." } },
+        "en": { "stringUnit": { "state": "translated", "value": "\"%@\" matches more than 10 downloads. Pick one of these 10, or try a more specific word." } },
+        "es": { "stringUnit": { "state": "translated", "value": "\"%@\" coincide con más de 10 descargas. Elige una de estas 10 o prueba con una palabra más concreta." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "\"%@\" correspond à plus de 10 téléchargements. Choisissez-en un parmi ces 10, ou essayez un mot plus précis." } },
+        "it": { "stringUnit": { "state": "translated", "value": "\"%@\" corrisponde a più di 10 download. Scegline uno tra questi 10 o prova con una parola più specifica." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "\"%@\" に一致するダウンロードが 10 件を超えています。この 10 件から選ぶか、もっと絞り込める単語を試してください。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Под \"%@\" подходит больше 10 загрузок. Выберите одну из этих 10 или попробуйте более точное слово." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "与 \"%@\" 匹配的下载超过 10 个。请从这 10 个中选择，或换一个更具体的关键词。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "符合 \"%@\" 的下載超過 10 個。請從這 10 個中選擇，或換一個更具體的關鍵字。" } }
+      }
+    },
+    "intent.too_many.final": {
+      "comment": "07-36 (owner decisions, copywriter). Siri (spoken and shown): final line after the user tried another word three times and more than 10 downloads still match. Sends nothing. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "More than 10 downloads still match. Try again with a more specific word." } },
+        "de": { "stringUnit": { "state": "translated", "value": "Es passen immer noch mehr als 10 Downloads. Versuchen Sie es erneut mit einem genaueren Wort." } },
+        "es": { "stringUnit": { "state": "translated", "value": "Siguen coincidiendo más de 10 descargas. Vuelve a intentarlo con una palabra más concreta." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Plus de 10 téléchargements correspondent encore. Réessayez avec un mot plus précis." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Corrispondono ancora più di 10 download. Riprova con una parola più specifica." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "一致するダウンロードがまだ 10 件を超えています。もっと絞り込める単語で、もう一度お試しください。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Всё ещё подходит больше 10 загрузок. Повторите попытку с более точным словом." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "仍有超过 10 个下载匹配。请换一个更具体的关键词再试一次。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "仍有超過 10 個下載符合。請換一個更具體的關鍵字再試一次。" } }
+      }
+    },
+    "intent.unlock_first.dialog": {
+      "comment": "Siri (spoken and shown): before the first unlock since restart, when the Keychain cannot be read (07-31 Strings, UI-SPEC §9.1). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Entsperren Sie zuerst Ihr Gerät und versuchen Sie es dann erneut." } },
+        "en": { "stringUnit": { "state": "translated", "value": "Unlock your device first, then try again." } },
+        "es": { "stringUnit": { "state": "translated", "value": "Desbloquea primero el dispositivo y vuelve a intentarlo." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Déverrouillez d’abord votre appareil, puis réessayez." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Prima sblocca il dispositivo, poi riprova." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "先にデバイスのロックを解除してから、もう一度お試しください。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Сначала разблокируйте устройство, затем повторите попытку." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "请先解锁你的设备，然后再试一次。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "請先將裝置解鎖，然後再試一次。" } }
+      }
+    },
+    "intent.unreachable.all.dialog": {
+      "comment": "07-36 (owner decision). Siri (spoken and shown): several servers, and none answered. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "None of your servers answered. Try again later." } },
+        "de": { "stringUnit": { "state": "translated", "value": "Keiner Ihrer Server hat geantwortet. Versuchen Sie es später erneut." } },
+        "es": { "stringUnit": { "state": "translated", "value": "Ninguno de tus servidores respondió. Vuelve a intentarlo más tarde." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Aucun de vos serveurs n’a répondu. Réessayez plus tard." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Nessuno dei tuoi server ha risposto. Riprova più tardi." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "どのサーバからも応答がありませんでした。しばらくしてからもう一度お試しください。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Ни один из ваших серверов не ответил. Повторите попытку позже." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "你的服务器都没有响应。请稍后再试。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "你的伺服器都沒有回應。請稍後再試。" } }
+      }
+    },
+    "intent.unreachable.one.dialog": {
+      "comment": "07-36 (owner decision). Siri (spoken and shown): the server did not answer and nothing is saved for it, so opening the app cannot help: server name (%@). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "%@ didn't answer. Try again later." } },
+        "de": { "stringUnit": { "state": "translated", "value": "%@ hat nicht geantwortet. Versuchen Sie es später erneut." } },
+        "es": { "stringUnit": { "state": "translated", "value": "%@ no respondió. Vuelve a intentarlo más tarde." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "%@ n’a pas répondu. Réessayez plus tard." } },
+        "it": { "stringUnit": { "state": "translated", "value": "%@ non ha risposto. Riprova più tardi." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%@ から応答がありませんでした。しばらくしてからもう一度お試しください。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Сервер \"%@\" не ответил. Повторите попытку позже." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%@ 没有响应。请稍后再试。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%@ 沒有回應。請稍後再試。" } }
+      }
+    },
+    "intent.which_download.pick": {
+      "comment": "07-36 (owner decision, copywriter). Siri (spoken and shown): the line above the picker of two to ten matching downloads: the word said (%@). No count, so no plural. In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "These downloads match \"%@\". Which one?" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Diese Downloads passen zu \"%@\". Welcher davon?" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Estas descargas coinciden con \"%@\". ¿Cuál?" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Ces téléchargements correspondent à \"%@\". Lequel ?" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Questi download corrispondono a \"%@\". Quale?" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "\"%@\" に一致するダウンロードです。どれにしますか？" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Эти загрузки соответствуют \"%@\". Какую выбрать?" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "以下下载与 \"%@\" 匹配。选择哪一个？" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "以下下載符合 \"%@\"。要選擇哪一個？" } }
+      }
+    },
+    "intent.which_download.prompt": {
+      "comment": "Siri (spoken and shown): the first question, asked when no download is given. Says any word from the download's name works (07-36, owner decision, product lead, copywriter). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Welcher Download? Ein beliebiges Wort aus dem Namen genügt." } },
+        "en": { "stringUnit": { "state": "translated", "value": "Which download? Any word from its name works." } },
+        "es": { "stringUnit": { "state": "translated", "value": "¿Qué descarga? Basta con cualquier palabra del nombre." } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Quel téléchargement ? N’importe quel mot de son nom suffit." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Quale download? Basta una parola qualsiasi del nome." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "どのダウンロードですか？名前の一部の単語だけでもかまいません。" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Какую загрузку? Достаточно любого слова из названия." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "哪个下载？名称中的任意关键词即可。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "哪個下載項目？名稱中的任一關鍵字即可。" } }
+      }
+    },
+    "intent.which_server.prompt": {
+      "comment": "Siri prompt: Pause Everything on a Server when more than one server is saved and none is named (07-32 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Welcher Server?" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Which server?" } },
+        "es": { "stringUnit": { "state": "translated", "value": "¿Qué servidor?" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Quel serveur ?" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Quale server?" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "どのサーバですか？" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Какой сервер?" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "哪台服务器？" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "哪台伺服器？" } }
+      }
+    },
+    "quit_confirmation.cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Cancel" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "キャンセル" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Отмена" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "取消" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "取消" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Abbrechen" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Cancelar" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Annuler" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Annulla" } }
+      }
+    },
+    "quit_confirmation.confirm": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Quit" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "終了" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Выйти" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "退出" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "退出" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Beenden" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Salir" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Quitter" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Esci" } }
+      }
+    },
+    "quit_confirmation.message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": { "stringUnit": { "state": "translated", "value": "%lld task is still being monitored. Quitting stops monitoring." } },
+              "other": { "stringUnit": { "state": "translated", "value": "%lld tasks are still being monitored. Quitting stops monitoring." } }
+            }
+          }
+        },
+        "ja": { "stringUnit": { "state": "translated", "value": "%lld 件のタスクを監視中です。終了すると監視を停止します。" } },
+        "ru": {
+          "variations": {
+            "plural": {
+              "one": { "stringUnit": { "state": "translated", "value": "%lld задача всё ещё отслеживается. При выходе мониторинг остановится." } },
+              "few": { "stringUnit": { "state": "translated", "value": "%lld задачи всё ещё отслеживаются. При выходе мониторинг остановится." } },
+              "many": { "stringUnit": { "state": "translated", "value": "%lld задач всё ещё отслеживаются. При выходе мониторинг остановится." } },
+              "other": { "stringUnit": { "state": "translated", "value": "%lld задачи всё ещё отслеживаются. При выходе мониторинг остановится." } }
+            }
+          }
+        },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "仍有 %lld 个任务在监控中。退出将停止监控。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "仍有 %lld 個任務在監控中。退出將停止監控。" } },
+        "de": {
+          "variations": {
+            "plural": {
+              "one": { "stringUnit": { "state": "translated", "value": "%lld Download-Auftrag wird noch überwacht. Beim Beenden wird die Überwachung gestoppt." } },
+              "other": { "stringUnit": { "state": "translated", "value": "%lld Download-Aufträge werden noch überwacht. Beim Beenden wird die Überwachung gestoppt." } }
+            }
+          }
+        },
+        "es": {
+          "variations": {
+            "plural": {
+              "one": { "stringUnit": { "state": "translated", "value": "%lld tarea de descarga sigue en supervisión. Al salir, se detendrá la supervisión." } },
+              "other": { "stringUnit": { "state": "translated", "value": "%lld tareas de descarga siguen en supervisión. Al salir, se detendrá la supervisión." } }
+            }
+          }
+        },
+        "fr": {
+          "variations": {
+            "plural": {
+              "one": { "stringUnit": { "state": "translated", "value": "%lld tâche de téléchargement est toujours surveillée. Quitter arrêtera la surveillance." } },
+              "other": { "stringUnit": { "state": "translated", "value": "%lld tâches de téléchargement sont toujours surveillées. Quitter arrêtera la surveillance." } }
+            }
+          }
+        },
+        "it": {
+          "variations": {
+            "plural": {
+              "one": { "stringUnit": { "state": "translated", "value": "%lld attività di download è ancora monitorata. Uscendo, il monitoraggio verrà interrotto." } },
+              "other": { "stringUnit": { "state": "translated", "value": "%lld attività di download sono ancora monitorate. Uscendo, il monitoraggio verrà interrotto." } }
+            }
+          }
+        }
+      }
+    },
+    "quit_confirmation.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Quit and stop monitoring?" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "終了して監視を停止しますか？" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Выйти и остановить мониторинг?" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "退出并停止监控？" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "退出並停止監控？" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Beenden und Überwachung stoppen?" } },
+        "es": { "stringUnit": { "state": "translated", "value": "¿Salir y detener la supervisión?" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Quitter et arrêter la surveillance ?" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Uscire e interrompere il monitoraggio?" } }
+      }
+    },
+    "shortcut.title.add": {
+      "comment": "App Shortcut tile title in Shortcuts and Spotlight (07-32 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Download hinzufügen" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Add Download" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Añadir descarga" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Ajouter un téléchargement" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Aggiungi download" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを追加" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Добавить загрузку" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "添加下载" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "新增下載" } }
+      }
+    },
+    "shortcut.title.check": {
+      "comment": "App Shortcut tile title in Shortcuts and Spotlight (07-32 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Download prüfen" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Check Download" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Consultar descarga" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Vérifier le téléchargement" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Controlla download" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを確認" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Проверить загрузку" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "查看下载" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "檢查下載" } }
+      }
+    },
+    "shortcut.title.get_status": {
+      "comment": "App Shortcut tile title in Shortcuts and Spotlight (07-32 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Serverstatus" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Server Status" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Estado del servidor" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "État du serveur" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Stato del server" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "サーバの状態" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Статус сервера" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "服务器状态" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "伺服器狀態" } }
+      }
+    },
+    "shortcut.title.monitor": {
+      "comment": "App Shortcut tile title in Shortcuts and Spotlight (07-32 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Download überwachen" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Monitor Download" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Supervisar descarga" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Surveiller le téléchargement" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Monitora download" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを監視" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Следить за загрузкой" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "监控下载" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "監控下載" } }
+      }
+    },
+    "shortcut.title.open": {
+      "comment": "App Shortcut tile title in Shortcuts and Spotlight (07-32 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Download öffnen" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Open Download" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Abrir descarga" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Ouvrir le téléchargement" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Apri download" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを開く" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Открыть загрузку" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "打开下载" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "打開下載" } }
+      }
+    },
+    "shortcut.title.pause": {
+      "comment": "App Shortcut tile title in Shortcuts and Spotlight (07-32 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Download pausieren" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Pause Download" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Pausar descarga" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Mettre en pause le téléchargement" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Sospendi download" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを一時停止" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Приостановить загрузку" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "暂停下载" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "暫停下載" } }
+      }
+    },
+    "shortcut.title.pause_all": {
+      "comment": "App Shortcut tile title in Shortcuts and Spotlight (07-32 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Alles pausieren" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Pause Everything" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Pausar todo" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Tout mettre en pause" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Sospendi tutto" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "すべてを一時停止" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Приостановить все" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "全部暂停" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "全部暫停" } }
+      }
+    },
+    "shortcut.title.resume": {
+      "comment": "App Shortcut tile title in Shortcuts and Spotlight (07-32 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Download fortsetzen" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Resume Download" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Reanudar descarga" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Reprendre le téléchargement" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Riprendi download" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを再開" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Возобновить загрузку" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "继续下载" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "繼續下載" } }
+      }
+    },
+    "snippet.line.complete": {
+      "comment": "Siri status snippet: third line of a finished download (07-31 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Abgeschlossen" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Complete" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Completado" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Terminé" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Completato" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "完了" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Завершено" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "已完成" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "已完成" } }
+      }
+    },
+    "snippet.line.paused": {
+      "comment": "Siri status snippet: third line of a paused download: percent (07-31 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Pausiert bei %@" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Paused at %@" } },
+        "es": { "stringUnit": { "state": "translated", "value": "En pausa al %@" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "En pause à %@" } },
+        "it": { "stringUnit": { "state": "translated", "value": "In pausa al %@" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%@ で一時停止中" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "На паузе: %@" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "暂停于 %@" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "已暫停於 %@" } }
+      }
+    },
+    "snippet.monitor": {
+      "comment": "Siri status snippet button (iOS): opens the app and monitors the download (07-31 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Überwachen" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Monitor" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Supervisar" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Surveiller" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Monitora" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "監視" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Следить" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "监控" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "監控" } }
+      }
+    },
+    "snippet.open": {
+      "comment": "Siri status snippet button: opens the app at the download's server (07-31 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Öffnen" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Open" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Abrir" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Ouvrir" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Apri" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "開く" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Открыть" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "打开" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "打開" } }
+      }
+    },
+    "snippet.pause": {
+      "comment": "Siri status snippet button: pauses the download (07-31 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Pausieren" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Pause" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Pausar" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Mettre en pause" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Sospendi" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "一時停止" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Пауза" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "暂停" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "暫停" } }
+      }
+    },
+    "snippet.resume": {
+      "comment": "Siri status snippet button: resumes the download (07-31 Strings). In the app's catalog because App Intents read it from the app bundle.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": { "stringUnit": { "state": "translated", "value": "Fortsetzen" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Resume" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Reanudar" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Reprendre" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Riprendi" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "再開" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Возобновить" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "继续" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "繼續" } }
+      }
+    }
+  },
+  "version": "1.0"
+}

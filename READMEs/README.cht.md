@@ -19,14 +19,17 @@
 ## App Store
 https://apps.apple.com/app/id6477765303
 
+## 網站
+https://bitremote.app
+
 ## 📢 徵集翻譯 📢
 如果您願意協助翻譯這個應用程式，請不吝提交 Pull Request。
 
-App Strings: [{lang}.lproj](/Strings)
+App Strings: [{module}/Resources/Localizable.xcstrings](/AppPackage/Sources), [App/Localizable.xcstrings](/App/Localizable.xcstrings), [WidgetExtension/Localizable.xcstrings](/WidgetExtension/Localizable.xcstrings)
 
 GitHub Readme: [README.{lang}.md](/READMEs)
 
-Website `bitremote.app`: [{lang}.json](https://github.com/BitRemoteApp/bitremote-website/tree/main/src/messages)
+Website `bitremote.app`: 請透過下方任一管道與我們聯絡。
 
 ### 貢獻者
 | | |

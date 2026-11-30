@@ -1,0 +1,208 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "monitoring_status.accessibility_label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Task monitoring status" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "タスク監視の状況" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Состояние мониторинга задач" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "任务监控状态" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "任務監控狀態" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Status der Auftragsüberwachung" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Estado de supervisión de tareas" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "État de la surveillance des tâches" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Stato del monitoraggio attività" } }
+      }
+    },
+    "no_monitored_tasks": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "No Monitored Tasks" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "監視中のタスクがありません" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Нет отслеживаемых задач" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "无监控任务" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "無監控任務" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Keine überwachten Download-Aufträge" } },
+        "es": { "stringUnit": { "state": "translated", "value": "No hay tareas supervisadas" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Aucune tâche surveillée" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Nessuna attività monitorata" } }
+      }
+    },
+    "quit": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quit"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "終了"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выйти"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beenden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salir"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitter"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esci"
+          }
+        }
+      }
+    },
+    "show.app": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show BitRemote"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote を開く"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открыть BitRemote"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开 BitRemote"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開啟 BitRemote"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote anzeigen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar BitRemote"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher BitRemote"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra BitRemote"
+          }
+        }
+      }
+    },
+    "stop_all": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Stop All" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "すべて停止" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Остановить все" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "全部停止" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "全部停止" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Alle stoppen" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Detener todo" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Tout arrêter" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Interrompi tutto" } }
+      }
+    },
+    "task_monitoring": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Task Monitoring" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "タスクモニタリング" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Мониторинг задач" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "任务监控" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "任務監控" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Auftragsüberwachung" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Supervisión de tareas" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Surveillance des tâches" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Monitoraggio attività" } }
+      }
+    },
+    "task_monitoring_settings.accessibility_label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Task Monitoring settings" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "タスクモニタリングの設定" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Настройки мониторинга задач" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "任务监控设置" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "任務監控設定" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Einstellungen für die Auftragsüberwachung" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Ajustes de supervisión de tareas" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Réglages de surveillance des tâches" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Impostazioni di monitoraggio attività" } }
+      }
+    },
+    "updated_format": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Updated %@" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "更新: %@" } },
+        "ru": { "stringUnit": { "state": "translated", "value": "Обновлено %@" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "更新于 %@" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "更新於 %@" } },
+        "de": { "stringUnit": { "state": "translated", "value": "Aktualisiert %@" } },
+        "es": { "stringUnit": { "state": "translated", "value": "Actualizado %@" } },
+        "fr": { "stringUnit": { "state": "translated", "value": "Actualisé %@" } },
+        "it": { "stringUnit": { "state": "translated", "value": "Aggiornato %@" } }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,1191 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "accept_terms": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I accept %@ and %@."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "私は、%@と%@に同意します。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Я принимаю %@ и %@."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我同意%@和%@。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我同意%@與%@。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ich akzeptiere %@ und %@."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acepto %@ y %@."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "J’accepte %@ et %@."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accetto %@ e %@."
+          }
+        }
+      }
+    },
+    "all_your_clients_in_one_app": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Ihre Clients in einer App"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All Your Clients in One App"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos tus clientes en una sola app"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tous vos clients dans une seule app"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tutti i tuoi client in una sola app"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべてのクライアントを 1 つのアプリで"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Все ваши клиенты в одном приложении"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一个 App 管理所有客户端"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一個 App 管理所有用戶端"
+          }
+        }
+      }
+    },
+    "all_your_clients_in_one_app_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwalten Sie aria2, qBittorrent, Transmission, Synology Download Station und QNAP Download Station an einem Ort."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manage aria2, qBittorrent, Transmission, Synology Download Station, and QNAP Download Station from one place."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestiona aria2, qBittorrent, Transmission, Synology Download Station y QNAP Download Station desde un solo lugar."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gérez aria2, qBittorrent, Transmission, Synology Download Station et QNAP Download Station depuis un seul endroit."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestisci aria2, qBittorrent, Transmission, Synology Download Station e QNAP Download Station da un unico posto."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "aria2、qBittorrent、Transmission、Synology Download Station、QNAP Download Station を 1 か所で管理できます。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Управляйте aria2, qBittorrent, Transmission, Synology Download Station и QNAP Download Station из одного места."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "aria2、qBittorrent、Transmission、Synology Download Station、QNAP Download Station，都在同一个地方管理。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "aria2、qBittorrent、Transmission、Synology Download Station、QNAP Download Station，都在同一個地方管理。"
+          }
+        }
+      }
+    },
+    "analytics_choice.dont_share": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht teilen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Don't Share"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No compartir"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ne pas partager"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non condividere"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "共有しない"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не делиться"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不分享"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不分享"
+          }
+        }
+      }
+    },
+    "analytics_choice.dont_share_body": {
+      "comment": "COPY PENDING (the English is settled). The Don't Share card's text, under its title: what this choice holds back. What both choices send is in the note.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Es werden keine Nutzungsdaten gesendet."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send nothing about how you use the app."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No se envía ningún dato de uso."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Aucune donnée d’utilisation n’est envoyée."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Non viene inviato alcun dato di utilizzo."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "利用状況は送信しません。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Данные об использовании не отправляются."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "不发送任何使用数据。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "不會傳送任何使用狀況資料。"
+          }
+        }
+      }
+    },
+    "analytics_choice.group": {
+      "comment": "The accessibility label of the two choice cards as one group. Equal to the Settings switch label in every locale.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analysedaten teilen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share Analytics Data"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compartir datos de análisis"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partager les données d’analyse"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Condividi dati di analisi"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分析データを共有"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Делиться данными аналитики"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分享分析数据"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分享分析資料"
+          }
+        }
+      }
+    },
+    "analytics_choice.lead": {
+      "comment": "COPY PENDING (the English is settled). The text under the choice page's title.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sie entscheiden, ob Sie Nutzungsdaten mit BitRemote teilen. Die gesendeten Daten enthalten nie Serveradressen, Auftragsnamen oder Passwörter."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose whether BitRemote may learn how you use the app. Server addresses, task names and passwords are never included."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tú decides si compartes con BitRemote tus datos de uso. Los datos que se envían nunca contienen direcciones de servidores, nombres de tareas ni contraseñas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "À vous de décider si vous souhaitez partager vos données d’utilisation avec BitRemote. Les données envoyées ne contiennent jamais d’adresse de serveur, de nom de tâche ni de mot de passe."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Decidi tu se condividere con BitRemote i tuoi dati di utilizzo. I dati inviati non contengono mai indirizzi di server, nomi di attività o password."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "アプリの利用状況を BitRemote と共有するかどうかをお選びください。共有するデータに、サーバのアドレス、タスク名、パスワードは含まれません。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Вы сами решаете, делиться ли с BitRemote данными об использовании приложения. Отправляемые данные никогда не содержат ни адресов серверов, ни названий задач, ни паролей."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "是否与 BitRemote 分享你的使用数据，由你决定。分享的数据绝不包含服务器地址、任务名称或密码。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "是否與 BitRemote 分享你的使用狀況，由你決定。分享的內容絕不會包含伺服器位址、任務名稱或密碼。"
+          }
+        }
+      }
+    },
+    "analytics_choice.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In beiden Fällen zählt BitRemote diese Installation einmal und sendet Absturzberichte. Sie können das jederzeit in den allgemeinen Einstellungen ändern."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Either way, BitRemote counts this install once and sends crash reports. You can change this anytime in General settings."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En cualquier caso, BitRemote cuenta esta instalación una vez y envía informes de fallos. Puedes cambiarlo cuando quieras en los ajustes generales."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dans tous les cas, BitRemote compte cette installation une seule fois et envoie les rapports de plantage. Vous pouvez modifier ce choix à tout moment dans les réglages généraux."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In ogni caso, BitRemote conta questa installazione una sola volta e invia i rapporti sugli arresti anomali. Puoi cambiare questa scelta in qualsiasi momento nelle impostazioni generali."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "どちらを選んでも、このインストールは 1 回だけカウントされ、クラッシュレポートは送信されます。この設定は「設定」の「全般」でいつでも変更できます。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В любом случае BitRemote один раз учитывает эту установку и отправляет отчёты о сбоях. Изменить это можно в любой момент в основных настройках."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无论如何选择，BitRemote 都会统计一次本次安装，并发送崩溃报告。你可以随时在“设置”的“一般”中更改。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無論如何選擇，BitRemote 都會計算一次本次安裝，並傳送崩潰報告。你可以隨時在「設定」的「一般」中更改。"
+          }
+        }
+      }
+    },
+    "analytics_choice.share": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teilen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compartir"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partager"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Condividi"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "共有する"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Делиться"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分享"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分享"
+          }
+        }
+      }
+    },
+    "analytics_choice.share_body": {
+      "comment": "COPY PENDING (the English is settled). The Share card's text, under its title: what this choice sends. What both choices send is in the note.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nutzungsdaten sowie Angaben zu Gerät, App-Version und Abonnement werden gesendet."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send how you use the app, with details about your device, app version and subscription."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Se envían tus datos de uso, además de información sobre el dispositivo, la versión de la app y la suscripción."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Vos données d’utilisation sont envoyées, ainsi que des informations sur l’appareil, la version de l’app et l’abonnement."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Vengono inviati i tuoi dati di utilizzo, oltre a informazioni sul dispositivo, sulla versione dell’app e sull’abbonamento."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "利用状況に加えて、デバイス、アプリのバージョン、サブスクリプションに関する情報を送信します。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Отправляются данные об использовании, а также сведения об устройстве, о версии приложения и о подписке."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "发送使用数据，以及设备、App 版本和订阅信息。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "會傳送使用狀況資料，以及裝置、App 版本與訂閱的相關資訊。"
+          }
+        }
+      }
+    },
+    "analytics_choice.title": {
+      "comment": "COPY PENDING (the English is settled). The choice page's title. %@ is the app name, drawn in the tint on a line of its own, as on the welcome page (key onboarding).",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@\nbesser machen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Help Improve\n%@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ayuda a mejorar\n%@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Contribuez à améliorer\n%@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Aiuta a migliorare\n%@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ の\n改善にご協力を"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Помогите улучшить\n%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "帮助改进\n%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "協助改善\n%@"
+          }
+        }
+      }
+    },
+    "full_control_over_every_task": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volle Kontrolle über jeden Download-Auftrag"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full Control over Every Task"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Control total de cada tarea"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un contrôle total sur chaque tâche"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controllo totale su ogni attività"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべてのタスクを思いどおりに"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Полный контроль над каждой задачей"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每个任务都在掌控之中"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每個任務都在掌控之中"
+          }
+        }
+      }
+    },
+    "full_control_over_every_task_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halten Sie Download-Aufträge an, setzen Sie sie fort, löschen, filtern und sortieren Sie sie, und fügen Sie jederzeit neue hinzu."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pause, resume, delete, filter, and sort tasks, and add new ones whenever you need."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pausa, reanuda, elimina, filtra y ordena tareas, y añade otras nuevas cuando lo necesites."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mettez en pause, reprenez, supprimez, filtrez et triez vos tâches, et ajoutez-en de nouvelles quand vous le souhaitez."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sospendi, riprendi, elimina, filtra e ordina le attività, e aggiungine di nuove quando vuoi."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タスクの一時停止、再開、削除、絞り込み、並べ替えができ、いつでも新しいタスクを追加できます。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Приостанавливайте, возобновляйте, удаляйте, фильтруйте и сортируйте задачи и добавляйте новые, когда нужно."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂停、继续、删除、筛选、排序任务，随时都能添加任务。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暫停、繼續、刪除、篩選、排序任務，隨時都能新增任務。"
+          }
+        }
+      }
+    },
+    "integrated_with_your_system": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nahtlos in Ihr System integriert"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integrated with Your System"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integrada con tu sistema"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intégrée à votre système"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integrata con il tuo sistema"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "システムと緊密に連携"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Интеграция с системой"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "与系统紧密整合"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "與系統緊密整合"
+          }
+        }
+      }
+    },
+    "integrated_with_your_system_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fügen Sie Download-Aufträge aus geteilten Dateien hinzu, verfolgen Sie Downloads auf dem Sperrbildschirm, in der Dynamic Island oder in der Menüleiste des Mac, nutzen Sie Widgets und lassen Sie sich benachrichtigen, sobald sie abgeschlossen sind."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add tasks from shared files, follow downloads on the Lock Screen, in the Dynamic Island, or in the Mac menu bar, use widgets, and get notified when they finish."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añade tareas desde archivos compartidos, sigue las descargas en la pantalla bloqueada, en la Dynamic Island o en la barra de menús del Mac, usa widgets y recibe una notificación cuando terminen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajoutez des tâches depuis les fichiers partagés, suivez les téléchargements sur l’écran verrouillé, dans la Dynamic Island ou dans la barre des menus du Mac, utilisez des widgets et recevez une notification lorsqu’ils sont terminés."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiungi attività dai file condivisi, segui i download nella schermata di blocco, nella Dynamic Island o nella barra dei menu del Mac, usa i widget e ricevi una notifica quando terminano."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ファイルを共有するだけでタスクを追加できます。ダウンロードはロック画面、Dynamic Island、Mac のメニューバーやウィジェットで確認でき、完了時には通知が届きます。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добавляйте задачи, поделившись файлом, следите за загрузками на экране блокировки, в Dynamic Island или в строке меню Mac, используйте виджеты и получайте уведомления о завершении."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分享文件即可添加任务，在锁定屏幕、灵动岛或 Mac 菜单栏跟踪下载，搭配小组件，下载完成时立即通知。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分享檔案即可新增任務，在鎖定畫面、動態島或 Mac 選單列追蹤下載，搭配小工具，下載完成時立即通知。"
+          }
+        }
+      }
+    },
+    "live_stats_and_every_detail": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live-Statistiken bis ins Detail"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live Stats and Every Detail"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estadísticas en vivo y todos los detalles"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statistiques en direct et tous les détails"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statistiche in tempo reale e ogni dettaglio"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リアルタイムの統計と詳細情報"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Статистика в реальном времени и все детали"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实时数据，细节全掌握"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "即時數據，細節全掌握"
+          }
+        }
+      }
+    },
+    "live_stats_and_every_detail_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sehen Sie Geschwindigkeiten und Übertragungsverlauf in Echtzeit, und prüfen Sie Peers, Tracker und Dateien jedes Download-Auftrags."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Watch speeds and transfer history update in real time, and check the peers, trackers, and files of any task."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mira cómo la velocidad y el historial de transferencia se actualizan en tiempo real, y consulta los pares, los rastreadores y los archivos de cualquier tarea."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suivez la vitesse et l’historique des transferts en temps réel, et consultez les pairs, les trackers et les fichiers de n’importe quelle tâche."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guarda velocità e cronologia dei trasferimenti aggiornarsi in tempo reale, e controlla peer, tracker e file di qualsiasi attività."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "速度と転送履歴をリアルタイムで確認でき、どのタスクのピア、トラッカー、ファイルも調べられます。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Следите за скоростью и историей передачи в реальном времени и проверяйте пиры, трекеры и файлы любой задачи."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实时查看速度和传输记录，也能查看任何任务的对等节点、Tracker 和文件。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "即時查看速度和傳輸紀錄，也能檢視任何任務的對等節點、Tracker 和檔案。"
+          }
+        }
+      }
+    },
+    "onboarding": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welcome to\n%@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ へ\nようこそ"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добро пожаловать в\n%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "欢迎使用\n%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "歡迎使用\n%@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Willkommen bei\n%@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Te damos la bienvenida a\n%@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bienvenue sur\n%@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ti diamo il benvenuto in\n%@"
+          }
+        }
+      }
+    },
+    "synced_and_secure": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synchron und sicher"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synced and Secure"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todo sincronizado y seguro"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synchronisé et sécurisé"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizzato e sicuro"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "どこでも同期、しっかり保護"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Синхронизация и защита"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "跨设备同步，安全无忧"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "跨裝置同步，安全無虞"
+          }
+        }
+      }
+    },
+    "synced_and_secure_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ihre Clients werden über iCloud mit iPhone, iPad und Mac synchronisiert. Passwörter liegen im Schlüsselbund und werden verschlüsselt, bevor sie Ihr Gerät verlassen."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your clients sync through iCloud to iPhone, iPad, and Mac, with passwords kept in the Keychain and encrypted before they leave your device."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tus clientes se sincronizan a través de iCloud con iPhone, iPad y Mac, con las contraseñas guardadas en el llavero y cifradas antes de salir de tu dispositivo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vos clients se synchronisent via iCloud sur iPhone, iPad et Mac, avec des mots de passe conservés dans le trousseau et chiffrés avant même de quitter votre appareil."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I tuoi client si sincronizzano tramite iCloud su iPhone, iPad e Mac, con le password conservate nel portachiavi e cifrate prima ancora che lascino il dispositivo."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クライアントは iCloud を通じて iPhone、iPad、Mac に同期されます。パスワードはキーチェーンに保存され、デバイスから送信される前に暗号化されます。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Клиенты синхронизируются через iCloud на iPhone, iPad и Mac, а пароли хранятся в связке ключей и шифруются ещё до того, как покинут ваше устройство."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "客户端通过 iCloud 同步到 iPhone、iPad 和 Mac；密码存放在钥匙串，离开设备前就已加密。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用戶端透過 iCloud 同步到 iPhone、iPad 和 Mac；密碼存放在鑰匙圈，離開裝置前就已加密。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

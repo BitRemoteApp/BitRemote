@@ -1,0 +1,4095 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "features_showcase": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discover features in\n%@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@\n新機能紹介"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Откройте для себя функции в\n%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@\n探索新功能"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@\n探索新功能"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entdecken Sie Funktionen in\n%@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descubre las funciones de\n%@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Découvrez les fonctionnalités de\n%@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scopri le funzionalità di\n%@"
+          }
+        }
+      }
+    },
+    "version_100.app_store_debut": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Store Debut"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Store デビュー"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дебют в App Store"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Store 登场"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Store 登場"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Debüt im App Store"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Debut en el App Store"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrivée sur l’App Store"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Debutto sull’App Store"
+          }
+        }
+      }
+    },
+    "version_100.app_store_debut_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Experience our app's first release, now available for download on the App Store."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote が App Store でダウンロード可能になりました。アプリの初回リリースを体験してみましょう。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Оцените первую версию нашего приложения, теперь доступную для загрузки в App Store."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "体验 BitRemote 的首个版本，现已在 App Store 上可供下载。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "體驗 BitRemote 的首個版本，現已在 App Store 上可供下載。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erleben Sie die erste Version unserer App, die jetzt im App Store zum Download verfügbar ist."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descubre la primera versión de nuestra app, ya disponible para descargar en el App Store."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Découvrez la première version de notre app, désormais disponible au téléchargement sur l’App Store."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scopri la prima versione della nostra app, ora disponibile per il download sull’App Store."
+          }
+        }
+      }
+    },
+    "version_110.app_activity_logs": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Activity Logs"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリ動作記録"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Журналы активности приложения"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App 活动记录"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App 活動記錄"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-Aktivitätsprotokolle"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registros de actividad de la app"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Journaux d’activité de l’app"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registri attività dell’app"
+          }
+        }
+      }
+    },
+    "version_110.app_activity_logs_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Easily browse and search through detailed logs, giving you full visibility into your app's operations."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "詳細なログを簡単に閲覧・検索でき、アプリの動作を完全に把握できます。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Легко просматривайте и ищите подробные логи, получая полный обзор операций приложения."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "轻松浏览和搜寻详细记录，让您全面了解 App 的运作情况。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輕鬆瀏覽和搜尋詳細記錄，讓您全面了解 App 的運作情況。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durchsuchen Sie detaillierte Protokolle und erhalten Sie einen vollständigen Überblick über die Vorgänge in der App."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consulta y busca fácilmente en registros detallados para conocer toda la actividad de la app."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parcourez et recherchez facilement les journaux détaillés pour tout savoir sur l’activité de l’app."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consulta e cerca facilmente nei registri dettagliati per avere una visione completa delle attività dell’app."
+          }
+        }
+      }
+    },
+    "version_110.clients_backup_restore": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clients Backup & Restore"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クライアントのバックアップと復元"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Резервное копирование и восстановление клиентов"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "客户端数据备份与恢复"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用戶端資料備份與回復"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Client-Sicherung und -Wiederherstellung"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia de seguridad y restauración de clientes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sauvegarde et restauration des clients"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup e ripristino dei client"
+          }
+        }
+      }
+    },
+    "version_110.clients_backup_restore_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export and import clients with a unified JSON format, ensuring seamless transfers across app versions."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "統一された JSON フォーマットでクライアントをバックアップ・復元し、アプリのバージョン間で円滑に転送できます。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Экспорт и импорт клиентов в унифицированном формате JSON, обеспечивая плавную передачу между версиями приложения."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用统一的 JSON 格式导出和导入客户端，确保在不同版本间无缝转移。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用統一的 JSON 格式匯出和匯入用戶端，確保在不同版本間無縫轉移。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportieren und importieren Sie Clients in einem einheitlichen JSON-Format, um sie reibungslos zwischen App-Versionen zu übertragen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporta e importa clientes con un formato JSON unificado para transferirlos sin problemas entre versiones de la app."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportez et importez des clients dans un format JSON unifié pour les transférer facilement entre les versions de l’app."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esporta e importa i client con un formato JSON unificato per trasferirli facilmente tra le versioni dell’app."
+          }
+        }
+      }
+    },
+    "version_110.new_features_showcase": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Features Showcase"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新機能紹介画面"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Новые функции"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "探索新功能界面"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "探索新功能頁面"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Übersicht der neuen Funktionen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presentación de novedades"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Présentation des nouveautés"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presentazione delle novità"
+          }
+        }
+      }
+    },
+    "version_110.new_features_showcase_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get a quick overview of new features and enhancements introduced in recent versions."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近のバージョンで追加された新機能や改善点を簡単に確認できます。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Быстрый обзор новых возможностей и улучшений, представленных в последних версиях."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快速概览近期版本新增的功能和改进。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快速概覽近期版本新增的功能和改進。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verschaffen Sie sich einen schnellen Überblick über neue Funktionen und Verbesserungen aus den letzten Versionen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consulta rápidamente las nuevas funciones y mejoras incorporadas en las versiones recientes."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Découvrez rapidement les nouvelles fonctionnalités et améliorations des versions récentes."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scopri rapidamente le nuove funzionalità e i miglioramenti introdotti nelle versioni recenti."
+          }
+        }
+      }
+    },
+    "version_120.bugfix": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bug-fix"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不具合修正"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Исправления"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "问题修正"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "問題修正"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehlerbehebung"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrección de errores"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correction de bugs"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correzione di errori"
+          }
+        }
+      }
+    },
+    "version_120.bugfix_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resolved an issue that caused incorrect filter applications, ensuring more accurate task management."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "フィルター適用が正しくない問題を修正し、より正確にタスクを管理できます。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Исправлена проблема, приводившая к неверному применению фильтров, для более точного управления задачами."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修正了导致筛选应用不正确的问题，确保任务管理更加精确。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修正了導致篩選應用不正確的問題，確保任務管理更加精確。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Problem mit falsch angewendeten Filtern wurde behoben, sodass Download-Aufträge genauer verwaltet werden."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se corrigió un problema que aplicaba filtros incorrectos para gestionar las tareas con mayor precisión."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un problème d’application incorrecte des filtres a été corrigé pour une gestion plus précise des tâches."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "È stato risolto un problema che applicava filtri errati, per una gestione più precisa delle attività."
+          }
+        }
+      }
+    },
+    "version_120.category_and_tag_improvement": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Category & Tag Improvement"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "カテゴリとタグの機能改善"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Улучшение категорий и тегов"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分类与标签的功能改善"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分類與標籤的功能改善"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbesserungen für Kategorien und Tags"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mejoras de categorías y etiquetas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amélioration des catégories et étiquettes"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Miglioramenti a categorie e tag"
+          }
+        }
+      }
+    },
+    "version_120.category_and_tag_improvement_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introducing the ability to create, edit, and delete categories, as well as create and remove tags, for more comprehensive organization across supported clients."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "カテゴリの作成、編集、削除機能、さらにタグの作成と削除機能を追加し、対応クライアントでの管理をより包括的に。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Создавайте, редактируйте и удаляйте категории, а также добавляйте и удаляйте теги для более удобной организации задач в поддерживаемых клиентах."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提供了分类的新增、编辑和移除，还有标签的新增和移除等功能，让支持的客户端能够进行更全面的管理。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提供了分類的新增、編輯和移除，還有標籤的新增和移除等功能，讓支援的用戶端能夠進行更全面的管理。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kategorien können erstellt, bearbeitet und gelöscht sowie Tags erstellt und entfernt werden, um Download-Aufträge in unterstützten Clients umfassender zu organisieren."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahora puedes crear, editar y eliminar categorías, además de crear y quitar etiquetas, para organizar mejor las tareas en los clientes compatibles."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Créez, modifiez et supprimez des catégories, et créez ou retirez des étiquettes pour mieux organiser les tâches dans les clients compatibles."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crea, modifica ed elimina categorie, oltre a creare e rimuovere tag, per organizzare meglio le attività nei client supportati."
+          }
+        }
+      }
+    },
+    "version_120.client_host_format_checking": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Client Host Format Checking"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クライアントホストのフォーマットチェック"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проверка формата хоста клиента"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "客户端主机格式检查"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用戶端主機格式檢查"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prüfung des Client-Hostformats"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprobación del formato del host del cliente"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérification du format de l’hôte du client"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controllo del formato host del client"
+          }
+        }
+      }
+    },
+    "version_120.client_host_format_checking_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Improved host format checker now provides warning messages for potentially incorrect formats."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チェッカーが改善され、フォーマットが正しくない可能性がある場合に警告メッセージを表示します。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Улучшенный проверяющий формат хоста теперь предоставляет предупреждения для потенциально неверных форматов."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "改进的主机格式检查器现在会提供潜在格式错误的警告。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "改進的主機格式檢查器現在會提供潛在格式錯誤的警告。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die verbesserte Hostformatprüfung warnt jetzt vor möglicherweise falschen Formaten."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El comprobador mejorado del formato del host ahora avisa de posibles formatos incorrectos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La vérification améliorée du format de l’hôte signale désormais les formats potentiellement incorrects."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il controllo migliorato del formato host ora segnala i formati potenzialmente errati."
+          }
+        }
+      }
+    },
+    "version_120.optional_certificate_evaluation": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optional Certificate Evaluation"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選択的証明書認証"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Опциональная проверка сертификатов"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可选的证书验证"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可選的憑證驗證"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optionale Zertifikatsprüfung"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verificación opcional de certificados"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérification facultative des certificats"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifica facoltativa dei certificati"
+          }
+        }
+      }
+    },
+    "version_120.optional_certificate_evaluation_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New option to bypass certificate evaluation for client hosts, enabling connections to servers with self-signed certificates."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クライアントホストの証明書認証をスキップする新しいオプションが追加され、自己署名証明書を使用するサーバーへの接続が可能になります。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Новая опция для пропуска проверки сертификатов для хостов клиентов, что позволяет подключения к серверам с самоподписанными сертификатами."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新增选项可跳过客户端主机的证书验证，允许连接到使用自签证书的服务器。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新增選項可跳過用戶端主機的憑證驗證，允許連接到使用自簽憑證的伺服器。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine neue Option überspringt die Zertifikatsprüfung für Client-Hosts und ermöglicht Verbindungen zu Servern mit selbst signierten Zertifikaten."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una nueva opción permite omitir la verificación de certificados de los hosts de clientes y conectarse a servidores con certificados autofirmados."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une nouvelle option permet d’ignorer la vérification des certificats des hôtes clients et de se connecter aux serveurs utilisant des certificats autosignés."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una nuova opzione consente di ignorare la verifica dei certificati degli host dei client e di connettersi a server con certificati autofirmati."
+          }
+        }
+      }
+    },
+    "version_120.other_minor_changes": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other Minor Changes"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "その他の軽微な変更"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Другие мелкие изменения"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "其他次要更新"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "其他次要變更"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weitere kleinere Änderungen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otros cambios menores"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autres modifications mineures"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Altre modifiche minori"
+          }
+        }
+      }
+    },
+    "version_120.other_minor_changes_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New paste button for quick link input, bulk task selection options, smoother number transition animations, and refined user interface that hides unsupported filters."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リンク入力用の貼り付けボタン、タスクの一括選択オプション、より滑らかな数字アニメーション、非対応フィルターを非表示にする改良されたインターフェース。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Новая кнопка вставки для быстрого ввода ссылок, опции массового выбора задач, более плавная анимация чисел и улучшенный интерфейс, скрывающий неподдерживаемые фильтры."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新增可更快输入链接的粘贴按钮、批量选取任务的选项、更顺畅的数字过渡动画，并优化界面以隐藏不支持的筛选器。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新增可更快輸入連結的貼上按鈕、批量選取任務的選項、更順暢的數字過渡動畫，並進行介面最佳化以隱藏不支援的篩選器。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neue Einfügetaste für die schnelle Linkeingabe, Optionen zur Mehrfachauswahl von Download-Aufträgen, flüssigere Zahlenanimationen und eine überarbeitete Oberfläche, die nicht unterstützte Filter ausblendet."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuevo botón para pegar enlaces rápidamente, opciones de selección múltiple de tareas, transiciones numéricas más fluidas y una interfaz mejorada que oculta los filtros no compatibles."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveau bouton de collage pour saisir rapidement des liens, options de sélection groupée des tâches, transitions numériques plus fluides et interface affinée qui masque les filtres non pris en charge."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuovo pulsante per incollare rapidamente i link, opzioni di selezione multipla delle attività, transizioni numeriche più fluide e un’interfaccia migliorata che nasconde i filtri non supportati."
+          }
+        }
+      }
+    },
+    "version_130.bugfix": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bug-fix"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不具合修正"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Исправления ошибок"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "问题修正"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "問題修正"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehlerbehebung"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrección de errores"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correction de bugs"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correzione di errori"
+          }
+        }
+      }
+    },
+    "version_130.bugfix_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resolved issues that sometimes caused app crashes when adding new tasks and infinite loading when certain clients had no tasks."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新規タスク追加時のクラッシュや、特定のクライアントでタスクがない場合の読み込みが終わらない問題を修正しました。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Исправлены проблемы, которые иногда приводили к сбоям приложения при добавлении новых задач и к бесконечной загрузке при отсутствии задач у некоторых клиентов."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修正了新增任务时偶发的崩溃问题，以及特定客户端无任务时造成的无限加载问题。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修正了新增任務時偶發的崩潰問題，以及特定用戶端無任務時造成的無限載入問題。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probleme wurden behoben, die beim Hinzufügen neuer Download-Aufträge gelegentlich App-Abstürze und bei bestimmten Clients ohne Aufträge endloses Laden verursachten."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se corrigieron problemas que a veces cerraban la app al añadir tareas y provocaban una carga infinita cuando ciertos clientes no tenían tareas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Des problèmes provoquant parfois un plantage lors de l’ajout de tâches et un chargement infini lorsque certains clients n’avaient aucune tâche ont été corrigés."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sono stati risolti problemi che a volte causavano arresti anomali durante l’aggiunta di attività e caricamenti infiniti quando alcuni client non avevano attività."
+          }
+        }
+      }
+    },
+    "version_130.refined_interface": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refined Interface"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "洗練されたインターフェース"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Усовершенствованный интерфейс"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "界面优化"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "介面最佳化"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Überarbeitete Oberfläche"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interfaz mejorada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interface améliorée"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interfaccia migliorata"
+          }
+        }
+      }
+    },
+    "version_130.refined_interface_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A more informative tasks page with twice the available sorting keys / columns. Improved accessibility, so it always feels right at any font size."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "より情報量の多いタスク一覧画面にソートキー / 列数も 2 倍になりました。アクセシビリティが向上し、どのフォントサイズでも見やすく調整されます。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Более информативная страница задач с удвоенным количеством ключей/столбцов для сортировки. Улучшена доступность, чтобы интерфейс оставался удобным при любом размере шрифта."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任务列表将展示更充足的信息，排序键 / 栏位数量也增加到 2 倍。更加完善了无障碍功能，在任何字体大小下都能呈现最佳效果。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任務列表將展示更充足的資訊，排序鍵 / 欄位數量也增加到 2 倍。更加完善了無障礙功能，在任何字體大小下都能呈現最佳效果。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine informativere Auftragsseite mit doppelt so vielen Sortierschlüsseln bzw. Spalten. Verbesserte Bedienungshilfen sorgen bei jeder Schriftgröße für eine passende Darstellung."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una página de tareas más informativa con el doble de claves de ordenación o columnas. La accesibilidad mejorada ofrece una presentación adecuada con cualquier tamaño de letra."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une page des tâches plus informative avec deux fois plus de critères de tri ou de colonnes. L’accessibilité améliorée assure un affichage adapté à toutes les tailles de texte."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una pagina delle attività più informativa con il doppio delle chiavi di ordinamento o colonne. L’accessibilità migliorata garantisce una visualizzazione adatta a ogni dimensione del testo."
+          }
+        }
+      }
+    },
+    "version_140.bugfix": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bug-fix"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不具合修正"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Исправления ошибок"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "问题修正"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "問題修正"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehlerbehebung"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrección de errores"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correction de bugs"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correzione di errori"
+          }
+        }
+      }
+    },
+    "version_140.bugfix_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resolved an issue that prevented QNAP clients from logging in."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QNAP クライアントにログインできない問題を修正しました。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Решена проблема, из-за которой клиенты QNAP не могли входить в систему."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修复了 QNAP 客户端无法登录的问题。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修正了 QNAP 用戶端無法登入的問題。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Problem wurde behoben, das die Anmeldung bei QNAP-Clients verhinderte."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se corrigió un problema que impedía iniciar sesión en clientes QNAP."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un problème empêchant la connexion aux clients QNAP a été corrigé."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "È stato risolto un problema che impediva l’accesso ai client QNAP."
+          }
+        }
+      }
+    },
+    "version_140.expanded_client_support": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expanded Client Support"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "対応クライアントの拡張"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Расширенная поддержка клиентов"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "扩充客户端支持"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "擴充用戶端支援"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erweiterte Client-Unterstützung"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compatibilidad ampliada con clientes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prise en charge étendue des clients"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supporto client ampliato"
+          }
+        }
+      }
+    },
+    "version_140.expanded_client_support_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Added support for qBittorrent 5.x clients."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "qBittorrent 5.x クライアントに対応しました。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добавлена поддержка клиентов qBittorrent 5.x."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新增支持 qBittorrent 5.x 客户端。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新增支援 qBittorrent 5.x 用戶端。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unterstützung für qBittorrent-5.x-Clients hinzugefügt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se añadió compatibilidad con clientes qBittorrent 5.x."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prise en charge des clients qBittorrent 5.x ajoutée."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiunto il supporto per i client qBittorrent 5.x."
+          }
+        }
+      }
+    },
+    "version_140.task_insight_panel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Insight Panel"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タスクの詳細情報パネル"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Панель анализа задач"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任务详情面板"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任務明細面板"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detailbereich für Download-Aufträge"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panel de detalles de la tarea"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panneau de détails de la tâche"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pannello dettagli attività"
+          }
+        }
+      }
+    },
+    "version_140.task_insight_panel_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gain clear visibility into your download tasks with real-time progress and performance information. Trackers, peers, and files can also be reviewed for a complete view."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ダウンロードタスクの進行状況や動作の傾向を直感的に把握できます。さらにトラッカーやピア、ファイル情報も確認でき、全体像を見渡せます。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Получайте наглядное представление о задачах загрузки с информацией о прогрессе и производительности в реальном времени. Также доступны обзоры трекеров, пиров и файлов для полной картины."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清楚掌握下载任务的实时进度与性能信息，还可查看 Tracker、对等节点和文件，全面了解任务。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清楚掌握下載任務的即時進度與效能資訊，還可檢視 Tracker、對等節點和檔案，全面了解任務。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Behalten Sie Fortschritt und Leistung Ihrer Download-Aufträge in Echtzeit im Blick. Tracker, Peers und Dateien bieten eine vollständige Übersicht."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consulta claramente el progreso y el rendimiento en tiempo real de tus tareas de descarga. También puedes revisar rastreadores, pares y archivos para obtener una vista completa."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suivez clairement la progression et les performances en temps réel de vos tâches de téléchargement. Consultez aussi les trackers, les pairs et les fichiers pour une vue complète."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visualizza chiaramente l’avanzamento e le prestazioni in tempo reale delle attività di download. Puoi anche consultare tracker, peer e file per una panoramica completa."
+          }
+        }
+      }
+    },
+    "version_150.accessibility_improvements": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accessibility Improvements"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アクセシビリティの改善"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Улучшения доступности"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "辅助功能改进"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輔助使用改善"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbesserte Bedienungshilfen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mejoras de accesibilidad"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Améliorations de l’accessibilité"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Miglioramenti all’accessibilità"
+          }
+        }
+      }
+    },
+    "version_150.accessibility_improvements_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Improved VoiceOver support, with better support for Voice Control and Reduce Motion."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VoiceOver、音声コントロールと視差効果を減らす機能への対応を改善しました。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Улучшена поддержка VoiceOver, а также Voice Control и режима «Уменьшение движения»."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "改进旁白支持，并更好地支持语音控制和减弱动态效果。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "改進旁白支援，並更好地支援語音控制與減少動態效果。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbesserte Unterstützung für VoiceOver, Sprachsteuerung und Bewegung reduzieren."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se mejoró la compatibilidad con VoiceOver, Control por voz y Reducir movimiento."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amélioration de la prise en charge de VoiceOver, de Contrôle vocal et de Réduire les animations."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supporto migliorato per VoiceOver, Controllo vocale e Riduci movimento."
+          }
+        }
+      }
+    },
+    "version_150.file_system_integration": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File System Integration"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ファイルシステム連携"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Интеграция с файловой системой"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文件系统集成"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "檔案系統整合"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dateisystemintegration"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integración con el sistema de archivos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intégration au système de fichiers"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integrazione con il file system"
+          }
+        }
+      }
+    },
+    "version_150.file_system_integration_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open files directly from your operating system in BitRemote or share them to BitRemote to add a new task."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OS から BitRemote でファイルを直接開く、または BitRemote に共有して、新規タスクを追加できます。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открывайте файлы прямо из операционной системы в BitRemote или делитесь ими в BitRemote, чтобы добавить новую задачу."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在操作系统中用 BitRemote 直接打开文件，或将文件分享到 BitRemote，即可添加任务。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在作業系統中用 BitRemote 直接開啟檔案，或將檔案分享給 BitRemote，即可新增任務。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffnen Sie Dateien direkt aus dem Betriebssystem in BitRemote oder teilen Sie sie mit BitRemote, um einen neuen Download-Auftrag hinzuzufügen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre archivos directamente desde el sistema operativo en BitRemote o compártelos con BitRemote para añadir una tarea nueva."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez des fichiers directement depuis le système d’exploitation dans BitRemote ou partagez-les avec BitRemote pour ajouter une nouvelle tâche."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri i file direttamente dal sistema operativo in BitRemote o condividili con BitRemote per aggiungere una nuova attività."
+          }
+        }
+      }
+    },
+    "version_150.savepath_suggestions": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Savepath Suggestions"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "フォルダ候補"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Подсказки путей сохранения"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存位置建议"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "儲存位置建議"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vorschläge für Speicherpfade"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sugerencias de rutas de guardado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggestions de chemins d’enregistrement"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggerimenti per i percorsi di salvataggio"
+          }
+        }
+      }
+    },
+    "version_150.savepath_suggestions_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a savepath faster with suggestions, instead of typing it every time. Use bookmarked savepaths, and include savepaths from your categories in the order you prefer."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "候補からファイルの保存先をすばやく選べるので、毎回入力する必要がありません。ブックマークの保存先に加え、カテゴリで設定した保存先も、入力候補に表示されます。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Быстрее выбирайте путь сохранения с помощью подсказок вместо ручного ввода. Используйте пути из закладок и включайте пути из категорий в удобном вам порядке."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通过建议列表更快选择文件保存位置，不必每次都手动输入。除了收藏夹中的保存位置，分类中设置的保存位置也会显示在建议中。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用建議清單更快選擇檔案儲存位置，不必每次都手動輸入。除了書籤中的儲存位置，分類中設定的儲存位置也會顯示在建議中。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wählen Sie mit Vorschlägen schneller einen Speicherpfad, anstatt ihn jedes Mal einzugeben. Nutzen Sie gespeicherte Speicherpfade und fügen Sie die Pfade aus Ihren Kategorien in der gewünschten Reihenfolge hinzu."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige una ruta de guardado más rápido con sugerencias, sin escribirla cada vez. Usa rutas guardadas e incluye las de tus categorías en el orden que prefieras."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez plus vite un chemin d’enregistrement grâce aux suggestions, sans le saisir à chaque fois. Utilisez les chemins enregistrés et ajoutez ceux de vos catégories dans l’ordre souhaité."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli più rapidamente un percorso di salvataggio con i suggerimenti, senza digitarlo ogni volta. Usa i percorsi salvati e includi quelli delle categorie nell’ordine che preferisci."
+          }
+        }
+      }
+    },
+    "version_150.tracker_filtering": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tracker Filtering"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "トラッカーで絞り込み"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фильтрация по трекерам"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tracker 筛选"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tracker 篩選"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtern nach Tracker"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtrado por rastreador"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtrage par tracker"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtro per tracker"
+          }
+        }
+      }
+    },
+    "version_150.tracker_filtering_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filter tasks by tracker so you can view and manage tasks for a specific tracker."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "トラッカーでタスクを絞り込み、特定のトラッカーのタスクを表示・管理できます。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фильтруйте задачи по трекеру, чтобы просматривать задачи конкретного трекера и управлять ими."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按 Tracker 筛选任务，方便查看并管理特定 Tracker 的任务。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "依 Tracker 篩選任務，方便查看並管理特定 Tracker 的任務。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtern Sie Download-Aufträge nach Tracker, um die Aufträge eines bestimmten Trackers anzuzeigen und zu verwalten."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtra las tareas por rastreador para ver y gestionar las de un rastreador concreto."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtrez les tâches par tracker pour afficher et gérer celles d’un tracker précis."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtra le attività per tracker per visualizzare e gestire quelle di un tracker specifico."
+          }
+        }
+      }
+    },
+    "version_160.app_widgets": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Widgets"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-Widgets"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Widgets de la app"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Widgets de l’app"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Widget dell’app"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Виджеты приложения"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウィジェット"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App 小组件"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App 小工具"
+          }
+        }
+      }
+    },
+    "version_160.app_widgets_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add the Client Dashboard widget to check task counts, free space, and share ratio for the clients you choose."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fügen Sie das Widget „Client-Übersicht“ hinzu, um die Anzahl der Download-Aufträge, den freien Speicherplatz und das Verteilverhältnis der ausgewählten Clients im Blick zu behalten."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añade el widget “Panel de clientes” para consultar el número de tareas, el espacio libre y el ratio de compartición de los clientes que elijas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajoutez le widget « Tableau de bord des clients » pour consulter le nombre de tâches, l’espace libre et le ratio de partage des clients de votre choix."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiungi il widget “Dashboard client” per controllare il numero di attività, lo spazio libero e il rapporto di condivisione dei client che scegli."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добавьте виджет «Панель клиента», чтобы следить за количеством задач, свободным местом и коэффициентом раздачи выбранных клиентов."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「クライアントダッシュボード」ウィジェットを追加すると、選択したクライアントのタスク数、空き容量、共有比を確認できます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加“客户端仪表盘”小组件，即可查看所选客户端的任务数、可用空间和分享率。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加入「用戶端儀表板」小工具，即可查看所選用戶端的任務數、可用空間和分享率。"
+          }
+        }
+      }
+    },
+    "version_160.background_monitoring": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Background Monitoring"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Überwachung im Hintergrund"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supervisión en segundo plano"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Surveillance en arrière-plan"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monitoraggio in background"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фоновый мониторинг"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "バックグラウンド監視"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "后台监控"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "背景監控"
+          }
+        }
+      }
+    },
+    "version_160.background_monitoring_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start monitoring a task to follow its progress on the Lock Screen, in the Dynamic Island, or in the Mac menu bar, and get notified when it completes."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Starten Sie die Überwachung eines Download-Auftrags, um seinen Fortschritt auf dem Sperrbildschirm, in der Dynamic Island oder in der Menüleiste des Mac zu verfolgen. Sobald er abgeschlossen ist, werden Sie benachrichtigt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicia la supervisión de una tarea para seguir su progreso en la pantalla bloqueada, en la Dynamic Island o en la barra de menús del Mac, y recibe una notificación cuando termine."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Démarrez la surveillance d’une tâche pour suivre sa progression sur l’écran verrouillé, dans la Dynamic Island ou dans la barre des menus du Mac, et recevez une notification lorsqu’elle est terminée."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avvia il monitoraggio di un’attività per seguirne l’avanzamento nella schermata di blocco, nella Dynamic Island o nella barra dei menu del Mac, e ricevi una notifica al termine."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Начните мониторинг задачи, чтобы следить за её ходом на экране блокировки, в Dynamic Island или в строке меню Mac и получить уведомление, когда она завершится."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タスクの監視を開始すると、ロック画面、Dynamic Island、または Mac のメニューバーで進行状況を確認でき、完了時に通知が届きます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开始监控任务后，即可在锁定屏幕、灵动岛或 Mac 菜单栏中查看进度，并在任务完成时收到通知。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開始監控任務後，即可在鎖定畫面、動態島或 Mac 選單列中查看進度，並在任務完成時收到通知。"
+          }
+        }
+      }
+    },
+    "version_160.bugfix": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bug-fix"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehlerbehebung"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrección de errores"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correction de bugs"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correzione di errori"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Исправления ошибок"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不具合修正"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "问题修正"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "問題修正"
+          }
+        }
+      }
+    },
+    "version_160.bugfix_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resolved issues with Download Station sign-in when a one-time password starts with 0, incorrect Synology peer counts and ETAs, and failed QNAP tasks showing as paused."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Behoben wurden Probleme bei der Anmeldung an Download Station mit einem Einmalkennwort, das mit 0 beginnt, falsche Peer-Zahlen und verbleibende Zeiten bei Synology sowie fehlgeschlagene QNAP-Download-Aufträge, die als pausiert angezeigt wurden."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se corrigieron problemas al iniciar sesión en Download Station con contraseñas de un solo uso que empiezan por 0, el número de pares y el tiempo restante incorrectos en Synology, y tareas fallidas de QNAP que aparecían en pausa."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correction de la connexion à Download Station avec un mot de passe à usage unique commençant par 0, du nombre de pairs et du temps restant erronés sur Synology, et des tâches QNAP en échec affichées comme en pause."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sono stati risolti problemi di accesso a Download Station con password monouso che iniziano con 0, il numero di peer e il tempo rimanente errati su Synology e le attività QNAP non riuscite mostrate come in pausa."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Исправлены вход в Download Station с одноразовым паролем, начинающимся с 0, неверное число пиров и оставшееся время на Synology, а также отображение неудавшихся задач QNAP как приостановленных."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "0 から始まるワンタイムパスワードで Download Station にログインできない問題、Synology のピア数と予想残り時間が正しくない問題、失敗した QNAP のタスクが一時停止中と表示される問題を修正しました。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修复了使用以 0 开头的一次性密码无法登录 Download Station、Synology 对等节点数和预估剩余时间不正确，以及 QNAP 失败的任务显示为暂停中的问题。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修正了使用以 0 開頭的一次性密碼無法登入 Download Station、Synology 對等節點數與預計剩餘時間不正確，以及 QNAP 失敗的任務顯示為已暫停的問題。"
+          }
+        }
+      }
+    },
+    "version_160.expanded_language_support": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expanded Language Support"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mehr Sprachen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más idiomas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plus de langues"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Più lingue"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Больше языков"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "対応言語の追加"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "扩充语言支持"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "擴充語言支援"
+          }
+        }
+      }
+    },
+    "version_160.expanded_language_support_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote is now available in German, Spanish, French, and Italian."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote ist jetzt auf Deutsch, Spanisch, Französisch und Italienisch verfügbar."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote ya está disponible en alemán, español, francés e italiano."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote est désormais disponible en allemand, espagnol, français et italien."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote è ora disponibile in tedesco, spagnolo, francese e italiano."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote теперь доступен на немецком, испанском, французском и итальянском языках."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote がドイツ語、スペイン語、フランス語、イタリア語に対応しました。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote 现已支持德语、西班牙语、法语和意大利语。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote 現已支援德文、西班牙文、法文和義大利文。"
+          }
+        }
+      }
+    },
+    "version_160.i_cloud_syncing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud Syncing"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud-Synchronisierung"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronización con iCloud"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synchronisation iCloud"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizzazione iCloud"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Синхронизация с iCloud"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud 同期"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud 同步"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud 同步"
+          }
+        }
+      }
+    },
+    "version_160.i_cloud_syncing_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep your clients in sync across iPhone, iPad, and Mac, with passwords encrypted before they leave your device."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halten Sie Ihre Clients auf iPhone, iPad und Mac synchron. Passwörter werden verschlüsselt, bevor sie Ihr Gerät verlassen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantén tus clientes sincronizados en iPhone, iPad y Mac, con las contraseñas cifradas antes de que salgan de tu dispositivo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gardez vos clients synchronisés sur iPhone, iPad et Mac, avec des mots de passe chiffrés avant même qu’ils quittent votre appareil."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantieni i client sincronizzati su iPhone, iPad e Mac, con le password cifrate prima ancora che lascino il dispositivo."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Синхронизируйте клиенты на iPhone, iPad и Mac. Пароли шифруются ещё до того, как покинут ваше устройство."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone、iPad、Mac の間でクライアントを同期できます。パスワードはデバイスから送信される前に暗号化されます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 iPhone、iPad 和 Mac 之间同步客户端，密码在离开设备之前就已加密。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 iPhone、iPad 和 Mac 之間同步用戶端，密碼在離開裝置之前就已加密。"
+          }
+        }
+      }
+    },
+    "version_160.i_phone_duo_support": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone Duo Support"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unterstützung für iPhone Duo"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compatibilidad con iPhone Duo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prise en charge de l’iPhone Duo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supporto per iPhone Duo"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поддержка iPhone Duo"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone Duo への対応"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "支持 iPhone Duo"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "支援 iPhone Duo"
+          }
+        }
+      }
+    },
+    "version_160.i_phone_duo_support_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unfold iPhone Duo to see your clients and tasks side by side, then fold it and pick up right where you left off."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klappen Sie das iPhone Duo auf, um Clients und Download-Aufträge nebeneinander zu sehen. Klappen Sie es wieder zu, machen Sie genau dort weiter, wo Sie aufgehört haben."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre el iPhone Duo para ver tus clientes y tus tareas uno al lado del otro y, al cerrarlo, sigue justo donde lo dejaste."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dépliez l’iPhone Duo pour afficher vos clients et vos tâches côte à côte, puis repliez-le pour reprendre exactement là où vous en étiez."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri iPhone Duo per vedere client e attività affiancati, poi chiudilo e riprendi esattamente da dove eri rimasto."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Раскройте iPhone Duo, чтобы видеть клиенты и задачи рядом, а затем сложите его и продолжайте с того же места."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone Duo を開くとクライアントとタスクを並べて表示し、閉じてもそのまま続きから操作できます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "展开 iPhone Duo 即可并排查看客户端和任务，合上后也能从刚才的地方继续操作。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "展開 iPhone Duo 就能並排查看用戶端和任務，闔上後也能從剛才的地方繼續操作。"
+          }
+        }
+      }
+    },
+    "version_160.stronger_credential_protection": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stronger Credential Protection"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besserer Schutz für Zugangsdaten"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mayor protección de credenciales"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Protection renforcée des identifiants"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Credenziali più protette"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Усиленная защита учётных данных"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "認証情報の保護強化"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "强化密码保护"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "強化密碼保護"
+          }
+        }
+      }
+    },
+    "version_160.stronger_credential_protection_subtitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Client passwords are now stored in the Keychain, and each exported backup is encrypted with its own password."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Client-Passwörter werden jetzt im Schlüsselbund gespeichert, und jede exportierte Sicherung wird mit einem eigenen Passwort verschlüsselt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las contraseñas de los clientes ahora se guardan en el llavero, y cada copia de seguridad exportada se cifra con su propia contraseña."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les mots de passe des clients sont désormais stockés dans le trousseau, et chaque sauvegarde exportée est chiffrée avec son propre mot de passe."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le password dei client ora sono conservate nel portachiavi e ogni backup esportato è cifrato con una password dedicata."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пароли клиентов теперь хранятся в связке ключей, а каждая экспортированная резервная копия шифруется собственным паролем."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クライアントのパスワードはキーチェーンに保存されるようになり、書き出したバックアップはそれぞれ専用のパスワードで暗号化されます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "客户端密码现在存储在钥匙串中，每个导出的备份也都会使用专属密码加密。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用戶端密碼現在會儲存在鑰匙圈中，每份匯出的備份也都會以專屬密碼加密。"
+          }
+        }
+      }
+    },
+    "whats_new.phase7.actions.detail": {
+      "comment": "What's New 1.7.0, entry 1 detail. Each client supports a different set of actions, hence \"wherever your client supports it\"; \"client\" is the app's word for the server (the copywriter's copy, 07-24). Never say \"torrent\" in any language (the brand qBittorrent is fine) or \"lifetime\" (D-31, D-32).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rename, move, set limits, reorder the queue and more, wherever your client supports it."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umbenennen, verschieben, Limits festlegen, die Warteschlange neu ordnen und mehr – sofern Ihr Client es unterstützt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renombra, mueve, define límites, reordena la cola y mucho más, siempre que tu cliente lo admita."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renommez, déplacez, définissez des limites, réorganisez la file d’attente et plus encore, si votre client le permet."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rinomina, sposta, imposta limiti, riordina la coda e altro ancora, se il tuo client lo supporta."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Переименовывайте и перемещайте задачи, задавайте ограничения, меняйте их порядок в очереди и не только. Набор действий зависит от возможностей вашего клиента."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クライアントが対応していれば、名前の変更、移動、制限の設定、キューの並べ替えなどを行えます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只要客户端支持，即可重命名、移动、设置限制、调整队列顺序等。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只要用戶端支援，即可重新命名、移動、設定限制、調整佇列順序等。"
+          }
+        }
+      }
+    },
+    "whats_new.phase7.actions.title": {
+      "comment": "What's New 1.7.0, entry 1 title: the new per-task actions (Rename, Move, Limits, Queue, Verify Data, Reannounce, Copy, Export Task File and more) and editing in the Trackers, Peers and Files tabs (UI-SPEC §9.1 rev 5; the copywriter's copy, 07-24). Never say \"torrent\" in any language (the brand qBittorrent is fine) or \"lifetime\" (D-31, D-32).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More Task Actions"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mehr Auftragsaktionen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más acciones para tareas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plus d’actions sur les tâches"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Più azioni sulle attività"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Больше действий с задачами"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タスク操作の追加"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更多任务操作"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更多任務操作"
+          }
+        }
+      }
+    },
+    "whats_new.phase7.analytics.detail": {
+      "comment": "What's New 1.7.0, last entry before Bug-fix, detail: an updated user's Share Analytics Data setting is kept; crash reports are sent either way (sentence of record, product lead; copywriter). No service is named.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nach dem Update bleibt Ihre Einstellung für „Analysedaten teilen“ erhalten, und Sie können sie jederzeit in den allgemeinen Einstellungen ändern. Absturzberichte werden in jedem Fall gesendet."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If you updated, your Share Analytics Data setting stays as it was, and you can change it anytime in General settings. Crash reports are sent either way."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si has actualizado, tu ajuste de “Compartir datos de análisis” se mantiene, y puedes cambiarlo cuando quieras en los ajustes generales. Los informes de fallos se envían en cualquier caso."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Après la mise à jour, votre réglage « Partager les données d’analyse » reste inchangé, et vous pouvez le modifier à tout moment dans les réglages généraux. Les rapports de plantage sont envoyés dans tous les cas."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dopo l’aggiornamento, l’impostazione “Condividi dati di analisi” resta com’era e puoi cambiarla in qualsiasi momento nelle impostazioni generali. I rapporti sugli arresti anomali vengono inviati in ogni caso."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アップデート後も「分析データを共有」の設定はそのまま引き継がれ、「設定」の「全般」でいつでも変更できます。クラッシュレポートはどちらの場合も送信されます。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "После обновления настройка «Делиться данными аналитики» остаётся прежней, и её можно изменить в любой момент в основных настройках. Отчёты о сбоях отправляются в любом случае."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新后，“分享分析数据”设置保持不变，你可以随时在“设置”的“一般”中更改。无论如何选择，都会发送崩溃报告。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新後，「分享分析資料」設定維持不變，你可以隨時在「設定」的「一般」中更改。無論如何選擇，都會傳送崩潰報告。"
+          }
+        }
+      }
+    },
+    "whats_new.phase7.analytics.title": {
+      "comment": "What's New 1.7.0, last entry before Bug-fix, title: the analytics setting (copywriter; product lead).",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ihre Analyse-Einstellung"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your Analytics Setting"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu ajuste de análisis"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre réglage d’analyse"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La tua impostazione di analisi"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分析データの設定"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваша настройка аналитики"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的分析设置"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的分析設定"
+          }
+        }
+      }
+    },
+    "whats_new.phase7.client_settings.detail": {
+      "comment": "What's New 1.7.0, entry 4 detail: Client Settings, a BitRemote+ screen to change the client's speed limits, queue, default save location and more (07.1-04 … 07.1-16; detail and title: copywriter; FINAL, 07.1-CONTEXT). Never say \"torrent\" in any language (the brand qBittorrent is fine) or \"lifetime\" (D-31, D-32).",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ändern Sie Geschwindigkeits- und Verteillimits, Warteschlange und mehr Ihres Clients von jedem Gerät aus, ohne seine Weboberfläche zu öffnen."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change your client's speed and seeding limits, queue and more from any device, without opening its web page."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambia los límites de velocidad y de siembra, la cola y mucho más de tu cliente desde cualquier dispositivo, sin abrir su página web."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifiez les limites de vitesse et de partage, la file d’attente et plus encore de votre client depuis n’importe quel appareil, sans ouvrir sa page web."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambia limiti di velocità e di distribuzione, coda e altro ancora del tuo client da qualsiasi dispositivo, senza aprire la sua pagina web."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クライアントの速度上限、シード上限、キューなどを、Web ページを開かずにどのデバイスからでも変更できます。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Меняйте лимиты скорости и раздачи, очередь и другие настройки клиента с любого устройства, не открывая его веб-страницу."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无需打开网页，即可在任意设备上更改客户端的速度限制、做种限制、队列等设置。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不必打開網頁，就能從任何裝置變更用戶端的速度限制、做種限制、佇列等設定。"
+          }
+        }
+      }
+    },
+    "whats_new.phase7.client_settings.title": {
+      "comment": "What's New 1.7.0, entry 4 title: Client Settings, a BitRemote+ screen to change the client's speed limits, queue, default save location and more (07.1-04 … 07.1-16; copywriter, FINAL, 07.1-CONTEXT). Never say \"torrent\" in any language (the brand qBittorrent is fine) or \"lifetime\" (D-31, D-32).",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Client-Einstellungen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Client Settings"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes del cliente"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réglages du client"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impostazioni client"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クライアント設定"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Настройки клиента"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "客户端设置"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用戶端設定"
+          }
+        }
+      }
+    },
+    "whats_new.phase7.feeds.detail": {
+      "comment": "What's New 1.7.0, entry 3 detail: the Feeds area (feeds, items, download rules, the server's own Check Feeds and Download Automatically switches) on iPhone, iPad and Mac; BitRemote+ (07-25 … 07-29; 07-34 Strings). Never say \"torrent\" in any language (the brand qBittorrent is fine) or \"lifetime\" (D-31, D-32).",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwalten Sie die Feeds und Downloadregeln Ihres Servers von jedem Gerät aus."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manage your server's feeds and download rules from any device."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestiona las fuentes y reglas de descarga de tu servidor desde cualquier dispositivo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gérez les flux et les règles de téléchargement de votre serveur depuis n’importe quel appareil."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestisci i feed e le regole di download del tuo server da qualsiasi dispositivo."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "サーバのフィードとダウンロードルールを、どのデバイスからでも管理できます。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Управляйте лентами и правилами загрузки своего сервера с любого устройства."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在任意设备上管理服务器的订阅源和下载规则。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從任何裝置管理你伺服器上的訂閱來源和下載規則。"
+          }
+        }
+      }
+    },
+    "whats_new.phase7.feeds.title": {
+      "comment": "What's New 1.7.0, entry 3 title: feeds and download rules that live on the user's own server (qBittorrent, Synology and QNAP Download Station), managed from BitRemote; BitRemote+ (07-25 … 07-29; 07-34 Strings). Never say \"torrent\" in any language (the brand qBittorrent is fine) or \"lifetime\" (D-31, D-32).",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feeds auf Ihrem Server"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feeds on Your Server"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fuentes en tu servidor"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Des flux sur votre serveur"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feed sul tuo server"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "サーバ上のフィード"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RSS-ленты на вашем сервере"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服务器上的订阅源"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你伺服器上的訂閱來源"
+          }
+        }
+      }
+    },
+    "whats_new.phase7.keyboard.detail": {
+      "comment": "What's New 1.7.0, entry 2 detail. Names ⌘. (pause) and ⌘/ (resume), which replace the retired Shift-Command shortcuts ⇧⌘P and ⇧⌘R (⇧⌘T is retired too, D-24). The menu's name matches `menu.tasks` (TasksFeature) in each language, and the key symbols stay symbols (the copywriter's copy, 07-24). Never say \"torrent\" in any language (the brand qBittorrent is fine) or \"lifetime\" (D-31, D-32).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The new Tasks menu on Mac and iPad uses standard keys, like ⌘. to pause and ⌘/ to resume. The old Shift-Command shortcuts no longer work."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das neue Menü „Aufträge“ auf Mac und iPad nutzt Standardtasten, etwa ⌘. zum Pausieren und ⌘/ zum Fortsetzen. Die alten Kurzbefehle mit Umschalt-Befehl funktionieren nicht mehr."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El nuevo menú Tareas del Mac y el iPad usa las teclas habituales, como ⌘. para pausar y ⌘/ para reanudar. Los antiguos atajos con Mayúsculas-Comando ya no funcionan."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le nouveau menu Tâches sur Mac et iPad utilise les touches standard, comme ⌘. pour mettre en pause et ⌘/ pour reprendre. Les anciens raccourcis Maj-Commande ne fonctionnent plus."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il nuovo menu Attività su Mac e iPad usa i tasti standard, come ⌘. per sospendere e ⌘/ per riprendere. Le vecchie abbreviazioni Maiuscole-Comando non funzionano più."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Новое меню «Задачи» на Mac и iPad использует стандартные клавиши, например ⌘. для паузы и ⌘/ для возобновления. Прежние сочетания с Shift-Command больше не работают."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac と iPad の新しい「タスク」メニューでは、⌘. で一時停止、⌘/ で再開など、標準のキーを使えます。以前の Shift-Command のショートカットは使えなくなりました。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 和 iPad 上新增的“任务”菜单使用标准按键，例如 ⌘. 暂停、⌘/ 继续。原先的 Shift-Command 快捷键已停用。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 和 iPad 上新增的「任務」選單使用標準按鍵，例如 ⌘. 暫停、⌘/ 繼續。原先的 Shift-Command 快速鍵已停用。"
+          }
+        }
+      }
+    },
+    "whats_new.phase7.keyboard.title": {
+      "comment": "What's New 1.7.0, entry 2 title: the Tasks menu's standard keyboard shortcuts (D-24, 07-23). Apple's name for the feature; a bare \"Shortcuts\" would read as the Shortcuts app (the copywriter's copy, 07-24). Never say \"torrent\" in any language (the brand qBittorrent is fine) or \"lifetime\" (D-31, D-32).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keyboard Shortcuts"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tastaturkurzbefehle"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atajos de teclado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raccourcis clavier"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abbreviazioni da tastiera"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сочетания клавиш"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーボードショートカット"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "键盘快捷键"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "鍵盤快速鍵"
+          }
+        }
+      }
+    },
+    "whats_new.phase7.no_ads.detail": {
+      "comment": "What's New 1.7.0, entry 1 detail: no ads, nothing from Google left in the app (copywriter). No service is named.",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote zeigt niemandem mehr Werbung, und in der App ist nichts mehr von Google enthalten."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote no longer shows ads to anyone, and nothing from Google is left inside the app."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote ya no muestra anuncios a nadie, y la app ya no incluye nada de Google."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plus aucune publicité dans BitRemote, pour tous les utilisateurs, et l’app ne contient plus rien de Google."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote non mostra più pubblicità a nessuno e l’app non contiene più nulla di Google."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote は広告を一切表示しなくなりました。アプリには Google 製のコンポーネントも一切含まれていません。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote больше никому не показывает рекламу, а в приложении не осталось ничего от Google."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote 不再向任何人显示广告，App 中也不再包含任何 Google 组件。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BitRemote 不再向任何人顯示廣告，App 中也不再包含任何 Google 元件。"
+          }
+        }
+      }
+    },
+    "whats_new.phase7.no_ads.title": {
+      "comment": "What's New 1.7.0, entry 1 title: no more ads (copywriter; product lead).",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Werbung mehr"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No More Ads"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin anuncios"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plus de publicités"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niente più pubblicità"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "広告の廃止"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Больше никакой рекламы"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不再有广告"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不再有廣告"
+          }
+        }
+      }
+    },
+    "whats_new.phase7.seed_mode.detail": {
+      "comment": "What's New 1.7.0, entry 6 (last) detail: one sentence for the qBittorrent and Transmission fixes, among them the qBittorrent 5.3 Skip Hash Checking fix (D-40(f), owner decision, 07-07) and the Phase 6.1 fixes (the copywriter's copy v4, owner decision, product lead; v3 listed each fix, product lead). Never say \"torrent\" in any language (the brand qBittorrent is fine) or \"lifetime\" (D-31, D-32).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resolved issues with qBittorrent and Transmission."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probleme mit qBittorrent und Transmission wurden behoben."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se corrigieron problemas con qBittorrent y Transmission."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correction de problèmes avec qBittorrent et Transmission."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sono stati risolti problemi con qBittorrent e Transmission."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Исправлены проблемы с qBittorrent и Transmission."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "qBittorrent と Transmission に関する問題を修正しました。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修复了 qBittorrent 和 Transmission 相关的问题。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修正了 qBittorrent 和 Transmission 相關的問題。"
+          }
+        }
+      }
+    },
+    "whats_new.phase7.seed_mode.title": {
+      "comment": "What's New 1.7.0, entry 6 (last) title: the released \"Bug-fix\" title, a copy of `version_160.bugfix` in every locale (product lead; Phase7CopyAuditTests pins the equality). Never say \"torrent\" in any language (the brand qBittorrent is fine) or \"lifetime\" (D-31, D-32).",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bug-fix"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehlerbehebung"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrección de errores"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correction de bugs"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correzione di errori"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Исправления ошибок"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不具合修正"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "问题修正"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "問題修正"
+          }
+        }
+      }
+    },
+    "whats_new.phase7.siri.detail": {
+      "comment": "What's New 1.7.0, entry 4 detail: check a download's status, pause, resume, monitor or open it, add one, pause everything on a server, get a server's status. On Mac there are no Siri phrases, only Shortcuts actions (D-21); BitRemote+ (07-30 … 07-32; 07-34 Strings). Never say \"torrent\" in any language (the brand qBittorrent is fine) or \"lifetime\" (D-31, D-32).",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fragen Sie, wie ein Download läuft, pausieren Sie ihn oder fügen Sie einen neuen hinzu – mit Siri oder der App „Kurzbefehle“."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask how a download is going, pause it, or add a new one, with Siri or the Shortcuts app."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pregunta cómo va una descarga, páusala o añade una nueva con Siri o la app Atajos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demandez où en est un téléchargement, mettez-le en pause ou ajoutez-en un nouveau, avec Siri ou l’app Raccourcis."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chiedi a che punto è un download, sospendilo o aggiungine uno nuovo, con Siri o con l’app Comandi rapidi."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siri やショートカット App で、ダウンロードの進み具合を確認したり、一時停止したり、新しいダウンロードを追加したりできます。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Узнавайте, как идёт загрузка, приостанавливайте её или добавляйте новую с помощью Siri или приложения «Команды»."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用 Siri 或“快捷指令”App 查询下载进度、暂停下载或添加新下载。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "透過 Siri 或「捷徑」App 詢問下載進度、暫停下載或新增下載。"
+          }
+        }
+      }
+    },
+    "whats_new.phase7.siri.title": {
+      "comment": "What's New 1.7.0, entry 4 title: Siri phrases (iPhone, iPad) and Shortcuts actions (iPhone, iPad, Mac) for the user's downloads; BitRemote+ (07-30 … 07-32; 07-34 Strings). The settings page is called \"Siri & Shortcuts\" (`integration.shortcuts`). Never say \"torrent\" in any language (the brand qBittorrent is fine) or \"lifetime\" (D-31, D-32).",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siri und Kurzbefehle"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siri and Shortcuts"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siri y Atajos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siri et Raccourcis"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siri e Comandi rapidi"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siri とショートカット"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siri и Команды"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siri 与快捷指令"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siri 與捷徑"
+          }
+        }
+      }
+    },
+    "whats_new.phase7.spotlight.detail": {
+      "comment": "COPY PENDING. What's New 1.7.0, entry 5 detail: the feature is off by default and is switched on with \"Show Downloads in Spotlight\" (`integration.spotlight`) on the Spotlight page (`spotlight`) of Integration settings; the names must match `integration` and `integration.spotlight` in each language (D-39, D-40(e); 07-33; 07-34 Strings; quick-261123-slp). Never say \"torrent\" in any language (the brand qBittorrent is fine) or \"lifetime\" (D-31, D-32).",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Suchen Sie Ihre Downloads nach Namen. Aktivieren Sie dazu „Downloads in Spotlight anzeigen“ in den Einstellungen unter „Integration“ > „Spotlight“."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Search your downloads by name. Turn it on under Spotlight in Integration settings."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Busca tus descargas por nombre. Actívalo con “Mostrar descargas en Spotlight” en los ajustes de Integración, en Spotlight."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Recherchez vos téléchargements par nom. Activez « Afficher les téléchargements dans Spotlight » sous Spotlight, dans les réglages Intégration."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Cerca i tuoi download per nome. Attiva “Mostra download in Spotlight” alla voce Spotlight delle impostazioni di Integrazione."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ダウンロードを名前で検索できます。「連携」設定の「Spotlight」で「Spotlight にダウンロードを表示」をオンにしてください。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ищите загрузки по названию. Включите «Показывать загрузки в Spotlight» в настройках «Интеграция», в разделе Spotlight."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "按名称搜索你的下载。请在“集成”设置的“Spotlight”中打开“在 Spotlight 中显示下载”。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "依名稱搜尋你的下載。請在「整合」設定的「Spotlight」中開啟「在 Spotlight 中顯示下載」。"
+          }
+        }
+      }
+    },
+    "whats_new.phase7.spotlight.title": {
+      "comment": "What's New 1.7.0, entry 5 title: download names in Spotlight search on this device; BitRemote+ (07-33; 07-34 Strings). Never say \"torrent\" in any language (the brand qBittorrent is fine) or \"lifetime\" (D-31, D-32).",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloads in Spotlight finden"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find Downloads in Spotlight"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encuentra tus descargas en Spotlight"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Téléchargements dans Spotlight"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trova i download con Spotlight"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spotlight でダウンロードを検索"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поиск загрузок в Spotlight"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Spotlight 中查找下载"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Spotlight 中尋找下載"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
