@@ -29,8 +29,6 @@ App Strings: [{module}/Resources/Localizable.xcstrings](/AppPackage/Sources), [A
 
 GitHub Readme: [README.{lang}.md](/READMEs)
 
-Website `bitremote.app`: Melde dich einfach über einen der unten aufgeführten Kanäle.
-
 ### Contributors
 | | |
 | - | - |

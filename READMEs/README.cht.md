@@ -29,8 +29,6 @@ App Strings: [{module}/Resources/Localizable.xcstrings](/AppPackage/Sources), [A
 
 GitHub Readme: [README.{lang}.md](/READMEs)
 
-Website `bitremote.app`: 請透過下方任一管道與我們聯絡。
-
 ### 貢獻者
 | | |
 | - | - |
