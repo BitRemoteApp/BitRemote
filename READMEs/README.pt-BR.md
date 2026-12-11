@@ -35,6 +35,7 @@ As traduções deste README ficam em [README.{lang}.md](/READMEs).
 | - | - |
 | 🇹🇼 正體中文 | [Y.C. Otter](https://github.com/otteryc) |
 | 🇷🇺 Русский | [Sharkboy](https://github.com/Sharkboy-j) |
+| 🇧🇷 Português (Brasil) | [Mateus Cardoso Ferreira](https://github.com/mateuscarfer) |
 
 ### Recompensa para colaboradores
 Quem cumprir os dois critérios abaixo pode solicitar até três códigos de resgate por ano para uma assinatura anual do BitRemote+:

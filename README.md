@@ -35,6 +35,7 @@ GitHub Readme: [README.{lang}.md](/READMEs)
 | - | - |
 | 🇹🇼 正體中文 | [Y.C. Otter](https://github.com/otteryc) |
 | 🇷🇺 Русский | [Sharkboy](https://github.com/Sharkboy-j) |
+| 🇧🇷 Português (Brasil) | [Mateus Cardoso Ferreira](https://github.com/mateuscarfer) |
 
 ### Contributor Reward
 Contributors who meet all the following criteria are eligible to request up to 3 redeem codes each year for a BitRemote+ yearly membership:
