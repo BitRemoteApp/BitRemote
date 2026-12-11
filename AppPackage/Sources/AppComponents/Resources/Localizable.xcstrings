@@ -16,6 +16,12 @@
             "value": "昇順"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Crescente"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -73,6 +79,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "降順"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Decrescente"
           }
         },
         "ru": {
@@ -134,6 +146,12 @@
             "value": "アプリバージョン"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Versão do app"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -191,6 +209,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "新規カテゴリ"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Nova categoria"
           }
         },
         "ru": {
@@ -252,6 +276,12 @@
             "value": "ダウンロードフォルダなし"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Sem pasta de destino"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -309,6 +339,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "カテゴリ名"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Nome da categoria"
           }
         },
         "ru": {
@@ -370,6 +406,12 @@
             "value": "/downloads"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "/downloads"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -427,6 +469,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "警告メッセージを確認"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Revisar aviso"
           }
         },
         "ru": {
@@ -507,6 +555,12 @@
             "value": "Questo vale per l’intero client \"%@\", non solo per un’attività."
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "A alteração vale para todo o cliente “%@”."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -567,6 +621,12 @@
             "value": "Riavvia e applica"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Reiniciar e aplicar"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -625,6 +685,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Riavviare per applicare?"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Reiniciar o download para aplicar?"
           }
         },
         "ru": {
@@ -742,6 +808,24 @@
                 "stringUnit": {
                   "state": "translated",
                   "value": "Riavviare %lld attività per applicare?"
+                }
+              }
+            }
+          }
+        },
+        "pt-BR": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "Reiniciar o download de %lld tarefa para aplicar?"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "Reiniciar o download de %lld tarefas para aplicar?"
                 }
               }
             }
@@ -959,6 +1043,34 @@
             }
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "%#@tasks@"
+          },
+          "substitutions": {
+            "tasks": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "machine_translated",
+                      "value": "Para aplicar a alteração, %arg tarefa vai reiniciar o download."
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "machine_translated",
+                      "value": "Para aplicar a alteração, %arg tarefas vão reiniciar o download."
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1101,6 +1213,12 @@
             "value": "Il download di \"%@\" verrà riavviato per applicare la modifica."
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Para aplicar a alteração, “%@” vai reiniciar o download."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1140,6 +1258,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "背景情報"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Contexto"
           }
         },
         "ru": {
@@ -1201,6 +1325,12 @@
             "value": "説明"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Descrição"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1258,6 +1388,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "BitRemote でファイルを開きました。これらのファイルを処理するクライアントを選択してください。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Você abriu arquivos no BitRemote. Escolha o cliente que deve processá-los."
           }
         },
         "ru": {
@@ -1319,6 +1455,12 @@
             "value": "デバイス名"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Nome do dispositivo"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1376,6 +1518,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "エラー情報"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Detalhes do erro"
           }
         },
         "ru": {
@@ -1437,6 +1585,12 @@
             "value": "提案された解決策が機能しない場合や、アプリが予期せず動作していると思われる場合は、GitHub で問題を報告してください。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Se a solução sugerida não funcionar ou se o app apresentar um comportamento inesperado, abra um chamado no GitHub."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1494,6 +1648,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "このエラーには背景情報が含まれていません。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Não há informações de contexto para este erro."
           }
         },
         "ru": {
@@ -1555,6 +1715,12 @@
             "value": "このエラーを解決するための提案はありません。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Ainda não há sugestões para este erro."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1612,6 +1778,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "追加情報"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Informações adicionais"
           }
         },
         "ru": {
@@ -1704,6 +1876,40 @@
                     "stringUnit": {
                       "state": "translated",
                       "value": "ファイル (%arg)"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "%#@fileCount@"
+          },
+          "substitutions": {
+            "fileCount": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "machine_translated",
+                      "value": "Arquivo (%arg)"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "machine_translated",
+                      "value": "Arquivos (%arg)"
+                    }
+                  },
+                  "zero": {
+                    "stringUnit": {
+                      "state": "machine_translated",
+                      "value": "Arquivos (%arg)"
                     }
                   }
                 }
@@ -1924,6 +2130,12 @@
             "value": "ファイルの処理"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Processar arquivos"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1981,6 +2193,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ハッシュ: %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Hash: %@"
           }
         },
         "ru": {
@@ -2042,6 +2260,12 @@
             "value": "読み込み中..."
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Carregando…"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2099,6 +2323,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "他のアクション"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Mais ações"
           }
         },
         "ru": {
@@ -2160,6 +2390,12 @@
             "value": "OS バージョン"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Versão do sistema"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2217,6 +2453,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "BitRemote+ のプランを表示します"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Abre os planos do BitRemote+"
           }
         },
         "ru": {
@@ -2278,6 +2520,12 @@
             "value": "BitRemote+ でクライアント設定を変更"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Ajustes do cliente com BitRemote+"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2335,6 +2583,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "BitRemote+ でフィードを利用"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Feeds com BitRemote+"
           }
         },
         "ru": {
@@ -2396,6 +2650,12 @@
             "value": "BitRemote+ で iCloud 同期を利用"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Sincronização pelo iCloud com BitRemote+"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2453,6 +2713,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "BitRemote+ で Siri とショートカットを利用"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Siri e Atalhos com BitRemote+"
           }
         },
         "ru": {
@@ -2539,6 +2805,12 @@
             "value": "BitRemote+ で Spotlight を利用"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Spotlight com BitRemote+"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "needs_review",
@@ -2572,6 +2844,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "BitRemote+ でタスク詳細を表示"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Detalhes da tarefa com BitRemote+"
           }
         },
         "ru": {
@@ -2633,6 +2911,12 @@
             "value": "BitRemote+ でタスクモニタリングを利用"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Acompanhamento de tarefas com BitRemote+"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2690,6 +2974,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "BitRemote+ でウィジェットを利用"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Widgets com BitRemote+"
           }
         },
         "ru": {
@@ -2751,6 +3041,12 @@
             "value": "最長1か月無料"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Até um mês grátis"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2808,6 +3104,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "リトライ"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Tentar novamente"
           }
         },
         "ru": {
@@ -2869,6 +3171,12 @@
             "value": "クライアントを選択"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Selecionar cliente"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2926,6 +3234,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "解決策"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Solução"
           }
         },
         "ru": {
@@ -2987,6 +3301,12 @@
             "value": "新規タグ"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Nova etiqueta"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3044,6 +3364,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "タグ名"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Nome da etiqueta"
           }
         },
         "ru": {
@@ -3104,6 +3430,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "タグ名にカンマ（,）は使用できません。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "O nome da etiqueta não pode conter vírgulas."
           }
         },
         "ru": {
@@ -3184,6 +3516,12 @@
             "value": "Cancella testo"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Limpar texto"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3223,6 +3561,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ファイルを開く前にクライアントを追加してください。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Adicione um cliente antes de abrir os arquivos."
           }
         },
         "ru": {
@@ -3284,6 +3628,12 @@
             "value": "このクライアントの接続に失敗しました。続行する前に接続の問題を解決してください。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Não foi possível conectar a este cliente. Resolva o problema de conexão para continuar."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3341,6 +3691,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "このクライアントはまだログイン中です。続行できますが、操作が失敗する可能性があります。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "O cliente ainda está iniciando sessão. Você pode continuar, mas a operação pode falhar."
           }
         },
         "ru": {
@@ -3419,6 +3775,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Il client non ha accettato questa modifica."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "O cliente não aceitou a alteração."
           }
         },
         "ru": {
@@ -3536,6 +3898,24 @@
                 "stringUnit": {
                   "state": "translated",
                   "value": "%lld altre attività"
+                }
+              }
+            }
+          }
+        },
+        "pt-BR": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "Mais %lld tarefa"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "Mais %lld tarefas"
                 }
               }
             }
@@ -3753,6 +4133,40 @@
             }
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "%#@taskCount@"
+          },
+          "substitutions": {
+            "taskCount": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "machine_translated",
+                      "value": "Tarefa"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "machine_translated",
+                      "value": "Tarefas"
+                    }
+                  },
+                  "zero": {
+                    "stringUnit": {
+                      "state": "machine_translated",
+                      "value": "Tarefas"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3895,6 +4309,12 @@
             "value": "Attività selezionate"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Tarefas selecionadas"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3935,6 +4355,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$lld / %2$lld ページ"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Página %lld de %lld"
           }
         },
         "ru": {
@@ -3997,6 +4423,12 @@
             "value": "%lld ページ"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Página %lld"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -4055,6 +4487,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ページ"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Página"
           }
         },
         "ru": {
@@ -4117,6 +4555,12 @@
             "value": "%2$lld ページ中 %1$lld ページ目"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "%lld de %lld"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -4177,6 +4621,12 @@
             "value": "前のページ"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Página anterior"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -4235,6 +4685,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "次のページ"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Próxima página"
           }
         },
         "ru": {

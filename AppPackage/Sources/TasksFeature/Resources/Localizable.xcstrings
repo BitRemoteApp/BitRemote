@@ -35,6 +35,12 @@
             "value" : "Misto"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Misto"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -74,6 +80,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "下り速度制限: %@"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limite de velocidade de download: %@"
           }
         },
         "ru" : {
@@ -135,6 +147,12 @@
             "value" : "%@ 秒前: %@"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%@ segundos antes: %@"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -192,6 +210,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "上り速度制限: %@"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limite de velocidade de upload: %@"
           }
         },
         "ru" : {
@@ -253,6 +277,12 @@
             "value" : "平均キュー待ち時間"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tempo médio na fila"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -310,6 +340,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "キャッシュ"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cache"
           }
         },
         "ru" : {
@@ -371,6 +407,12 @@
             "value" : "接続状態: %@"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Status da conexão: %@"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -428,6 +470,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "空き容量"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Espaço livre"
           }
         },
         "ru" : {
@@ -489,6 +537,12 @@
             "value" : "接続ピア数"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pares conectados"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -546,6 +600,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "接続済み"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Conectado"
           }
         },
         "ru" : {
@@ -607,6 +667,12 @@
             "value" : "接続切れ"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Desconectado"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -664,6 +730,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ファイアウォール"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bloqueado pelo firewall"
           }
         },
         "ru" : {
@@ -725,6 +797,12 @@
             "value" : "不明"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Desconhecido"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -782,6 +860,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "日付"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Data"
           }
         },
         "ru" : {
@@ -843,6 +927,12 @@
             "value" : "タスクを削除"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apagar tarefas"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -900,6 +990,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "タスクとファイルを削除"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apagar tarefas e arquivos"
           }
         },
         "ru" : {
@@ -992,6 +1088,34 @@
                     "stringUnit" : {
                       "state" : "translated",
                       "value" : "%arg 個"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Quer mesmo apagar %#@taskCount@?"
+          },
+          "substitutions" : {
+            "taskCount" : {
+              "argNum" : 1,
+              "formatSpecifier" : "d",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "a tarefa selecionada"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "as %arg tarefas selecionadas"
                     }
                   }
                 }
@@ -1212,6 +1336,12 @@
             "value" : "DHT"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "DHT"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1269,6 +1399,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ダウンロード済み"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Baixado"
           }
         },
         "ru" : {
@@ -1330,6 +1466,12 @@
             "value" : "空き容量"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Espaço livre"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1387,6 +1529,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "全般"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Geral"
           }
         },
         "ru" : {
@@ -1473,6 +1621,12 @@
             "value" : "フィードを追加…"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Adicionar feed…"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1531,6 +1685,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "タスクを削除…"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apagar tarefa…"
           }
         },
         "ru" : {
@@ -1593,6 +1753,12 @@
             "value" : "新規フォルダ…"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nova pasta…"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1645,6 +1811,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nuova attività…"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nova tarefa…"
           }
         },
         "ru" : {
@@ -1707,6 +1879,12 @@
             "value" : "Aggiorna"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Atualizar"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1765,6 +1943,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mostra dettagli attività"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mostrar detalhes da tarefa"
           }
         },
         "ru" : {
@@ -1827,6 +2011,12 @@
             "value" : "Attività"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tarefas"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1866,6 +2056,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "その他"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mais"
           }
         },
         "ru" : {
@@ -1946,6 +2142,12 @@
             "value" : "Cartella"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pasta"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2004,6 +2206,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "I file vengono spostati sul server. Per le attività di download di grandi dimensioni può volerci un po’."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Os arquivos são movidos no servidor. Tarefas grandes podem demorar."
           }
         },
         "ru" : {
@@ -2066,6 +2274,12 @@
             "value" : "Segnalibri"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Favoritos"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2126,6 +2340,12 @@
             "value" : "Sposta in"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mover para"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2183,6 +2403,12 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
+            "value" : "%1$@, %2$@"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
             "value" : "%1$@, %2$@"
           }
         },
@@ -2306,6 +2532,24 @@
             }
           }
         },
+        "pt-BR" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Mover %lld tarefa"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Mover %lld tarefas"
+                }
+              }
+            }
+          }
+        },
         "ru" : {
           "variations" : {
             "plural" : {
@@ -2408,6 +2652,12 @@
             "value" : "Sposta attività"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mover tarefa"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2447,6 +2697,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アクティビティモニタを開く"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Abrir Monitor de Atividade"
           }
         },
         "ru" : {
@@ -2527,6 +2783,12 @@
             "value" : "Limite di download"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limite de download"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2585,6 +2847,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Limite distribuzione inattiva"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limite sem atividade no compartilhamento"
           }
         },
         "ru" : {
@@ -2647,6 +2915,12 @@
             "value" : "Limite peer"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limite de pares"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2707,6 +2981,12 @@
             "value" : "Priorità"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Prioridade"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2764,6 +3044,12 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
+            "value" : "Alta"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
             "value" : "Alta"
           }
         },
@@ -2827,6 +3113,12 @@
             "value" : "Bassa"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Baixa"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2885,6 +3177,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Normale"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Normal"
           }
         },
         "ru" : {
@@ -2953,6 +3251,12 @@
             "value" : "現在 %@"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%@ agora"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3013,6 +3317,12 @@
             "value" : "%@ で停止"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Para em %@"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3065,6 +3375,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Limite rapporto"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limite de proporção"
           }
         },
         "ru" : {
@@ -3127,6 +3443,12 @@
             "value" : "Connessioni"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Conexões"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3185,6 +3507,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Distribuzione"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Compartilhamento"
           }
         },
         "ru" : {
@@ -3247,6 +3575,12 @@
             "value" : "Velocità"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Velocidade"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3305,6 +3639,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Limite tempo di distribuzione"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limite de tempo de compartilhamento"
           }
         },
         "ru" : {
@@ -3373,6 +3713,12 @@
             "value" : "グローバル"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Global"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3425,6 +3771,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Limiti"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limites"
           }
         },
         "ru" : {
@@ -3484,6 +3836,12 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
+            "value" : "KB/s"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
             "value" : "KB/s"
           }
         },
@@ -3547,6 +3905,12 @@
             "value" : "MB/s"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "MB/s"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3604,6 +3968,12 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
+            "value" : "min"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
             "value" : "min"
           }
         },
@@ -3667,6 +4037,12 @@
             "value" : "Limite di upload"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limite de upload"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3725,6 +4101,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Personalizzato"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Personalizado"
           }
         },
         "ru" : {
@@ -3787,6 +4169,12 @@
             "value" : "Valore globale"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Usar ajuste global"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3844,6 +4232,12 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
+            "value" : "Misto"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
             "value" : "Misto"
           }
         },
@@ -3905,6 +4299,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Illimitato"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ilimitado"
           }
         },
         "ru" : {
@@ -3973,6 +4373,12 @@
             "value" : "下り速度上限は %1$@〜%2$@ の範囲で入力してください。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Insira um limite de download de %1$@ a %2$@."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4031,6 +4437,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "非アクティブ時のシード上限は %1$@〜%2$@ 分の範囲で入力してください。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Insira um limite sem atividade no compartilhamento de %1$@ a %2$@ minutos."
           }
         },
         "ru" : {
@@ -4093,6 +4505,12 @@
             "value" : "ピア上限は %1$@〜%2$@ の範囲で入力してください。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Insira um limite de pares de %1$@ a %2$@."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4151,6 +4569,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "共有比上限は %1$@〜%2$@ の範囲で入力してください。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Insira um limite de proporção de %1$@ a %2$@."
           }
         },
         "ru" : {
@@ -4213,6 +4637,12 @@
             "value" : "シード時間上限は %1$@〜%2$@ 分の範囲で入力してください。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Insira um limite de tempo de compartilhamento de %1$@ a %2$@ minutos."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4273,6 +4703,12 @@
             "value" : "上り速度上限は %1$@〜%2$@ の範囲で入力してください。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Insira um limite de upload de %1$@ a %2$@."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4306,6 +4742,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "一時停止"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pausar"
           }
         },
         "ru" : {
@@ -4367,6 +4809,12 @@
             "value" : "性能"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Desempenho"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4426,6 +4874,12 @@
             "value" : "タスク未選択"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nenhuma tarefa selecionada"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4483,6 +4937,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "タスクが見つかりません"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nenhuma tarefa encontrada"
           }
         },
         "ru" : {
@@ -4563,6 +5023,12 @@
             "value" : "Sposta in fondo"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mover para o fim"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4621,6 +5087,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sposta in fondo alla coda"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mover para o fim da fila"
           }
         },
         "ru" : {
@@ -4683,6 +5155,12 @@
             "value" : "Sposta giù"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mover para baixo"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4741,6 +5219,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sposta giù nella coda"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Descer na fila"
           }
         },
         "ru" : {
@@ -4803,6 +5287,12 @@
             "value" : "Sposta in cima"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mover para o início"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4861,6 +5351,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sposta in cima alla coda"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mover para o início da fila"
           }
         },
         "ru" : {
@@ -4923,6 +5419,12 @@
             "value" : "Sposta su"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mover para cima"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4983,6 +5485,12 @@
             "value" : "Sposta su nella coda"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Subir na fila"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5022,6 +5530,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "待ち I/O ジョブ数"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Operações de E/S na fila"
           }
         },
         "ru" : {
@@ -5083,6 +5597,12 @@
             "value" : "読み込みキャッシュヒット"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Acertos no cache de leitura"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5140,6 +5660,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "読み込みキャッシュオーバーロード"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sobrecarga do cache de leitura"
           }
         },
         "ru" : {
@@ -5220,6 +5746,12 @@
             "value" : "Nuovo nome"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Novo nome"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5278,6 +5810,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Rinomina attività"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Renomear tarefa"
           }
         },
         "ru" : {
@@ -5340,6 +5878,12 @@
             "value" : "I nomi non possono contenere %@."
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "O nome não pode conter %@."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5379,6 +5923,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "カテゴリをリセット"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Remover categoria"
           }
         },
         "ru" : {
@@ -5440,6 +5990,12 @@
             "value" : "タグをリセット"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Remover etiquetas"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5497,6 +6053,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "再開"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Retomar"
           }
         },
         "ru" : {
@@ -5558,6 +6120,12 @@
             "value" : "本ページを選択"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Selecionar esta página"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5615,6 +6183,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "セッション破棄"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dados descartados nesta sessão"
           }
         },
         "ru" : {
@@ -5676,6 +6250,12 @@
             "value" : "カテゴリを設定"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Definir categoria"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5733,6 +6313,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "タグを設定"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Definir etiqueta"
           }
         },
         "ru" : {
@@ -5794,6 +6380,12 @@
             "value" : "共有比"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Proporção de compartilhamento"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5851,6 +6443,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ソート (ファイル)"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ordenar (arquivos)"
           }
         },
         "ru" : {
@@ -5912,6 +6510,12 @@
             "value" : "ソート（ピア）"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ordenar (pares)"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5969,6 +6573,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ソート（タスク）"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ordenar (tarefas)"
           }
         },
         "ru" : {
@@ -6030,6 +6640,12 @@
             "value" : "ソート（トラッカー）"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ordenar (rastreadores)"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6087,6 +6703,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "速度"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Velocidade"
           }
         },
         "ru" : {
@@ -6148,6 +6770,12 @@
             "value" : "統計情報"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Estatísticas"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6205,6 +6833,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "同期処理中に問題が発生したようです。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pode ter ocorrido um problema durante a sincronização."
           }
         },
         "ru" : {
@@ -6285,6 +6919,12 @@
             "value" : "Gestione automatica"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Gerenciamento automático"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6343,6 +6983,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Copiato"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Copiado"
           }
         },
         "ru" : {
@@ -6405,6 +7051,12 @@
             "value" : "Copia"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Copiar"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6463,6 +7115,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Copia link magnet"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Copiar link magnético"
           }
         },
         "ru" : {
@@ -6525,6 +7183,12 @@
             "value" : "Copia nome"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Copiar nome"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6583,6 +7247,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Opzioni di download"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Opções de download"
           }
         },
         "ru" : {
@@ -6645,6 +7315,12 @@
             "value" : "Questo NAS non ha accettato la richiesta. Puoi comunque farlo dalla sua pagina web."
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Este NAS recusou a solicitação. Você ainda pode fazer isso na interface web do NAS."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6703,6 +7379,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Impossibile aggiornare %1$lld attività di download su %2$lld."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Não foi possível atualizar %1$lld de %2$lld tarefas."
           }
         },
         "ru" : {
@@ -6765,6 +7447,12 @@
             "value" : "La coda è disattivata sul client \"%@\". Attivala in “Impostazioni client” per riordinare le attività."
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "A fila está desativada no cliente “%@”. Ative-a nos ajustes do cliente para reordenar as tarefas."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6823,6 +7511,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Apri impostazioni client"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Abrir ajustes do cliente"
           }
         },
         "ru" : {
@@ -6885,6 +7579,12 @@
             "value" : "Impossibile riordinare le attività"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Não é possível reordenar as tarefas"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6943,6 +7643,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Esporta file dell’attività…"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Exportar arquivo da tarefa…"
           }
         },
         "ru" : {
@@ -7005,6 +7711,12 @@
             "value" : "Dai priorità alla prima e all’ultima parte"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Priorizar primeira e última partes"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7063,6 +7775,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Forza avvio"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Forçar início"
           }
         },
         "ru" : {
@@ -7125,6 +7843,12 @@
             "value" : "Limiti…"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limites…"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7183,6 +7907,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Azioni attività"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ações da tarefa"
           }
         },
         "ru" : {
@@ -7245,6 +7975,12 @@
             "value" : "Altre azioni"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mais ações"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7303,6 +8039,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sposta…"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mover…"
           }
         },
         "ru" : {
@@ -7365,6 +8107,12 @@
             "value" : "Coda"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fila"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7423,6 +8171,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Annuncia di nuovo"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Anunciar novamente"
           }
         },
         "ru" : {
@@ -7485,6 +8239,12 @@
             "value" : "Rinomina…"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Renomear…"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7543,6 +8303,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Download sequenziale"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Download sequencial"
           }
         },
         "ru" : {
@@ -7605,6 +8371,12 @@
             "value" : "Super distribuzione"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Super semeadura"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7663,6 +8435,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Verifica dati"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Verificar dados"
           }
         },
         "ru" : {
@@ -7725,6 +8503,12 @@
             "value" : "Sorgenti web…"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fontes da web…"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7764,6 +8548,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "下り速度上限"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limite de veloc. de download"
           }
         },
         "ru" : {
@@ -7825,6 +8615,12 @@
             "value" : "共有比上限"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limite de proporção"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7882,6 +8678,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "上り速度上限"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limite de veloc. de upload"
           }
         },
         "ru" : {
@@ -7943,6 +8745,12 @@
             "value" : "全バッファサイズ"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tamanho total do buffer"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8000,6 +8808,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "総キューサイズ"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tamanho total na fila"
           }
         },
         "ru" : {
@@ -8061,6 +8875,12 @@
             "value" : "合計容量"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Espaço total"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8118,6 +8938,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "転送履歴"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Histórico de transferências"
           }
         },
         "ru" : {
@@ -8179,6 +9005,12 @@
             "value" : "本ページを選択解除"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Desmarcar esta página"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8238,6 +9070,12 @@
             "value" : "アップロード済み"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enviado"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8295,6 +9133,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "利用者"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Usuário"
           }
         },
         "ru" : {
@@ -8387,6 +9231,40 @@
                     "stringUnit" : {
                       "state" : "translated",
                       "value" : "%arg ノード"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%#@nodeCount@"
+          },
+          "substitutions" : {
+            "nodeCount" : {
+              "argNum" : 1,
+              "formatSpecifier" : "d",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "%arg nó"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "%arg nós"
+                    }
+                  },
+                  "zero" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "%arg nós"
                     }
                   }
                 }
@@ -8626,6 +9504,12 @@
             "value" : "L’attività scaricherà anche da questo indirizzo."
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "A tarefa também baixa arquivos deste endereço."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8684,6 +9568,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Aggiungi sorgente web"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Adicionar fonte da web"
           }
         },
         "ru" : {
@@ -8746,6 +9636,12 @@
             "value" : "Copia indirizzo"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Copiar endereço"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8804,6 +9700,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Modifica indirizzo…"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Editar endereço…"
           }
         },
         "ru" : {
@@ -8866,6 +9768,12 @@
             "value" : "Indirizzo"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Endereço"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8924,6 +9832,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nuovo indirizzo"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Novo endereço"
           }
         },
         "ru" : {
@@ -8986,6 +9900,12 @@
             "value" : "Modifica indirizzo"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Editar endereço"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9044,6 +9964,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Aggiungi un indirizzo web che ospita gli stessi file. L’attività scaricherà anche da lì."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Adicione um endereço da web que hospede os mesmos arquivos. A tarefa também fará downloads por esse endereço."
           }
         },
         "ru" : {
@@ -9106,6 +10032,12 @@
             "value" : "Nessuna sorgente web"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nenhuma fonte da web"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9164,6 +10096,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sorgenti web"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fontes da web"
           }
         },
         "ru" : {
@@ -9226,6 +10164,12 @@
             "value" : "Rimuovi sorgente web"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Remover fonte da web"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9284,6 +10228,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sorgenti web"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fontes da web"
           }
         },
         "ru" : {
@@ -9346,6 +10296,12 @@
             "value" : "Questo non è un indirizzo web."
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Informe um endereço da web válido."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9385,6 +10341,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "書き込みキャッシュオーバーロード"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sobrecarga do cache de gravação"
           }
         },
         "ru" : {

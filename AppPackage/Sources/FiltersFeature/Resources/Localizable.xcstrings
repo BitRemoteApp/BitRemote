@@ -16,6 +16,12 @@
             "value": "ダブルタップで選択"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Toque duas vezes para selecionar"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -94,6 +100,12 @@
             "value": "Elimina categoria"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Apagar categoria"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -152,6 +164,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Le attività in questa categoria non vengono rimosse. Semplicemente non avranno più una categoria."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "As tarefas serão mantidas sem categoria."
           }
         },
         "ru": {
@@ -214,6 +232,12 @@
             "value": "Eliminare la categoria \"%@\"?"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Apagar a categoria “%@”?"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -272,6 +296,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Elimina tag"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Apagar etiqueta"
           }
         },
         "ru": {
@@ -334,6 +364,12 @@
             "value": "Le attività con questo tag non vengono rimosse. Perdono solo questo tag."
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "A etiqueta será removida das tarefas, que serão mantidas."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -394,6 +430,12 @@
             "value": "Eliminare il tag \"%@\"?"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Apagar a etiqueta “%@”?"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -433,6 +475,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "情報"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Informação"
           }
         },
         "ru": {
@@ -494,6 +542,12 @@
             "value": "利用できるカテゴリはありません"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Nenhuma categoria disponível"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -551,6 +605,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "利用できる状態はありません"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Nenhum status disponível"
           }
         },
         "ru": {
@@ -612,6 +672,12 @@
             "value": "利用できるタグはありません"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Nenhuma etiqueta disponível"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -669,6 +735,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "利用できるトラッカーはありません"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Nenhum rastreador disponível"
           }
         },
         "ru": {

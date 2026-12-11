@@ -41,6 +41,12 @@
             "value" : "未読"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Não lido"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -99,6 +105,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "自動ダウンロードをオフにする"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Desativar downloads automáticos"
           }
         },
         "ru" : {
@@ -161,6 +173,12 @@
             "value" : "自動ダウンロードをオフにしますか？"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Desativar downloads automáticos?"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -219,6 +237,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "自動ダウンロードをオンにする"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ativar downloads automáticos"
           }
         },
         "ru" : {
@@ -281,6 +305,12 @@
             "value" : "自動ダウンロードをオンにしますか？"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ativar downloads automáticos?"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -339,6 +369,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "フィードのチェックをオフにする"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Desativar verificação de feeds"
           }
         },
         "ru" : {
@@ -401,6 +437,12 @@
             "value" : "フィードのチェックをオフにしますか？"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Desativar verificação de feeds?"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -459,6 +501,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "フィードのチェックをオンにする"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ativar verificação de feeds"
           }
         },
         "ru" : {
@@ -521,6 +569,12 @@
             "value" : "フィードのチェックをオンにしますか？"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ativar verificação de feeds?"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -579,6 +633,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "フィードを追加"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Adicionar feed"
           }
         },
         "ru" : {
@@ -641,6 +701,12 @@
             "value" : "フォルダ"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pasta"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -699,6 +765,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "信頼できるサイトのフィードのリンクを使用してください。フィードを読み込むのはこのデバイスではなく %@ です。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Use um link de feed de um site confiável. Quem lê o feed é %@."
           }
         },
         "ru" : {
@@ -761,6 +833,12 @@
             "value" : "名前"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nome"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -819,6 +897,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "一時保存先"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pasta temporária"
           }
         },
         "ru" : {
@@ -881,6 +965,12 @@
             "value" : "フィードのリンク"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Link do feed"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -939,6 +1029,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "自動的にダウンロード"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Baixar automaticamente"
           }
         },
         "ru" : {
@@ -1001,6 +1097,12 @@
             "value" : "先に「フィードをチェック」をオンにしてください。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ative “Verificar feeds” primeiro."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1059,6 +1161,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "フィードをチェック"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Verificar feeds"
           }
         },
         "ru" : {
@@ -1121,6 +1229,12 @@
             "value" : "チェック間隔"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Intervalo de verificação"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1179,6 +1293,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "%@ごと"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "A cada %@"
           }
         },
         "ru" : {
@@ -1241,6 +1361,12 @@
             "value" : "チェック中…"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Verificando…"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1299,6 +1425,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ごとにチェック"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Verifica a cada %@"
           }
         },
         "ru" : {
@@ -1361,6 +1493,12 @@
             "value" : "フィードのリンクをコピー"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Copiar link do feed"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1419,6 +1557,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "フィードを削除…"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apagar feed…"
           }
         },
         "ru" : {
@@ -1481,6 +1625,12 @@
             "value" : "フィードを削除"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apagar feed"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1539,6 +1689,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "フィードとその項目が %@ から削除されます。このフィードはルールの対象外になります。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%@ apaga o feed e seus itens. As regras deixam de verificar este feed."
           }
         },
         "ru" : {
@@ -1601,6 +1757,12 @@
             "value" : "\"%@\" を削除しますか？"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apagar “%@”?"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1659,6 +1821,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "フィードを編集…"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Editar feed…"
           }
         },
         "ru" : {
@@ -1721,6 +1889,12 @@
             "value" : "チェック間隔"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Verificar a cada"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1779,6 +1953,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "サーバのデフォルト"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Padrão do servidor"
           }
         },
         "ru" : {
@@ -1907,6 +2087,24 @@
             }
           }
         },
+        "pt-BR" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld minuto"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld minutos"
+                }
+              }
+            }
+          }
+        },
         "ru" : {
           "variations" : {
             "plural" : {
@@ -2003,6 +2201,12 @@
             "value" : "フィードを編集"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Editar feed"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2061,6 +2265,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "クライアントがこの変更を受け付けませんでした。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "O cliente não aceitou a alteração."
           }
         },
         "ru" : {
@@ -2123,6 +2333,12 @@
             "value" : "フィードを追加"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Adicionar feed"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2181,6 +2397,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "信頼できるサイトのフィードのリンクを追加すると、%@ が新しい項目をチェックします。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Adicione um link de feed de um site confiável. %@ vai verificar se há itens novos."
           }
         },
         "ru" : {
@@ -2243,6 +2465,12 @@
             "value" : "%@ にフィードがありません"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nenhum feed em %@"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2301,6 +2529,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "このフィードを読み込めませんでした"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Não foi possível carregar este feed"
           }
         },
         "ru" : {
@@ -2363,6 +2597,12 @@
             "value" : "折りたたまれました"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Recolhida"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2421,6 +2661,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "拡大"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Expandida"
           }
         },
         "ru" : {
@@ -2483,6 +2729,12 @@
             "value" : "すべてを既読にする"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Marcar tudo como lido"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2541,6 +2793,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "フォルダに移動"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mover para pasta"
           }
         },
         "ru" : {
@@ -2603,6 +2861,12 @@
             "value" : "フィードを閉じる"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fechar feeds"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2661,6 +2925,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "この NAS は BitRemote からのフィードのリクエストを受け付けませんでした。フィードは引き続き NAS の Web ページで利用できます。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Este NAS recusou as solicitações de feeds do BitRemote. Você ainda pode usar os feeds na interface web do NAS."
           }
         },
         "ru" : {
@@ -2723,6 +2993,12 @@
             "value" : "この NAS ではフィードを利用できません"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Os feeds não estão disponíveis neste NAS"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2781,6 +3057,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "新規フォルダ"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nova pasta"
           }
         },
         "ru" : {
@@ -2843,6 +3125,12 @@
             "value" : "%@ でフィードのチェックがオフになっています。オンにするまで項目は更新されません。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "A verificação de feeds está desativada em %@. Ative-a para receber itens novos."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2901,6 +3189,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "オンにする…"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ativar…"
           }
         },
         "ru" : {
@@ -2963,6 +3257,12 @@
             "value" : "クライアント設定"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ajustes do cliente"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3021,6 +3321,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "フィードを更新"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Atualizar feed"
           }
         },
         "ru" : {
@@ -3083,6 +3389,12 @@
             "value" : "すべて更新"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Atualizar tudo"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3141,6 +3453,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "項目"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Itens"
           }
         },
         "ru" : {
@@ -3203,6 +3521,12 @@
             "value" : "ルール"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Regras"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3261,6 +3585,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "フィードの設定"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ajustes do feed"
           }
         },
         "ru" : {
@@ -3323,6 +3653,12 @@
             "value" : "フィード"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Feeds"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3381,6 +3717,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "もう一度試す"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tentar novamente"
           }
         },
         "ru" : {
@@ -3443,6 +3785,12 @@
             "value" : "%@ が実行中で、このデバイスから接続できることを確認してから、もう一度お試しください。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Verifique se %@ está em execução e se este dispositivo consegue acessá-lo. Depois, tente novamente."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3501,6 +3849,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ に接続できません"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Não foi possível conectar a %@"
           }
         },
         "ru" : {
@@ -3563,6 +3917,12 @@
             "value" : "%@に更新"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Atualizado: %@"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3621,6 +3981,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ のフィード"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Feeds em %@"
           }
         },
         "ru" : {
@@ -3683,6 +4049,12 @@
             "value" : "項目をダウンロード"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Baixar item"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3741,6 +4113,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "次回このフィードをチェックするときに、%@ がここに項目を追加します。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%@ adicionará itens aqui na próxima verificação deste feed."
           }
         },
         "ru" : {
@@ -3803,6 +4181,12 @@
             "value" : "新しい項目を取得するには、「フィードをチェック」をオンにしてください。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ative “Verificar feeds” para receber itens novos."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3861,6 +4245,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "項目はまだありません"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ainda não há itens"
           }
         },
         "ru" : {
@@ -3923,6 +4313,12 @@
             "value" : "既読にする"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Marcar como lido"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3981,6 +4377,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@に一致"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Corresponde a %@"
           }
         },
         "ru" : {
@@ -4043,6 +4445,12 @@
             "value" : "項目のページを開く"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Abrir página do item"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4101,6 +4509,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "日付"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Data"
           }
         },
         "ru" : {
@@ -4163,6 +4577,12 @@
             "value" : "タイトル"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Título"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4221,6 +4641,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "フィード"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Feed"
           }
         },
         "ru" : {
@@ -4283,6 +4709,12 @@
             "value" : "既読にする"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Marcar como lido"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4341,6 +4773,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "停止状態で追加"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Adicionar sem iniciar"
           }
         },
         "ru" : {
@@ -4403,6 +4841,12 @@
             "value" : "常に"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sempre"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4461,6 +4905,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "サーバのデフォルト"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Padrão do servidor"
           }
         },
         "ru" : {
@@ -4523,6 +4973,12 @@
             "value" : "しない"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nunca"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4581,6 +5037,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "適用"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aplicar"
           }
         },
         "ru" : {
@@ -4643,6 +5105,12 @@
             "value" : "カテゴリ"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Categoria"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4701,6 +5169,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "なし"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nenhum"
           }
         },
         "ru" : {
@@ -4763,6 +5237,12 @@
             "value" : "ルールを削除…"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apagar regra…"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4821,6 +5301,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ルールを削除"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apagar regra"
           }
         },
         "ru" : {
@@ -4883,6 +5369,12 @@
             "value" : "%@ はこのルールに一致する項目をダウンロードしなくなります。ルールですでに追加されたダウンロードはそのまま残ります。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%@ deixa de baixar os itens que correspondem à regra. Os downloads já adicionados são mantidos."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4941,6 +5433,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"%@\" を削除しますか？"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apagar “%@”?"
           }
         },
         "ru" : {
@@ -5003,6 +5501,12 @@
             "value" : "変更内容を破棄"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Descartar alterações"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5061,6 +5565,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "編集を続ける"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Continuar editando"
           }
         },
         "ru" : {
@@ -5123,6 +5633,12 @@
             "value" : "変更内容を破棄しますか？"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Descartar alterações?"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5181,6 +5697,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "完了"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Concluído"
           }
         },
         "ru" : {
@@ -5243,6 +5765,12 @@
             "value" : "ルールを複製"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Duplicar regra"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5301,6 +5829,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ルールを作成"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Criar regra"
           }
         },
         "ru" : {
@@ -5363,6 +5897,12 @@
             "value" : "ルールを使うと、指定した語句をもとに、%@ がダウンロードする新しい項目を決められます。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Escolha as palavras que %@ deve usar para encontrar e baixar itens novos."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5421,6 +5961,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ダウンロードルールはありません"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nenhuma regra de download"
           }
         },
         "ru" : {
@@ -5483,6 +6029,12 @@
             "value" : "%@ を有効にする"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ativar %@"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5541,6 +6093,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "有効"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ativado"
           }
         },
         "ru" : {
@@ -5603,6 +6161,12 @@
             "value" : "エピソードフィルタ"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Filtro de episódios"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5661,6 +6225,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "例: 1x2;8-15;20-"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Por exemplo: 1x2;8-15;20-"
           }
         },
         "ru" : {
@@ -5723,6 +6293,12 @@
             "value" : "ルールは選択したフィードのみを対象にします。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "A regra verifica apenas os feeds selecionados."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5781,6 +6357,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "このサーバでは、各ルールの対象は 1 つのフィードのみで、保存後は変更できません。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Neste servidor, cada regra verifica um único feed. Depois de salvar a regra, o feed não pode ser alterado."
           }
         },
         "ru" : {
@@ -5843,6 +6425,12 @@
             "value" : "以降の一致を無視する期間"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ignorar novas correspondências por"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5901,6 +6489,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "オフ"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Desativado"
           }
         },
         "ru" : {
@@ -6029,6 +6623,24 @@
             }
           }
         },
+        "pt-BR" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld dia"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld dias"
+                }
+              }
+            }
+          }
+        },
         "ru" : {
           "variations" : {
             "plural" : {
@@ -6125,6 +6737,12 @@
             "value" : "ルールを管理"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Gerenciar regras"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6183,6 +6801,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ルールを有効にする"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ativar regra"
           }
         },
         "ru" : {
@@ -6311,6 +6935,24 @@
             }
           }
         },
+        "pt-BR" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Sem filtros, esta regra vai baixar todos os itens novos de %lld feed. Adicione palavras ao campo “Deve conter” para limitar os downloads."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Sem filtros, esta regra vai baixar todos os itens novos de %lld feeds. Adicione palavras ao campo “Deve conter” para limitar os downloads."
+                }
+              }
+            }
+          }
+        },
         "ru" : {
           "variations" : {
             "plural" : {
@@ -6405,6 +7047,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "新しい項目をすべてダウンロードしますか？"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Baixar todos os itens novos?"
           }
         },
         "ru" : {
@@ -6533,6 +7181,30 @@
             }
           }
         },
+        "pt-BR" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld item"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld itens"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld itens"
+                }
+              }
+            }
+          }
+        },
         "ru" : {
           "variations" : {
             "plural" : {
@@ -6629,6 +7301,12 @@
             "value" : "まだ一致する項目はありません。今後届く項目のうち一致するものはダウンロードされます。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ainda não há itens que correspondam à regra. Novos itens que corresponderem serão baixados."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6687,6 +7365,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "一致する項目を読み込めませんでした。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Não foi possível carregar os itens correspondentes."
           }
         },
         "ru" : {
@@ -6749,6 +7433,12 @@
             "value" : "その他"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mais"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6807,6 +7497,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "次を含む"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Deve conter"
           }
         },
         "ru" : {
@@ -6869,6 +7565,12 @@
             "value" : "次を含まない"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Não pode conter"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6927,6 +7629,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "名前"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nome"
           }
         },
         "ru" : {
@@ -6989,6 +7697,12 @@
             "value" : "新規ルール"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nova regra"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7047,6 +7761,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "一致させる語句"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Palavras a buscar"
           }
         },
         "ru" : {
@@ -7109,6 +7829,12 @@
             "value" : "正規表現を使用"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Usar expressões regulares"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7167,6 +7893,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "名前を変更…"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Renomear…"
           }
         },
         "ru" : {
@@ -7229,6 +7961,12 @@
             "value" : "名前を変更"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Renomear"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7287,6 +8025,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ルールの名前を変更"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Renomear regra"
           }
         },
         "ru" : {
@@ -7349,6 +8093,12 @@
             "value" : "元に戻す"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Reverter"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7407,6 +8157,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ルールを保存"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Salvar regra"
           }
         },
         "ru" : {
@@ -7469,6 +8225,12 @@
             "value" : "保存先"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pasta de destino"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7527,6 +8289,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "サーバのデフォルト"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Padrão do servidor"
           }
         },
         "ru" : {
@@ -7589,6 +8357,12 @@
             "value" : "必須"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Obrigatório"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7647,6 +8421,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ダウンロード"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Download"
           }
         },
         "ru" : {
@@ -7709,6 +8489,12 @@
             "value" : "フィード"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Feeds"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7767,6 +8553,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "一致条件"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Correspondência"
           }
         },
         "ru" : {
@@ -7829,6 +8621,12 @@
             "value" : "一致する項目"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Itens correspondentes"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7887,6 +8685,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "一致する項目（%lld）"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Itens correspondentes (%lld)"
           }
         },
         "ru" : {
@@ -7949,6 +8753,12 @@
             "value" : "ルール"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Regra"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8007,6 +8817,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "編集するルールを選択してください。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Selecione uma regra para editá-la."
           }
         },
         "ru" : {
@@ -8069,6 +8885,12 @@
             "value" : "ダウンロードルール"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Regras de download"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8127,6 +8949,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "スマートエピソードフィルタ"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Filtro inteligente de episódios"
           }
         },
         "ru" : {
@@ -8189,6 +9017,12 @@
             "value" : "カテゴリ: %@"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Categoria %@"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8247,6 +9081,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"%@\" を含む"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Contém “%@”"
           }
         },
         "ru" : {
@@ -8375,6 +9215,24 @@
             }
           }
         },
+        "pt-BR" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld feed"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld feeds"
+                }
+              }
+            }
+          }
+        },
         "ru" : {
           "variations" : {
             "plural" : {
@@ -8471,6 +9329,12 @@
             "value" : "この名前のルールはすでに存在します。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Já existe uma regra com esse nome."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8529,6 +9393,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "このパターンは無効です。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Este padrão é inválido."
           }
         },
         "ru" : {

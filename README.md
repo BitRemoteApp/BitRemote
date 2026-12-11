@@ -13,7 +13,8 @@
   <a href="/READMEs/README.ko.md">한국어</a>・
   <a href="/READMEs/README.jpn.md">日本語</a>・
   <a href="/READMEs/README.cht.md">繁體中文</a>・
-  <a href="/READMEs/README.chs.md">简体中文</a>
+  <a href="/READMEs/README.chs.md">简体中文</a>・
+  <a href="/READMEs/README.pt-BR.md">Português (Brasil)</a>
 </p>
 
 ## App Store

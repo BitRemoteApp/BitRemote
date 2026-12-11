@@ -40,6 +40,12 @@
             "value" : "0 分にすると、ダウンロードが完了した時点でシードを停止します。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Com 0 min, o compartilhamento para assim que o download termina."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -100,6 +106,12 @@
             "value" : "このページでの変更は、aria2 を再起動するまで有効です。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "As alterações nesta tela valem até o aria2 ser reiniciado."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -157,6 +169,12 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
+            "value" : "%1$@ → %2$@"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
             "value" : "%1$@ → %2$@"
           }
         },
@@ -220,6 +238,12 @@
             "value" : "変更"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Alterar"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -278,6 +302,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "新しい上限をすでに超えているシード中のタスクは停止します。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "As tarefas em compartilhamento param se já tiverem ultrapassado o novo limite."
           }
         },
         "ru" : {
@@ -340,6 +370,12 @@
             "value" : "保存先を変更しますか？"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Alterar pasta de destino?"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -398,6 +434,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%1$@%2$@"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ %2$@"
           }
         },
         "ru" : {
@@ -460,6 +502,12 @@
             "value" : "停止したタスクは、「リセット」で上限を元に戻しても再開されません。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "As tarefas interrompidas continuam paradas, mesmo que você restaure o limite anterior."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -518,6 +566,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「%1$@」を「%2$@」に変更しますか？"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Alterar de %1$@ para %2$@?"
           }
         },
         "ru" : {
@@ -580,6 +634,12 @@
             "value" : "タスクあたり"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Por tarefa"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -637,6 +697,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "タスクあたりの接続数"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Conexões por tarefa"
           }
         },
         "ru" : {
@@ -698,6 +764,12 @@
             "value" : "接続数"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Conexões"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -755,6 +827,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アップロードスロット数"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Slots de upload"
           }
         },
         "ru" : {
@@ -816,6 +894,12 @@
             "value" : "タスクあたりのスロット数"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Slots de upload por tarefa"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -873,6 +957,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "毎日"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Todos os dias"
           }
         },
         "ru" : {
@@ -934,6 +1024,12 @@
             "value" : "平日"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dias úteis"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -991,6 +1087,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "週末"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fins de semana"
           }
         },
         "ru" : {
@@ -1052,6 +1154,12 @@
             "value" : "下り速度上限"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limite de download"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1109,6 +1217,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "表示する設定がありません。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nenhum ajuste para mostrar."
           }
         },
         "ru" : {
@@ -1171,6 +1285,12 @@
             "value" : "チェック間隔"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Verificar a cada"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1229,6 +1349,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "qBittorrent は、個別に「チェック間隔」を設定していないフィードをこの間隔でチェックします。BitRemote を閉じていてもチェックは続きます。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "O qBittorrent verifica os feeds neste intervalo, mesmo com o BitRemote fechado. Se um feed tiver intervalo próprio, ele será usado."
           }
         },
         "ru" : {
@@ -1291,6 +1417,12 @@
             "value" : "カスタム"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Personalizado"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1349,6 +1481,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「%3$@」には範囲内の値を入力してください（%1$@〜%2$@）。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Insira um valor de %1$@ a %2$@ para “%3$@”."
           }
         },
         "ru" : {
@@ -1410,6 +1548,12 @@
             "value" : "上限に達したとき"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ao atingir um limite"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1467,6 +1611,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "タスクを削除"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apagar tarefa"
           }
         },
         "ru" : {
@@ -1528,6 +1678,12 @@
             "value" : "タスクとファイルを削除"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apagar tarefa e arquivos"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1585,6 +1741,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "停止"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Parar"
           }
         },
         "ru" : {
@@ -1646,6 +1808,12 @@
             "value" : "スーパーシード"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Super semeadura"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1703,6 +1871,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "その他"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Outro"
           }
         },
         "ru" : {
@@ -1764,6 +1938,12 @@
             "value" : "同時チェック数"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Verificação de tarefas"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1821,6 +2001,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "新しいダウンロードに適用されます。ここに保存する自動管理のタスクは手動に切り替わり、データは移動しません。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vale para novos downloads. As tarefas com gerenciamento automático que usam esta pasta passam para o modo manual e mantêm os dados onde estão."
           }
         },
         "ru" : {
@@ -1882,6 +2068,12 @@
             "value" : "新しいダウンロードに適用されます。ここに保存する自動管理のタスクは、データが新しい場所に移動します。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vale para novos downloads. As tarefas com gerenciamento automático que usam esta pasta movem os dados para o novo local."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1939,6 +2131,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "新しいダウンロードに適用されます。自動管理のタスクも変更される場合があります。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vale para novos downloads e também pode afetar tarefas com gerenciamento automático."
           }
         },
         "ru" : {
@@ -2001,6 +2199,12 @@
             "value" : "これらの上限を変更するには、「上限に達したとき」を「停止」にしてください。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Para alterar esses limites, selecione Parar em “Ao atingir um limite”."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2058,6 +2262,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "低速と見なす下り速度"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Download lento abaixo de"
           }
         },
         "ru" : {
@@ -2119,6 +2329,12 @@
             "value" : "低速なタスクを数えない"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ignorar tarefas lentas"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2176,6 +2392,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "オンにすると、この時間以上これらの速度を下回るタスクはキューの上限に数えられません。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Quando ativado, as tarefas que ficam abaixo dessas velocidades durante o tempo definido ficam fora dos limites da fila."
           }
         },
         "ru" : {
@@ -2237,6 +2459,12 @@
             "value" : "低速と見なすまでの時間"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Considerar lenta após"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2294,6 +2522,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "低速と見なす上り速度"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Upload lento abaixo de"
           }
         },
         "ru" : {
@@ -2355,6 +2589,12 @@
             "value" : "BitTorrent タスクに適用されます。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vale para tarefas do BitTorrent."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2412,6 +2652,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "時間帯は Download Station で設定します。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Os horários são definidos no Download Station."
           }
         },
         "ru" : {
@@ -2473,6 +2719,12 @@
             "value" : "シードしない"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Não compartilhar após baixar"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2530,6 +2782,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "最大タスク数"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limite de tarefas"
           }
         },
         "ru" : {
@@ -2591,6 +2849,12 @@
             "value" : "NAS によって設定されています。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Definido pelo NAS."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2648,6 +2912,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "同時ダウンロード数"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Downloads ativos"
           }
         },
         "ru" : {
@@ -2709,6 +2979,12 @@
             "value" : "同時実行タスク数"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tarefas ativas"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2766,6 +3042,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "同時アップロード数"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Uploads ativos"
           }
         },
         "ru" : {
@@ -2828,6 +3110,12 @@
             "value" : "同時実行数"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tarefas simultâneas"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2885,6 +3173,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "キュー"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Filas"
           }
         },
         "ru" : {
@@ -2947,6 +3241,12 @@
             "value" : "リセット"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Redefinir"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3005,6 +3305,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "このページで変更した設定は、ページを開いたときの値に戻ります。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Os ajustes que você alterou nesta tela voltam aos valores que tinham quando você a abriu:"
           }
         },
         "ru" : {
@@ -3067,6 +3373,12 @@
             "value" : "\"%@\" の設定変更をリセットしますか？"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Redefinir as alterações em “%@”?"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3124,6 +3436,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "保存先"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pasta de destino"
           }
         },
         "ru" : {
@@ -3185,6 +3503,12 @@
             "value" : "今後追加するダウンロードに適用されます。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vale para downloads adicionados a partir de agora."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3242,6 +3566,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "曜日"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dias"
           }
         },
         "ru" : {
@@ -3303,6 +3633,12 @@
             "value" : "時刻はサーバの時刻に基づきます。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Os horários seguem o relógio do servidor."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3360,6 +3696,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "開始"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "De"
           }
         },
         "ru" : {
@@ -3422,6 +3764,12 @@
             "value" : "曜日を 1 つ以上選択してください。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Selecione pelo menos um dia."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3479,6 +3827,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "終了"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Até"
           }
         },
         "ru" : {
@@ -3540,6 +3894,12 @@
             "value" : "スケジュールを使用"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Usar horário programado"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3597,6 +3957,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "接続"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Conexões"
           }
         },
         "ru" : {
@@ -3659,6 +4025,12 @@
             "value" : "フィード"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Feeds"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3716,6 +4088,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "その他"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mais"
           }
         },
         "ru" : {
@@ -3777,6 +4155,12 @@
             "value" : "キュー"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Filas"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3834,6 +4218,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "既定の保存先"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pasta de destino padrão"
           }
         },
         "ru" : {
@@ -3895,6 +4285,12 @@
             "value" : "スケジュール"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Horário programado"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3954,6 +4350,12 @@
             "value" : "シード上限"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limites de compartilhamento"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4011,6 +4413,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "速度上限"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limites de velocidade"
           }
         },
         "ru" : {
@@ -4073,6 +4481,12 @@
             "value" : "非アクティブ時間"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tempo sem atividade"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4131,6 +4545,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "共有比"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Proporção"
           }
         },
         "ru" : {
@@ -4193,6 +4613,12 @@
             "value" : "シード時間"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tempo de compartilhamento"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4250,6 +4676,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "非アクティブ時間で停止"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Parar após ficar inativo por"
           }
         },
         "ru" : {
@@ -4311,6 +4743,12 @@
             "value" : "%lld 分"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld min"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4370,6 +4808,12 @@
             "value" : "共有比で停止"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Parar ao atingir a proporção"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4427,6 +4871,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "シード時間で停止"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Parar após compartilhar por"
           }
         },
         "ru" : {
@@ -4489,6 +4939,12 @@
             "value" : "速度モード"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Modo de velocidade"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4547,6 +5003,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "代替速度"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Alternativo"
           }
         },
         "ru" : {
@@ -4609,6 +5071,12 @@
             "value" : "モードを選択すると、クライアント自体がすぐにそのモードに切り替わります。表示されている上限は、選択中のモードのものです。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "O cliente muda de modo assim que você seleciona um. Os limites exibidos são os do modo selecionado."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4667,6 +5135,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "通常"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Normal"
           }
         },
         "ru" : {
@@ -4729,6 +5203,12 @@
             "value" : "代替速度の上限は、Download Station のスケジュールで設定された時間帯に有効になります。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "O Download Station usa os limites alternativos nos horários definidos na própria programação."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4786,6 +5266,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "BitTorrent タスクに適用されます。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vale para tarefas do BitTorrent."
           }
         },
         "ru" : {
@@ -4847,6 +5333,12 @@
             "value" : "今後追加または再開するタスクに適用されます。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vale para tarefas adicionadas ou retomadas a partir de agora."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4904,6 +5396,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Download Station で変更してください。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Altere este ajuste no Download Station."
           }
         },
         "ru" : {
@@ -4966,6 +5464,12 @@
             "value" : "クライアント設定"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ajustes do cliente"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5023,6 +5527,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ダウンロードキュー"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fila de download"
           }
         },
         "ru" : {
@@ -5084,6 +5594,12 @@
             "value" : "同時ダウンロード数"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Downloads ativos"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5141,6 +5657,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "接続数"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Conexões"
           }
         },
         "ru" : {
@@ -5202,6 +5724,12 @@
             "value" : "タスクあたりの接続数"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Conexões por tarefa"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5259,6 +5787,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "アップロードキュー"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fila de upload"
           }
         },
         "ru" : {
@@ -5320,6 +5854,12 @@
             "value" : "同時アップロード数"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Uploads ativos"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5379,6 +5919,12 @@
             "value" : "停滞中のタスクを数えない"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ignorar tarefas sem transferência"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5436,6 +5982,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "オンにすると、この時間以上動きのないタスクはキューの上限に数えられません。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Quando ativado, as tarefas sem atividade durante o tempo definido ficam fora dos limites da fila."
           }
         },
         "ru" : {
@@ -5498,6 +6050,12 @@
             "value" : "停滞と見なすまでの時間"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Considerar sem transferência após"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5555,6 +6113,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "停滞と見なすまでの時間"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Considerar sem transferência após"
           }
         },
         "ru" : {
@@ -5616,6 +6180,12 @@
             "value" : "無制限"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ilimitado"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5673,6 +6243,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"%@\" に接続できません"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Não foi possível conectar a “%@”"
           }
         },
         "ru" : {
@@ -5734,6 +6310,12 @@
             "value" : "上り速度上限"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limite de upload"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5793,6 +6375,12 @@
             "value" : "オフ"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Desativado"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5850,6 +6438,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "オン"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ativado"
           }
         },
         "ru" : {
@@ -6030,6 +6624,34 @@
                     "stringUnit" : {
                       "state" : "translated",
                       "value" : "自動管理のタスク %arg 件が手動に切り替わります。"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%#@tasks@"
+          },
+          "substitutions" : {
+            "tasks" : {
+              "argNum" : 1,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "%arg tarefa com gerenciamento automático passa para o modo manual."
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "%arg tarefas com gerenciamento automático passam para o modo manual."
                     }
                   }
                 }
@@ -6288,6 +6910,34 @@
             }
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%#@tasks@"
+          },
+          "substitutions" : {
+            "tasks" : {
+              "argNum" : 1,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "%arg tarefa com gerenciamento automático move os dados para o novo local."
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "%arg tarefas com gerenciamento automático movem os dados para o novo local."
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6413,6 +7063,12 @@
             "value" : "%1$@: %2$@ → %3$@"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@ → %3$@"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6472,6 +7128,12 @@
             "value" : "代替速度の下り速度上限"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limite alternativo de download"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6529,6 +7191,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "代替速度の上り速度上限"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Limite alternativo de upload"
           }
         },
         "ru" : {
@@ -6591,6 +7259,12 @@
             "value" : "フィードのチェック間隔"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Intervalo de verificação dos feeds"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6648,6 +7322,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "スケジュールの曜日"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dias programados"
           }
         },
         "ru" : {
@@ -6709,6 +7389,12 @@
             "value" : "スケジュールの開始"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Início do período"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6766,6 +7452,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "スケジュールの終了"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fim do período"
           }
         },
         "ru" : {
@@ -6946,6 +7638,34 @@
                     "stringUnit" : {
                       "state" : "translated",
                       "value" : "シード中のタスク %arg 件はすでに新しい上限を超えているため、停止します。"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%#@tasks@"
+          },
+          "substitutions" : {
+            "tasks" : {
+              "argNum" : 1,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "%arg tarefa já ultrapassou o novo limite e vai parar de compartilhar."
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "%arg tarefas já ultrapassaram o novo limite e vão parar de compartilhar."
                     }
                   }
                 }

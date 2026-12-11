@@ -16,6 +16,12 @@
             "value" : "毎回確認"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Perguntar sempre"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -73,6 +79,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "利用可能"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Disponível"
           }
         },
         "ru" : {
@@ -134,6 +146,12 @@
             "value" : "iCloud から利用可能"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Disponível no iCloud"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -191,6 +209,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Appのバックグラウンド更新"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Atualização em 2º Plano"
           }
         },
         "ru" : {
@@ -252,6 +276,12 @@
             "value" : "バックグラウンドでタスク監視を更新します。実行頻度はシステムが決定します。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Atualiza o acompanhamento das tarefas em segundo plano. O sistema define a frequência das atualizações."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -309,6 +339,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "確認中…"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Verificando…"
           }
         },
         "ru" : {
@@ -370,6 +406,12 @@
             "value" : "クライアントダッシュボード"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Painéis dos clientes"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -427,6 +469,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "稼働 %1$lld、完了 %2$lld"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld em andamento, %lld concluídos"
           }
         },
         "ru" : {
@@ -488,6 +536,12 @@
             "value" : "クライアント"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Clientes"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -545,6 +599,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ウィジェットを設定"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Configurar widget"
           }
         },
         "ru" : {
@@ -606,6 +666,12 @@
             "value" : "クライアントを削除したときに、このデバイスからのみ削除するか、iCloud 同期を使用するすべてのデバイスから削除するかを選択します。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Escolha se, ao apagar um cliente, ele será removido apenas deste dispositivo ou de todos os dispositivos sincronizados pelo iCloud."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -663,6 +729,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "削除の動作"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ao apagar um cliente"
           }
         },
         "ru" : {
@@ -724,6 +796,12 @@
             "value" : "すべてのデバイスから削除"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apagar de todos os dispositivos"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -781,6 +859,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "表示するクライアント"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mostrar clientes"
           }
         },
         "ru" : {
@@ -842,6 +926,12 @@
             "value" : "完了時に終了"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Encerrar ao concluir"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -899,6 +989,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "モニタリング開始時にすでに完了していたタスクは、モニタリングを継続します。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "O acompanhamento continua para tarefas que já estavam concluídas quando você começou a acompanhá-las."
           }
         },
         "ru" : {
@@ -960,6 +1056,12 @@
             "value" : "失敗回数"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tentativas sem sucesso"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1017,6 +1119,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "空き容量: %@"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Espaço livre: %@"
           }
         },
         "ru" : {
@@ -1078,6 +1186,12 @@
             "value" : "許可"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Permitir"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1135,6 +1249,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@を許可"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Permitir %@"
           }
         },
         "ru" : {
@@ -1196,6 +1316,12 @@
             "value" : "許可済み"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Permitido"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1253,6 +1379,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "暗号化された認証情報を同期するには、iCloud キーチェーンをオンにしてください。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ative as Chaves do iCloud para sincronizar os dados de acesso criptografados."
           }
         },
         "ru" : {
@@ -1314,6 +1446,12 @@
             "value" : "iCloud サービス"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Serviço do iCloud"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1373,6 +1511,12 @@
             "value" : "iCloud 同期"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sincronização pelo iCloud"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1430,6 +1574,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "連携"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Integração"
           }
         },
         "ru" : {
@@ -1516,6 +1666,12 @@
             "value" : "Siri とショートカット"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Siri e Atalhos"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1574,6 +1730,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "リンクまたはタスクファイルをサーバに送ります。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Envie um link ou arquivo de tarefa a um servidor."
           }
         },
         "ru" : {
@@ -1636,6 +1798,12 @@
             "value" : "ダウンロードの進捗、速度、残り時間を確認します。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Veja o progresso, a velocidade e o tempo restante de um download."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1694,6 +1862,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "サーバで稼働中と一時停止中のダウンロードの件数を調べます。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Veja quantos downloads estão em andamento ou em pausa em um servidor."
           }
         },
         "ru" : {
@@ -1756,6 +1930,12 @@
             "value" : "メニューバーでダウンロードの進捗を確認できます。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Acompanhe um download na barra de menus."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1814,6 +1994,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "BitRemote でダウンロードを表示します。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mostre um download no BitRemote."
           }
         },
         "ru" : {
@@ -1876,6 +2062,12 @@
             "value" : "名前で指定したダウンロードを一時停止します。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pause um download pelo nome."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1934,6 +2126,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "稼働中のダウンロードをすべて一時停止します。実行前に確認します。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pause todos os downloads em andamento após confirmar."
           }
         },
         "ru" : {
@@ -1996,6 +2194,12 @@
             "value" : "一時停止中のダウンロードを再開します。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Retome um download pausado."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2054,6 +2258,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "アクション"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ações"
           }
         },
         "ru" : {
@@ -2116,6 +2326,12 @@
             "value" : "ショートカット App で「BitRemote」を検索すると見つかります。Mac では Siri のフレーズは使用できません。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Busque por BitRemote no app Atalhos para ver essas ações. Os comandos de voz da Siri não estão disponíveis no Mac."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2174,6 +2390,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "ロック画面"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tela Bloqueada"
           }
         },
         "ru" : {
@@ -2236,6 +2458,12 @@
             "value" : "ロック画面のアクションは、ロックを解除せずに使えます。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "As ações na Tela Bloqueada funcionam com o dispositivo bloqueado."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2294,6 +2522,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "自分だけのショートカットを作成"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Crie seus atalhos"
           }
         },
         "ru" : {
@@ -2356,6 +2590,12 @@
             "value" : "ショートカット App で BitRemote のアクションを使えます。ほかの App と組み合わせることもできます。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Use as ações do BitRemote no app Atalhos, sozinhas ou junto com ações de outros apps."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2414,6 +2654,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "ショートカットを開く"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Abrir Atalhos"
           }
         },
         "ru" : {
@@ -2476,6 +2722,12 @@
             "value" : "話しかけてみましょう"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Experimente dizer"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2534,6 +2786,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "BitRemote にダウンロードを追加"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Adicione um download ao BitRemote"
           }
         },
         "ru" : {
@@ -2596,6 +2854,12 @@
             "value" : "BitRemote でダウンロードを確認"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Consulte um download no BitRemote"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2654,6 +2918,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "BitRemote でサーバの状態を確認"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Consulte o status do servidor no BitRemote"
           }
         },
         "ru" : {
@@ -2716,6 +2986,12 @@
             "value" : "BitRemote でダウンロードを一時停止"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pause um download no BitRemote"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2774,6 +3050,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「%@」"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "“%@”"
           }
         },
         "ru" : {
@@ -2836,6 +3118,12 @@
             "value" : "Spotlight にダウンロードを表示"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mostrar downloads no Spotlight"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2896,6 +3184,12 @@
             "value" : "サーバのダウンロード名がこのデバイスの Spotlight 検索に表示されます。オフにすると削除されます。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Os nomes dos downloads dos seus servidores aparecem na busca do Spotlight neste dispositivo. Desative esta opção para removê-los da busca."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2929,6 +3223,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "最終同期: %@"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Última sincronização: %@"
           }
         },
         "ru" : {
@@ -2990,6 +3290,12 @@
             "value" : "ライブアクティビティ"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Atividades ao Vivo"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3047,6 +3353,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "タスクの監視中に、ロック画面とDynamic Islandにダウンロードの進捗をリアルタイムで表示します。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mostra o progresso do download na Tela Bloqueada e na Dynamic Island enquanto você acompanha a tarefa."
           }
         },
         "ru" : {
@@ -3108,6 +3420,12 @@
             "value" : "ローカルネットワーク"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Rede Local"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3165,6 +3483,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ローカルネットワーク上のダウンロードクライアントに接続するために必要です。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Necessária para acessar os clientes de download na sua rede local."
           }
         },
         "ru" : {
@@ -3226,6 +3550,12 @@
             "value" : "通知"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Notificações"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3283,6 +3613,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "監視中のタスクが完了または失敗したときに通知します。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Envia uma notificação quando uma tarefa acompanhada é concluída ou falha."
           }
         },
         "ru" : {
@@ -3344,6 +3680,12 @@
             "value" : "アクティブ"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Em andamento"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3401,6 +3743,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "終了"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Encerrado"
           }
         },
         "ru" : {
@@ -3462,6 +3810,12 @@
             "value" : "情報が古い"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Desatualizado"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3519,6 +3873,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "監視中のタスク"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tarefas acompanhadas"
           }
         },
         "ru" : {
@@ -3580,6 +3940,12 @@
             "value" : "クライアントのスナップショットがありません"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nenhum registro de cliente"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3637,6 +4003,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "利用可能なクライアントがありません"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nenhum cliente disponível"
           }
         },
         "ru" : {
@@ -3698,6 +4070,12 @@
             "value" : "BitRemote にクライアントを追加してから、ここに戻って iCloud と同期するクライアントを選択してください。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Adicione um cliente no BitRemote e volte aqui para escolher quais clientes sincronizar pelo iCloud."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3757,6 +4135,12 @@
             "value" : "監視中のタスクがありません"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nenhuma tarefa acompanhada"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3806,6 +4190,7 @@
       "localizations" : {
         "en" : { "stringUnit" : { "state" : "translated", "value" : "Download Speed" } },
         "ja" : { "stringUnit" : { "state" : "translated", "value" : "下り速度" } },
+        "pt-BR" : { "stringUnit": { "state": "machine_translated", "value": "Velocidade de download" } },
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Скорость скачивания" } },
         "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "下载速度" } },
         "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "下載速度" } },
@@ -3820,6 +4205,7 @@
       "localizations" : {
         "en" : { "stringUnit" : { "state" : "translated", "value" : "Time Remaining" } },
         "ja" : { "stringUnit" : { "state" : "translated", "value" : "残り時間" } },
+        "pt-BR" : { "stringUnit": { "state": "machine_translated", "value": "Tempo restante" } },
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Осталось" } },
         "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "剩余时间" } },
         "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "剩餘時間" } },
@@ -3834,6 +4220,7 @@
       "localizations" : {
         "en" : { "stringUnit" : { "state" : "translated", "value" : "First Line" } },
         "ja" : { "stringUnit" : { "state" : "translated", "value" : "1行目" } },
+        "pt-BR" : { "stringUnit": { "state": "machine_translated", "value": "Primeira linha" } },
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Первая строка" } },
         "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "第一行" } },
         "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "第一行" } },
@@ -3848,6 +4235,7 @@
       "localizations" : {
         "en" : { "stringUnit" : { "state" : "translated", "value" : "Progress" } },
         "ja" : { "stringUnit" : { "state" : "translated", "value" : "進捗" } },
+        "pt-BR" : { "stringUnit": { "state": "machine_translated", "value": "Progresso" } },
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Прогресс" } },
         "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "进度" } },
         "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "進度" } },
@@ -3862,6 +4250,7 @@
       "localizations" : {
         "en" : { "stringUnit" : { "state" : "translated", "value" : "Second Line" } },
         "ja" : { "stringUnit" : { "state" : "translated", "value" : "2行目" } },
+        "pt-BR" : { "stringUnit": { "state": "machine_translated", "value": "Segunda linha" } },
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Вторая строка" } },
         "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "第二行" } },
         "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "第二行" } },
@@ -3876,6 +4265,7 @@
       "localizations" : {
         "en" : { "stringUnit" : { "state" : "translated", "value" : "Upload Speed" } },
         "ja" : { "stringUnit" : { "state" : "translated", "value" : "上り速度" } },
+        "pt-BR" : { "stringUnit": { "state": "machine_translated", "value": "Velocidade de upload" } },
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Скорость отдачи" } },
         "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "上传速度" } },
         "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "上傳速度" } },
@@ -3890,6 +4280,7 @@
       "localizations" : {
         "en" : { "stringUnit" : { "state" : "translated", "value" : "Uploaded Size" } },
         "ja" : { "stringUnit" : { "state" : "translated", "value" : "アップロード済みサイズ" } },
+        "pt-BR" : { "stringUnit": { "state": "machine_translated", "value": "Total enviado" } },
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Отдано" } },
         "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "已上传容量" } },
         "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "已上傳容量" } },
@@ -3904,6 +4295,7 @@
       "localizations" : {
         "en" : { "stringUnit" : { "state" : "translated", "value" : "Downloading Tasks" } },
         "ja" : { "stringUnit" : { "state" : "translated", "value" : "ダウンロード中のタスク" } },
+        "pt-BR" : { "stringUnit": { "state": "machine_translated", "value": "Tarefas em download" } },
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Загружаемые задачи" } },
         "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "下载中的任务" } },
         "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "下載中的任務" } },
@@ -3918,6 +4310,7 @@
       "localizations" : {
         "en" : { "stringUnit" : { "state" : "translated", "value" : "Seeding Tasks" } },
         "ja" : { "stringUnit" : { "state" : "translated", "value" : "シード中のタスク" } },
+        "pt-BR" : { "stringUnit": { "state": "machine_translated", "value": "Tarefas em compartilhamento" } },
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Раздаваемые задачи" } },
         "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "做种中的任务" } },
         "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "做種中的任務" } },
@@ -3932,6 +4325,7 @@
       "localizations" : {
         "en" : { "stringUnit" : { "state" : "translated", "value" : "Menu Bar" } },
         "ja" : { "stringUnit" : { "state" : "translated", "value" : "メニューバー" } },
+        "pt-BR" : { "stringUnit": { "state": "machine_translated", "value": "Barra de menus" } },
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Строка меню" } },
         "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "菜单栏" } },
         "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "選單列" } },
@@ -3946,6 +4340,7 @@
       "localizations" : {
         "en" : { "stringUnit" : { "state" : "translated", "value" : "These two lines appear beside the menu bar icon while tasks are monitored." } },
         "ja" : { "stringUnit" : { "state" : "translated", "value" : "タスクの監視中に、メニューバーアイコンの横にこの2行が表示されます。" } },
+        "pt-BR" : { "stringUnit": { "state": "machine_translated", "value": "Essas duas linhas aparecem ao lado do ícone da barra de menus enquanto você acompanha tarefas." } },
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Эти две строки отображаются рядом со значком в строке меню во время мониторинга задач." } },
         "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "监控任务时，这两行会显示在菜单栏图标旁边。" } },
         "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "監控任務時，這兩行會顯示在選單列圖示旁。" } },
@@ -3968,6 +4363,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "権限"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Permissões"
           }
         },
         "ru" : {
@@ -4029,6 +4430,12 @@
             "value" : "環境設定"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Preferências"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4086,6 +4493,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "削除"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Remover"
           }
         },
         "ru" : {
@@ -4147,6 +4560,12 @@
             "value" : "このデバイスから削除"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Remover deste dispositivo"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4204,6 +4623,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "新しいバージョンの BitRemote が必要です"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Requer uma versão mais recente do BitRemote"
           }
         },
         "ru" : {
@@ -4265,6 +4690,12 @@
             "value" : "制限あり"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Restrito"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4322,6 +4753,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "選択"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Seleção"
           }
         },
         "ru" : {
@@ -4383,6 +4820,12 @@
             "value" : "ウィジェットごとに選択"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Escolher em cada widget"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4440,6 +4883,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "設定"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ajustes"
           }
         },
         "ru" : {
@@ -4501,6 +4950,12 @@
             "value" : "未ログイン"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sessão encerrada"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4558,6 +5013,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "スナップショット"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Registro"
           }
         },
         "ru" : {
@@ -4632,6 +5093,30 @@
                 "stringUnit" : {
                   "state" : "translated",
                   "value" : "%lld 件のクライアントがウィジェットで利用可能"
+                }
+              }
+            }
+          }
+        },
+        "pt-BR" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld cliente disponível para widgets"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld clientes disponíveis para widgets"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld clientes disponíveis para widgets"
                 }
               }
             }
@@ -4793,6 +5278,30 @@
                 "stringUnit" : {
                   "state" : "translated",
                   "value" : "%lld 件のクライアントがウィジェットで利用可能（古い情報）"
+                }
+              }
+            }
+          }
+        },
+        "pt-BR" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld cliente disponível para widgets (dados desatualizados)"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld clientes disponíveis para widgets (dados desatualizados)"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld clientes disponíveis para widgets (dados desatualizados)"
                 }
               }
             }
@@ -4966,6 +5475,12 @@
             "value" : "Spotlight"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Spotlight"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5024,6 +5539,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "カテゴリ"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Categorias"
           }
         },
         "ru" : {
@@ -5086,6 +5607,12 @@
             "value" : "なし"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nenhum"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5144,6 +5671,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "非表示のカテゴリ"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Categorias ocultas"
           }
         },
         "ru" : {
@@ -5206,6 +5739,12 @@
             "value" : "チェックを付けたカテゴリのダウンロードは Spotlight に表示されません。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Os downloads nas categorias marcadas ficam ocultos no Spotlight."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5264,6 +5803,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "非表示のタグ"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Etiquetas ocultas"
           }
         },
         "ru" : {
@@ -5326,6 +5871,12 @@
             "value" : "チェックを付けたタグのダウンロードは Spotlight に表示されません。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Os downloads com as etiquetas marcadas ficam ocultos no Spotlight."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5384,6 +5935,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "非表示のトラッカー"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Rastreadores ocultos"
           }
         },
         "ru" : {
@@ -5446,6 +6003,12 @@
             "value" : "チェックを付けたトラッカーのダウンロードは Spotlight に表示されません。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Os downloads com os rastreadores marcados ficam ocultos no Spotlight."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5504,6 +6067,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "非表示にするダウンロード"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ocultar downloads"
           }
         },
         "ru" : {
@@ -5566,6 +6135,12 @@
             "value" : "いずれかに当てはまるダウンロードは Spotlight に表示されません。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Os downloads que correspondem a qualquer uma destas opções ficam ocultos no Spotlight."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5624,6 +6199,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "サーバ"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Servidores"
           }
         },
         "ru" : {
@@ -5686,6 +6267,12 @@
             "value" : "オフにしたサーバのダウンロードは Spotlight に表示されません。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Desative um servidor para ocultar seus downloads no Spotlight."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5744,6 +6331,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "タグ"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Etiquetas"
           }
         },
         "ru" : {
@@ -5806,6 +6399,12 @@
             "value" : "なし"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nenhum"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5864,6 +6463,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "トラッカー"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Rastreadores"
           }
         },
         "ru" : {
@@ -5926,6 +6531,12 @@
             "value" : "なし"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nenhum"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5959,6 +6570,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "状況"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Status"
           }
         },
         "ru" : {
@@ -6020,6 +6637,12 @@
             "value" : "同期に失敗しました: %@"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Falha na sincronização: %@"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6077,6 +6700,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "同期に失敗しました。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "A sincronização falhou."
           }
         },
         "ru" : {
@@ -6138,6 +6767,12 @@
             "value" : "同期の状況"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Status da sincronização"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6195,6 +6830,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "失敗"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Falhou"
           }
         },
         "ru" : {
@@ -6256,6 +6897,12 @@
             "value" : "未同期"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aguardando primeira sincronização"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6313,6 +6960,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "オフ"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Desativado"
           }
         },
         "ru" : {
@@ -6374,6 +7027,12 @@
             "value" : "一時停止中"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pausado"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6431,6 +7090,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "最新の状態"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Atualizado"
           }
         },
         "ru" : {
@@ -6492,6 +7157,12 @@
             "value" : "このデバイスを同期"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sincronizar este dispositivo"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6549,6 +7220,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "同期中"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sincronizando"
           }
         },
         "ru" : {
@@ -6610,6 +7287,12 @@
             "value" : "タスクモニタリング"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Acompanhamento de tarefas"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6667,6 +7350,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "利用不可"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Indisponível"
           }
         },
         "ru" : {
@@ -6728,6 +7417,12 @@
             "value" : "iCloud を利用できません。iCloud の設定を確認して、もう一度お試しください。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "O iCloud está indisponível. Confira os ajustes do iCloud e tente novamente."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6785,6 +7480,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "更新: %@"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Atualizado: %@"
           }
         },
         "ru" : {
@@ -6846,6 +7547,12 @@
             "value" : "iCloud キーチェーンを待機中"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aguardando as Chaves do iCloud"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6903,6 +7610,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "更新を待っています"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aguardando atualização"
           }
         },
         "ru" : {
@@ -6964,6 +7677,12 @@
             "value" : "ホーム画面からウィジェットを追加して使い始めましょう。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Adicione um widget pela Tela de Início para começar."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7021,6 +7740,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ウィジェットはホーム画面で最新の情報をひと目で確認できます。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Confira as informações mais recentes direto na Tela de Início."
           }
         },
         "ru" : {
@@ -7082,6 +7807,12 @@
             "value" : "ウィジェットは自動的に更新され、頻度はシステムが決定します。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Os widgets se atualizam automaticamente. O sistema define a frequência das atualizações."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7139,6 +7870,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "最終更新"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Última atualização"
           }
         },
         "ru" : {
@@ -7200,6 +7937,12 @@
             "value" : "未更新"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nunca"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7257,6 +8000,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「最終更新」は、Appがウィジェット用のデータを最後に公開した時刻を表します。ウィジェットに反映されるまでには時間がかかることがあります。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "“Última atualização” mostra quando o app enviou dados aos widgets pela última vez. Pode levar um tempo até que os widgets exibam os dados."
           }
         },
         "ru" : {
@@ -7318,6 +8067,12 @@
             "value" : "ウィジェットの追加と編集について見る"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Saiba como adicionar e editar widgets"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7375,6 +8130,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ウィジェット"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Widgets"
           }
         },
         "ru" : {
@@ -7436,6 +8197,12 @@
             "value" : "追加済みのウィジェット"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Widgets adicionados"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7493,6 +8260,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "クライアントを削除"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apagar cliente"
           }
         },
         "ru" : {
@@ -7554,6 +8327,12 @@
             "value" : "iCloud 上のコピーを削除"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apagar cópia na nuvem"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7611,6 +8390,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"%@\" を削除してもよろしいですか？他のデバイス上のコピーも削除されます。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Quer mesmo apagar “%@”? As cópias nos outros dispositivos também serão apagadas."
           }
         },
         "ru" : {
@@ -7672,6 +8457,12 @@
             "value" : "iCloud 上のコピーは削除待ち"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cópia na nuvem aguardando exclusão"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7729,6 +8520,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ゴミ箱アイコンは、iCloud 上のコピーの削除がまだ完了していないクライアントを示します。そのクライアントの同期は再びオンにできません。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "O ícone de lixeira indica que a cópia do cliente na nuvem ainda está aguardando exclusão. Não é possível reativar a sincronização desse cliente."
           }
         },
         "ru" : {
@@ -7790,6 +8587,12 @@
             "value" : "iCloud 上のすべてのコピーを削除"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apagar todas as cópias na nuvem"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7847,6 +8650,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "iCloud 上のすべてのコピーを削除してもよろしいですか？iCloud にしか存在しないクライアントは、他にコピーが残っていない可能性があります。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Quer mesmo apagar todas as cópias na nuvem? Se um cliente estiver apenas no iCloud, talvez não haja outra cópia dele."
           }
         },
         "ru" : {
@@ -7908,6 +8717,12 @@
             "value" : "クライアントを管理"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Gerenciar clientes"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7965,6 +8780,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "すべてオンにする"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ativar todos"
           }
         },
         "ru" : {
@@ -8026,6 +8847,12 @@
             "value" : "同期データをリセット"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Redefinir dados de sincronização"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8083,6 +8910,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "このデバイスの同期データをリセットしてもよろしいですか？iCloud とこのデバイスの両方にあるクライアントは、このデバイス上のものが iCloud 上のコピーに置き換えられます。iCloud だけ、またはこのデバイスだけにあるクライアントは、再びオンにするまで同期がオフになります。このデバイスからクライアントが削除されることはありません。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Quer mesmo redefinir os dados de sincronização neste dispositivo? Se um cliente estiver no iCloud e neste dispositivo, a cópia do iCloud substituirá a local. Para clientes que estiverem apenas no iCloud ou apenas neste dispositivo, a sincronização ficará desativada até você reativá-la. Todos os clientes deste dispositivo serão mantidos."
           }
         },
         "ru" : {
@@ -8144,6 +8977,12 @@
             "value" : "このデバイスの同期データを読み込めません。再び同期するには、下の \"同期データをリセット\" を使用してください。（%@）"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Não foi possível ler os dados de sincronização deste dispositivo. Para voltar a sincronizar, use “Redefinir dados de sincronização” abaixo. (%@)"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8203,6 +9042,12 @@
             "value" : "危険な操作"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ações de risco"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8260,6 +9105,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "このデバイスで読み込めない同期データを消去し、iCloud から作り直します。このデバイスからクライアントが削除されることはありません。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apaga os dados de sincronização que este dispositivo não consegue ler e os recria a partir do iCloud. Todos os clientes deste dispositivo serão mantidos."
           }
         },
         "ru" : {
