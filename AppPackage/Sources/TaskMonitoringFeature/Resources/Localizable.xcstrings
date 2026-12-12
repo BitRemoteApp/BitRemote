@@ -28,6 +28,24 @@
             "value" : "%lld 件のタスクを更新中"
           }
         },
+        "pt-BR" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Atualizando %lld tarefa"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Atualizando %lld tarefas"
+                }
+              }
+            }
+          }
+        },
         "ru" : {
           "variations" : {
             "plural" : {
@@ -159,6 +177,12 @@
             "value" : "更新を待機中"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aguardando atualizações"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -218,6 +242,12 @@
             "value" : "ダウンロードを監視中"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Acompanhando downloads"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -275,6 +305,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "バックグラウンド監視を利用できないため、監視を停止しました。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "O acompanhamento foi interrompido porque o recurso em segundo plano está indisponível."
           }
         },
         "ru" : {

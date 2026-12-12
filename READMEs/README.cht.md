@@ -34,6 +34,7 @@ GitHub Readme: [README.{lang}.md](/READMEs)
 | - | - |
 | 🇹🇼 正體中文 | [Y.C. Otter](https://github.com/otteryc) |
 | 🇷🇺 Русский | [Sharkboy](https://github.com/Sharkboy-j) |
+| 🇧🇷 Português (Brasil) | [Mateus Cardoso Ferreira](https://github.com/mateuscarfer) |
 
 ### 貢獻者獎勵
 符合以下所有條件的貢獻者，每年可申請最多 3 個 BitRemote+ 年度會員兌換碼：

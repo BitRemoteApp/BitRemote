@@ -16,6 +16,12 @@
             "value": "データベースが破損しています。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "O banco de dados está corrompido."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -73,6 +79,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ネットワーク障害が発生しました。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Ocorreu um erro de rede."
           }
         },
         "ru": {
@@ -134,6 +146,12 @@
             "value": "お探しのコンテンツが見つかりませんでした。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Não foi possível encontrar o conteúdo."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -191,6 +209,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "不明なエラーが発生しました。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Ocorreu um erro desconhecido."
           }
         },
         "ru": {
@@ -252,6 +276,12 @@
             "value": "API は現在利用できません。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "A API está indisponível no momento."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -309,6 +339,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "API 呼び出しに必要な引数が見つかりませんでした。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Faltam parâmetros obrigatórios na chamada à API."
           }
         },
         "ru": {
@@ -370,6 +406,12 @@
             "value": "データのデコード中に問題が発生しました。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Ocorreu um erro ao decodificar os dados."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -427,6 +469,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "API からの応答は失敗を示していて、操作が成功しなかった可能性があります。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "A API informou que a operação falhou."
           }
         },
         "ru": {
@@ -488,6 +536,12 @@
             "value": "データを提供した場合、コーディングキーが正しく入力されていることを確認してください。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Se você forneceu os dados, confira se as chaves de codificação foram inseridas corretamente."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -545,6 +599,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "API 呼び出しの認証に失敗しました。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "A chamada à API falhou por um problema de autenticação."
           }
         },
         "ru": {
@@ -606,6 +666,12 @@
             "value": "API から無効なレスポンスを受信しました。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "O app recebeu uma resposta inválida da API."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -663,6 +729,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cloudflare Access など、サーバーの手前にあるゲートウェイによってリクエストが遮断されたため、ダウンロードクライアントに届きませんでした。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Um gateway, como o Cloudflare Access, interceptou a solicitação antes que ela chegasse ao cliente de download."
           }
         },
         "ru": {
@@ -724,6 +796,12 @@
             "value": "リクエスト処理中に問題が発生しました。API に無効な引数が渡された可能性があります。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Não foi possível processar a solicitação. A API pode ter recebido parâmetros inválidos."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -781,6 +859,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "API から追跡されていないレスポンスを受信しました。これによりデータの整合性に問題が生じる可能性があります。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "O app recebeu uma resposta da API que não conseguiu identificar. Isso pode comprometer a integridade dos dados."
           }
         },
         "ru": {
@@ -842,6 +926,12 @@
             "value": "クライアント編集画面で認証情報を確認し、もう一度お試しください。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Na tela de edição do cliente, confira os dados de acesso e tente novamente."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -899,6 +989,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "クライアント編集画面でワンタイムパスワードを入力し、もう一度お試しください。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Na tela de edição do cliente, insira o código de uso único e tente novamente."
           }
         },
         "ru": {
@@ -960,6 +1056,12 @@
             "value": "サーバーを Cloudflare Access で保護している場合は、クライアントを編集して「HTTP ヘッダー」と「共有ヘッダー」のサービストークンを確認してください。それ以外の場合は、ホストを確認してください。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Se o servidor usar o Cloudflare Access, edite o cliente e confira o token de serviço nas seções “Cabeçalhos HTTP” e “Cabeçalhos compartilhados”. Caso contrário, confira o host."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1017,6 +1119,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "アプリをダウングレードしている場合は、元のバージョンに戻してください。\n\nアプリをアップグレード後にこの問題に遭遇した場合は、GitHub で問題を報告してください。問題を解決し、データを復旧できる可能性があります。\n\n代わりに、アプリの機能をすぐに回復させる場合は、データベースを削除することもできます。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Se você estiver voltando para uma versão anterior do app, reinstale a versão que usava antes.\n\nSe o problema tiver ocorrido após uma atualização, abra um chamado no GitHub. Faremos o possível para corrigir o problema e recuperar seus dados.\n\nSe precisar voltar a usar o app imediatamente, você pode apagar o banco de dados."
           }
         },
         "ru": {
@@ -1078,6 +1186,12 @@
             "value": "入力された情報を確認し、もう一度お試しください。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Confira as informações inseridas e tente novamente."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1135,6 +1249,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "しばらくしてからもう一度お試しください。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Tente novamente mais tarde."
           }
         },
         "ru": {
@@ -1196,6 +1316,12 @@
             "value": "すべて"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Tudo"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1253,6 +1379,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "カスタム"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Personalizado"
           }
         },
         "ru": {
@@ -1314,6 +1446,12 @@
             "value": "既定"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Padrão"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1371,6 +1509,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "幾何学的"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Geométrico"
           }
         },
         "ru": {
@@ -1432,6 +1576,12 @@
             "value": "順番通り"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Sequencial"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1489,6 +1639,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ランダム"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Aleatório"
           }
         },
         "ru": {
@@ -1550,6 +1706,12 @@
             "value": "全般"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Global"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1607,6 +1769,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "サブフォルダを作成しない"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Não criar subpasta"
           }
         },
         "ru": {
@@ -1668,6 +1836,12 @@
             "value": "オリジナル"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Original"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1725,6 +1899,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "サブフォルダを作成する"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Criar subpasta"
           }
         },
         "ru": {
@@ -1786,6 +1966,12 @@
             "value": "ファイルのチェック後"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Arquivos verificados"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1843,6 +2029,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "メタデータを受信後"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Metadados recebidos"
           }
         },
         "ru": {
@@ -1904,6 +2096,12 @@
             "value": "なし"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Nenhum"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1961,6 +2159,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "すべて"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Tudo"
           }
         },
         "ru": {
@@ -2022,6 +2226,12 @@
             "value": "タグなし"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Nenhum"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2079,6 +2289,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ファイル"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Arquivos"
           }
         },
         "ru": {
@@ -2140,6 +2356,12 @@
             "value": "全般"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Geral"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2197,6 +2419,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "トラッカー"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Rastreadores"
           }
         },
         "ru": {
@@ -2258,6 +2486,12 @@
             "value": "すべて"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Tudo"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2315,6 +2549,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "チェック中"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Verificando"
           }
         },
         "ru": {
@@ -2376,6 +2616,12 @@
             "value": "完了済み"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Concluído"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2433,6 +2679,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ダウンロード中"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Baixando"
           }
         },
         "ru": {
@@ -2494,6 +2746,12 @@
             "value": "エラー"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Erro"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2551,6 +2809,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "移動中"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Movendo"
           }
         },
         "ru": {
@@ -2612,6 +2876,12 @@
             "value": "一時停止中"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Pausado"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2669,6 +2939,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "停滞中"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Sem transferência"
           }
         },
         "ru": {
@@ -2730,6 +3006,12 @@
             "value": "不明"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Desconhecido"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2787,6 +3069,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "アップロード中"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Enviando"
           }
         },
         "ru": {
@@ -2848,6 +3136,12 @@
             "value": "その他"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Outro"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2905,6 +3199,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "稼働中"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Em andamento"
           }
         },
         "ru": {
@@ -2966,6 +3266,12 @@
             "value": "無効"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Desativado"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3023,6 +3329,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "未稼働"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Inativo"
           }
         },
         "ru": {
@@ -3084,6 +3396,12 @@
             "value": "未接続"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Ainda sem contato"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3141,6 +3459,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "更新中"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Atualizando"
           }
         },
         "ru": {
@@ -3202,6 +3526,12 @@
             "value": "デバッグ"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Depuração"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3259,6 +3589,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "エラー"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Erro"
           }
         },
         "ru": {
@@ -3320,6 +3656,12 @@
             "value": "障害"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Falha"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3377,6 +3719,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "情報"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Informação"
           }
         },
         "ru": {
@@ -3438,6 +3786,12 @@
             "value": "通知"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Aviso"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3497,6 +3851,12 @@
             "value": "未定義"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Indefinido"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3553,6 +3913,12 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
+            "value": "aria2"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
             "value": "aria2"
           }
         },
@@ -3615,6 +3981,12 @@
             "value": "QNAP Download Station"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "QNAP Download Station"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3671,6 +4043,12 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
+            "value": "qBittorrent"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
             "value": "qBittorrent"
           }
         },
@@ -3733,6 +4111,12 @@
             "value": "Synology Download Station"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Synology Download Station"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3789,6 +4173,12 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
+            "value": "Transmission"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
             "value": "Transmission"
           }
         },

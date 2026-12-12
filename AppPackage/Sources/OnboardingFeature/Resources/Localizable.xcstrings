@@ -16,6 +16,12 @@
             "value": "私は、%@と%@に同意します。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Aceito os seguintes documentos: %@ e %@."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -99,6 +105,12 @@
             "value": "すべてのクライアントを 1 つのアプリで"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Todos os seus clientes em um só app"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -158,6 +170,12 @@
             "value": "aria2、qBittorrent、Transmission、Synology Download Station、QNAP Download Station を 1 か所で管理できます。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Gerencie aria2, qBittorrent, Transmission, Synology Download Station e QNAP Download Station em um só lugar."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -215,6 +233,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "共有しない"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Não compartilhar"
           }
         },
         "ru": {
@@ -277,6 +301,12 @@
             "value": "利用状況は送信しません。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Sem dados sobre como você usa o app."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "needs_review",
@@ -335,6 +365,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "分析データを共有"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Compartilhar dados de análise"
           }
         },
         "ru": {
@@ -397,6 +433,12 @@
             "value": "アプリの利用状況を BitRemote と共有するかどうかをお選びください。共有するデータに、サーバのアドレス、タスク名、パスワードは含まれません。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Escolha se o BitRemote pode receber dados sobre como você usa o app. Endereços de servidores, nomes de tarefas e senhas nunca são enviados."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "needs_review",
@@ -456,6 +498,12 @@
             "value": "どちらを選んでも、このインストールは 1 回だけカウントされ、クラッシュレポートは送信されます。この設定は「設定」の「全般」でいつでも変更できます。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Em qualquer caso, o BitRemote contabiliza esta instalação uma única vez e envia relatórios de falhas. Você pode mudar sua escolha a qualquer momento nos ajustes gerais."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -513,6 +561,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "共有する"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Compartilhar"
           }
         },
         "ru": {
@@ -575,6 +629,12 @@
             "value": "利用状況に加えて、デバイス、アプリのバージョン、サブスクリプションに関する情報を送信します。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Envie dados de uso do app, além de informações sobre o dispositivo, a versão do app e a assinatura."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "needs_review",
@@ -633,6 +693,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "%@ の\n改善にご協力を"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Ajude a melhorar o\n%@"
           }
         },
         "ru": {
@@ -694,6 +760,12 @@
             "value": "すべてのタスクを思いどおりに"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Controle suas tarefas"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -751,6 +823,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "タスクの一時停止、再開、削除、絞り込み、並べ替えができ、いつでも新しいタスクを追加できます。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Pause, retome, apague, filtre e ordene tarefas. Adicione novas sempre que precisar."
           }
         },
         "ru": {
@@ -812,6 +890,12 @@
             "value": "システムと緊密に連携"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Integrado ao sistema"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -869,6 +953,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ファイルを共有するだけでタスクを追加できます。ダウンロードはロック画面、Dynamic Island、Mac のメニューバーやウィジェットで確認でき、完了時には通知が届きます。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Adicione tarefas a partir de arquivos compartilhados, acompanhe downloads na Tela Bloqueada, na Dynamic Island ou na barra de menus do Mac, use widgets e receba notificações quando os downloads terminarem."
           }
         },
         "ru": {
@@ -930,6 +1020,12 @@
             "value": "リアルタイムの統計と詳細情報"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Estatísticas ao vivo e detalhes"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -989,6 +1085,12 @@
             "value": "速度と転送履歴をリアルタイムで確認でき、どのタスクのピア、トラッカー、ファイルも調べられます。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Acompanhe as velocidades e o histórico de transferências em tempo real e consulte os pares, rastreadores e arquivos de cada tarefa."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1022,6 +1124,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ へ\nようこそ"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Boas-vindas ao\n%@"
           }
         },
         "ru": {
@@ -1107,6 +1215,12 @@
             "value": "どこでも同期、しっかり保護"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Sincronização com segurança"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1164,6 +1278,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "クライアントは iCloud を通じて iPhone、iPad、Mac に同期されます。パスワードはキーチェーンに保存され、デバイスから送信される前に暗号化されます。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "O iCloud sincroniza seus clientes entre iPhone, iPad e Mac. As senhas ficam nas chaves do sistema e são criptografadas antes de sair do dispositivo."
           }
         },
         "ru": {

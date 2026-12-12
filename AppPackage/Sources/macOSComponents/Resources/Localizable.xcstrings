@@ -6,6 +6,7 @@
       "localizations": {
         "en": { "stringUnit": { "state": "translated", "value": "Task monitoring status" } },
         "ja": { "stringUnit": { "state": "translated", "value": "タスク監視の状況" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Status do acompanhamento de tarefas" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Состояние мониторинга задач" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "任务监控状态" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "任務監控狀態" } },
@@ -20,6 +21,7 @@
       "localizations": {
         "en": { "stringUnit": { "state": "translated", "value": "No Monitored Tasks" } },
         "ja": { "stringUnit": { "state": "translated", "value": "監視中のタスクがありません" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Nenhuma tarefa acompanhada" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Нет отслеживаемых задач" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "无监控任务" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "無監控任務" } },
@@ -42,6 +44,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "終了"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Encerrar"
           }
         },
         "ru": {
@@ -103,6 +111,12 @@
             "value": "BitRemote を開く"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Mostrar BitRemote"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -152,6 +166,7 @@
       "localizations": {
         "en": { "stringUnit": { "state": "translated", "value": "Stop All" } },
         "ja": { "stringUnit": { "state": "translated", "value": "すべて停止" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Parar tudo" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Остановить все" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "全部停止" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "全部停止" } },
@@ -166,6 +181,7 @@
       "localizations": {
         "en": { "stringUnit": { "state": "translated", "value": "Task Monitoring" } },
         "ja": { "stringUnit": { "state": "translated", "value": "タスクモニタリング" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Acompanhamento de tarefas" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Мониторинг задач" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "任务监控" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "任務監控" } },
@@ -180,6 +196,7 @@
       "localizations": {
         "en": { "stringUnit": { "state": "translated", "value": "Task Monitoring settings" } },
         "ja": { "stringUnit": { "state": "translated", "value": "タスクモニタリングの設定" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Ajustes de acompanhamento de tarefas" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Настройки мониторинга задач" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "任务监控设置" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "任務監控設定" } },
@@ -194,6 +211,7 @@
       "localizations": {
         "en": { "stringUnit": { "state": "translated", "value": "Updated %@" } },
         "ja": { "stringUnit": { "state": "translated", "value": "更新: %@" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Atualizado: %@" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Обновлено %@" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "更新于 %@" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "更新於 %@" } },

@@ -11,6 +11,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Ajouter ${link} à ${server}" } },
         "it": { "stringUnit": { "state": "translated", "value": "Aggiungi ${link} a ${server}" } },
         "ja": { "stringUnit": { "state": "translated", "value": "${link} を ${server} に追加" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Adicionar ${link} a ${server}" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Добавить ${link} в ${server}" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "将 ${link} 添加到 ${server}" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "將 ${link} 新增到 ${server}" } }
@@ -26,6 +27,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Vérifier l’état de ${task}" } },
         "it": { "stringUnit": { "state": "translated", "value": "Controlla lo stato di ${task}" } },
         "ja": { "stringUnit": { "state": "translated", "value": "${task} の状態を確認" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Consultar o status de ${task}" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Проверить статус загрузки ${task}" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "查看 ${task} 的状态" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "檢查 ${task} 的狀態" } }
@@ -41,6 +43,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Surveiller ${task}" } },
         "it": { "stringUnit": { "state": "translated", "value": "Monitora ${task}" } },
         "ja": { "stringUnit": { "state": "translated", "value": "${task} を監視" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Acompanhar ${task}" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Следить за загрузкой ${task}" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "监控 ${task}" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "監控 ${task}" } }
@@ -56,6 +59,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Ouvrir ${target}" } },
         "it": { "stringUnit": { "state": "translated", "value": "Apri ${target}" } },
         "ja": { "stringUnit": { "state": "translated", "value": "${target} を開く" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Abrir ${target}" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Открыть ${target}" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "打开 ${target}" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "打開 ${target}" } }
@@ -71,6 +75,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Mettre en pause ${task}" } },
         "it": { "stringUnit": { "state": "translated", "value": "Sospendi ${task}" } },
         "ja": { "stringUnit": { "state": "translated", "value": "${task} を一時停止" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Pausar ${task}" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Приостановить ${task}" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "暂停 ${task}" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "暫停 ${task}" } }
@@ -86,6 +91,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Tout mettre en pause sur ${server}" } },
         "it": { "stringUnit": { "state": "translated", "value": "Sospendi tutto su ${server}" } },
         "ja": { "stringUnit": { "state": "translated", "value": "${server} 上のすべてを一時停止" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Pausar tudo em ${server}" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Приостановить все на ${server}" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "暂停 ${server} 上的所有下载" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "暫停 ${server} 上的所有下載" } }
@@ -101,6 +107,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Reprendre ${task}" } },
         "it": { "stringUnit": { "state": "translated", "value": "Riprendi ${task}" } },
         "ja": { "stringUnit": { "state": "translated", "value": "${task} を再開" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Retomar ${task}" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Возобновить ${task}" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "继续 ${task}" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "繼續 ${task}" } }
@@ -119,6 +126,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@について"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Sobre %@"
           }
         },
         "ru": {
@@ -175,6 +188,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "%@ n’a pas pu effectuer cette action. Ouvrir BitRemote pour en connaître la raison ?" } },
         "it": { "stringUnit": { "state": "translated", "value": "%@ non è riuscito a farlo. Vuoi aprire BitRemote per scoprire il motivo?" } },
         "ja": { "stringUnit": { "state": "translated", "value": "%@ はその操作を実行できませんでした。BitRemote を開いて理由を確認しますか？" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Não deu certo em %@. Quer abrir o BitRemote para ver o motivo?" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Не удалось выполнить это действие в %@. Открыть BitRemote, чтобы узнать причину?" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%@ 无法执行此操作。要打开 BitRemote 查看原因吗？" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%@ 無法執行該操作。要打開 BitRemote 查看原因嗎？" } }
@@ -190,6 +204,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "D’accord, je n’ai pas ajouté le téléchargement." } },
         "it": { "stringUnit": { "state": "translated", "value": "Va bene, non ho aggiunto il download." } },
         "ja": { "stringUnit": { "state": "translated", "value": "わかりました。ダウンロードは追加していません。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Tudo bem, não adicionei o download." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Хорошо, загрузка не добавлена." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "好的，未添加下载。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "好的，未新增下載。" } }
@@ -205,6 +220,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "%@ n’a pas pu ajouter ce téléchargement. Ouvrir BitRemote pour en connaître la raison ?" } },
         "it": { "stringUnit": { "state": "translated", "value": "%@ non è riuscito ad aggiungere questo download. Vuoi aprire BitRemote per scoprire il motivo?" } },
         "ja": { "stringUnit": { "state": "translated", "value": "%@ はそのダウンロードを追加できませんでした。BitRemote を開いて理由を確認しますか？" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Não foi possível adicionar o download a %@. Quer abrir o BitRemote para ver o motivo?" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Не удалось добавить загрузку в %@. Открыть BitRemote, чтобы узнать причину?" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%@ 无法添加该下载。要打开 BitRemote 查看原因吗？" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%@ 無法新增該下載。要打開 BitRemote 查看原因嗎？" } }
@@ -220,6 +236,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Ce n’est pas un lien magnet ou web. Quel est le lien ?" } },
         "it": { "stringUnit": { "state": "translated", "value": "Questo non è un link magnet o web. Qual è il link?" } },
         "ja": { "stringUnit": { "state": "translated", "value": "マグネットリンクでも Web リンクでもありません。リンクを教えてください。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Preciso de um link magnético ou de um link da web. Qual é o link?" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Это не magnet-ссылка и не веб-ссылка. Какая ссылка?" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "这不是磁力链接或网页链接。链接是什么？" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "這不是磁力連結或網頁連結。連結是什麼？" } }
@@ -235,6 +252,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Utiliser le réglage du NAS" } },
         "it": { "stringUnit": { "state": "translated", "value": "Usa impostazione del NAS" } },
         "ja": { "stringUnit": { "state": "translated", "value": "NAS の既定値を使用" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Usar padrão do NAS" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Использовать настройки NAS" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "使用 NAS 默认值" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "使用 NAS 預設值" } }
@@ -250,6 +268,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Annuler" } },
         "it": { "stringUnit": { "state": "translated", "value": "Annulla" } },
         "ja": { "stringUnit": { "state": "translated", "value": "キャンセル" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Cancelar" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Отмена" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "取消" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "取消" } }
@@ -265,6 +284,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Utiliser %2$@, le dossier par défaut de %1$@ ?" } },
         "it": { "stringUnit": { "state": "translated", "value": "Vuoi usare %2$@, la cartella predefinita di %1$@?" } },
         "ja": { "stringUnit": { "state": "translated", "value": "%1$@ の既定のフォルダ %2$@ を使用しますか？" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Quer usar %2$@, a pasta padrão de %1$@?" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Использовать \"%2$@\", папку по умолчанию в %1$@?" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "要使用 %1$@ 的默认文件夹 %2$@ 吗？" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "要使用 %1$@ 的預設資料夾 %2$@ 嗎？" } }
@@ -280,6 +300,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Sur %1$@, les téléchargements vont dans %2$@, puis dans %3$@ une fois terminés. Utiliser ces dossiers par défaut ?" } },
         "it": { "stringUnit": { "state": "translated", "value": "Su %1$@ i download vanno in %2$@ e, una volta completati, in %3$@. Vuoi usare queste cartelle predefinite?" } },
         "ja": { "stringUnit": { "state": "translated", "value": "%1$@ では、ダウンロードは %2$@ に保存され、完了後に %3$@ へ移動されます。これらの既定のフォルダを使用しますか？" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Em %1$@, os downloads vão para %2$@ e, ao terminar, são movidos para %3$@. Quer usar essas pastas padrão?" } },
         "ru": { "stringUnit": { "state": "translated", "value": "В %1$@ загрузки сохраняются в \"%2$@\", а после завершения перемещаются в \"%3$@\". Использовать эти папки по умолчанию?" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@ 会先将下载保存到 %2$@，完成后再移到 %3$@。要使用这些默认文件夹吗？" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@ 會先將下載儲存到 %2$@，完成後再移到 %3$@。要使用這些預設資料夾嗎？" } }
@@ -295,6 +316,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "%2$@, le dossier par défaut de %1$@, n’existe pas. Définissez un chemin d’enregistrement par défaut dans BitRemote, puis réessayez." } },
         "it": { "stringUnit": { "state": "translated", "value": "%2$@, la cartella predefinita di %1$@, non esiste. Imposta un percorso di salvataggio predefinito in BitRemote, poi riprova." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%1$@ の既定のフォルダ %2$@ が存在しません。BitRemote で「既定のファイルの保存先」を設定してから、もう一度お試しください。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "A pasta padrão de %1$@, %2$@, não existe. Defina uma pasta de destino padrão no BitRemote e tente novamente." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Папки по умолчанию \"%2$@\" в %1$@ не существует. Укажите путь сохранения по умолчанию в BitRemote и повторите попытку." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@ 的默认文件夹 %2$@ 不存在。请在 BitRemote 中设置默认文件保存位置，然后再试一次。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@ 的預設資料夾 %2$@ 不存在。請在 BitRemote 中設定預設檔案儲存位置，然後再試一次。" } }
@@ -310,6 +332,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "%1$@ n’a pas de dossier par défaut. Définissez un chemin d’enregistrement par défaut dans BitRemote, puis réessayez." } },
         "it": { "stringUnit": { "state": "translated", "value": "%1$@ non ha una cartella predefinita. Imposta un percorso di salvataggio predefinito in BitRemote, poi riprova." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%1$@ には既定のフォルダがありません。BitRemote で「既定のファイルの保存先」を設定してから、もう一度お試しください。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "%1$@ está sem pasta padrão. Defina uma pasta de destino padrão no BitRemote e tente novamente." } },
         "ru": { "stringUnit": { "state": "translated", "value": "В %1$@ нет папки по умолчанию. Укажите путь сохранения по умолчанию в BitRemote и повторите попытку." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@ 没有默认文件夹。请在 BitRemote 中设置默认文件保存位置，然后再试一次。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@ 沒有預設資料夾。請在 BitRemote 中設定預設檔案儲存位置，然後再試一次。" } }
@@ -325,6 +348,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "%@ n’a pas de destination par défaut. Définissez-en une dans Download Station, puis réessayez." } },
         "it": { "stringUnit": { "state": "translated", "value": "%@ non ha una destinazione predefinita. Impostane una in Download Station, poi riprova." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%@ には既定の保存先がありません。Download Station で設定してから、もう一度お試しください。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "%@ está sem destino padrão. Defina um destino no Download Station e tente novamente." } },
         "ru": { "stringUnit": { "state": "translated", "value": "В %@ не задана папка назначения по умолчанию. Укажите её в Download Station и повторите попытку." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%@ 没有默认目的地。请在 Download Station 中设置后再试一次。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%@ 沒有預設目的地。請在 Download Station 中設定後再試一次。" } }
@@ -340,6 +364,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Ce fichier n’est pas un fichier de tâche que BitRemote peut ajouter." } },
         "it": { "stringUnit": { "state": "translated", "value": "Questo file non è un file di attività che BitRemote può aggiungere." } },
         "ja": { "stringUnit": { "state": "translated", "value": "そのファイルは、BitRemote で追加できるタスクファイルではありません。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "O BitRemote não consegue adicionar esse tipo de arquivo como tarefa." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Этот файл не является файлом задачи, который BitRemote может добавить." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "该文件不是 BitRemote 可添加的任务文件。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "該檔案不是 BitRemote 可新增的任務檔案。" } }
@@ -355,6 +380,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "J’ai ajouté %1$@ à %2$@." } },
         "it": { "stringUnit": { "state": "translated", "value": "Ho aggiunto %1$@ a %2$@." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%1$@ を %2$@ に追加しました。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Adicionei %1$@ a %2$@." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%1$@\" добавлена в %2$@." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "已将 %1$@ 添加到 %2$@。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "已將 %1$@ 加入 %2$@。" } }
@@ -370,6 +396,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "J’ai ajouté le téléchargement à %@." } },
         "it": { "stringUnit": { "state": "translated", "value": "Ho aggiunto il download a %@." } },
         "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを %@ に追加しました。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Adicionei o download a %@." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Загрузка добавлена в %@." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "已将下载添加到 %@。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "已將下載加入 %@。" } }
@@ -385,6 +412,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Ajouter un téléchargement" } },
         "it": { "stringUnit": { "state": "translated", "value": "Aggiungi download" } },
         "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを追加" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Adicionar download" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Добавить загрузку" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "添加下载" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "新增下載" } }
@@ -400,6 +428,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Vérifier l’état du téléchargement" } },
         "it": { "stringUnit": { "state": "translated", "value": "Controlla stato download" } },
         "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードの状態を確認" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Consultar status do download" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Проверить статус загрузки" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "查看下载状态" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "檢查下載狀態" } }
@@ -415,6 +444,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Quel est le mot de passe à usage unique pour %@ ?" } },
         "it": { "stringUnit": { "state": "translated", "value": "Qual è la password monouso per %@?" } },
         "ja": { "stringUnit": { "state": "translated", "value": "%@ のワンタイムパスワードを教えてください。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Qual é o código de uso único de %@?" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Какой одноразовый пароль для %@?" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%@ 的一次性密码是什么？" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%@ 的一次性密碼是什麼？" } }
@@ -430,6 +460,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "%@ n’a pas accepté ce mot de passe à usage unique. Réessayez." } },
         "it": { "stringUnit": { "state": "translated", "value": "%@ non ha accettato questa password monouso. Riprova." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%@ はそのワンタイムパスワードを受け付けませんでした。もう一度お試しください。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "%@ não aceitou esse código de uso único. Tente novamente." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Сервер \"%@\" не принял этот одноразовый пароль. Повторите попытку." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%@ 未接受该一次性密码。请再试一次。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%@ 未接受該一次性密碼。請再試一次。" } }
@@ -445,6 +476,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "BitRemote n’a pas pu charger vos serveurs. Réessayez." } },
         "it": { "stringUnit": { "state": "translated", "value": "BitRemote non è riuscito a caricare i tuoi server. Riprova." } },
         "ja": { "stringUnit": { "state": "translated", "value": "BitRemote でサーバを読み込めませんでした。もう一度お試しください。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "O BitRemote não conseguiu carregar seus servidores. Tente novamente." } },
         "ru": { "stringUnit": { "state": "translated", "value": "BitRemote не удалось загрузить ваши серверы. Повторите попытку." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "BitRemote 无法加载你的服务器。请再试一次。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "BitRemote 無法載入你的伺服器。請再試一次。" } }
@@ -460,6 +492,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Vitesse de téléchargement" } },
         "it": { "stringUnit": { "state": "translated", "value": "Velocità di download" } },
         "ja": { "stringUnit": { "state": "translated", "value": "下り速度" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Velocidade de download" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Скорость скачивания" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "下载速度" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "下載速度" } }
@@ -475,6 +508,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Temps restant" } },
         "it": { "stringUnit": { "state": "translated", "value": "Tempo rimanente" } },
         "ja": { "stringUnit": { "state": "translated", "value": "残り時間" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Tempo restante" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Осталось" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "剩余时间" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "剩餘時間" } }
@@ -490,6 +524,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Ratio" } },
         "it": { "stringUnit": { "state": "translated", "value": "Rapporto" } },
         "ja": { "stringUnit": { "state": "translated", "value": "共有比" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Proporção" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Соотношение" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "分享率" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "分享率" } }
@@ -505,6 +540,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Taille" } },
         "it": { "stringUnit": { "state": "translated", "value": "Dimensioni" } },
         "ja": { "stringUnit": { "state": "translated", "value": "サイズ" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Tamanho" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Размер" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "容量" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "容量" } }
@@ -520,6 +556,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Vitesse d’envoi" } },
         "it": { "stringUnit": { "state": "translated", "value": "Velocità di upload" } },
         "ja": { "stringUnit": { "state": "translated", "value": "上り速度" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Velocidade de upload" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Скорость отдачи" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "上传速度" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "上傳速度" } }
@@ -535,6 +572,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Téléchargement" } },
         "it": { "stringUnit": { "state": "translated", "value": "Download" } },
         "ja": { "stringUnit": { "state": "translated", "value": "ダウンロード" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Download" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Загрузка" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "下载" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "下載" } }
@@ -550,6 +588,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Mettre en pause, surveiller, ou c’est terminé ?" } },
         "it": { "stringUnit": { "state": "translated", "value": "Vuoi sospendere, monitorare o hai finito?" } },
         "ja": { "stringUnit": { "state": "translated", "value": "一時停止、監視、完了のどれにしますか？" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Quer pausar, acompanhar ou encerrar?" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Приостановить, следить или закончить?" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "要暂停、监控，还是完成？" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "要暫停、監控，還是完成？" } }
@@ -666,6 +705,34 @@
             }
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "%#@total@"
+          },
+          "substitutions": {
+            "total": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "machine_translated",
+                      "value": "%arg download em %2$@: %3$lld em andamento, %4$lld em pausa."
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "machine_translated",
+                      "value": "%arg downloads em %2$@: %3$lld em andamento, %4$lld em pausa."
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -732,6 +799,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Aucun téléchargement sur %@." } },
         "it": { "stringUnit": { "state": "translated", "value": "Nessun download su %@." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%@ にダウンロードはありません。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Não há downloads em %@." } },
         "ru": { "stringUnit": { "state": "translated", "value": "В %@ нет загрузок." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%@ 上没有下载。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%@ 上沒有下載。" } }
@@ -747,6 +815,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Obtenir l’état du serveur" } },
         "it": { "stringUnit": { "state": "translated", "value": "Ottieni stato del server" } },
         "ja": { "stringUnit": { "state": "translated", "value": "サーバの状態を取得" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Consultar status do servidor" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Получить статус сервера" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "获取服务器状态" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "取得伺服器狀態" } }
@@ -762,6 +831,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Siri et Raccourcis nécessitent BitRemote+." } },
         "it": { "stringUnit": { "state": "translated", "value": "Siri e Comandi rapidi richiedono BitRemote+." } },
         "ja": { "stringUnit": { "state": "translated", "value": "Siri とショートカットを使うには BitRemote+ が必要です。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "A Siri e os Atalhos precisam do BitRemote+." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Для Siri и Команд требуется BitRemote+." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "Siri 与快捷指令需要 BitRemote+。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "Siri 與捷徑需要 BitRemote+。" } }
@@ -777,6 +847,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Je surveille %@." } },
         "it": { "stringUnit": { "state": "translated", "value": "Monitoraggio di %@ avviato." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%@ を監視しています。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Acompanhando %@." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Слежу за загрузкой \"%@\"." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "正在监控 %@。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "正在監控 %@。" } }
@@ -792,6 +863,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Activez les Activités en direct pour BitRemote dans Réglages, puis réessayez." } },
         "it": { "stringUnit": { "state": "translated", "value": "Attiva le Attività in tempo reale per BitRemote in Impostazioni, poi riprova." } },
         "ja": { "stringUnit": { "state": "translated", "value": "設定で BitRemote のライブアクティビティをオンにしてから、もう一度お試しください。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Ative as Atividades ao Vivo do BitRemote nos Ajustes e tente novamente." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Включите Live Activities для BitRemote в Настройках и повторите попытку." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "请在“设置”中为 BitRemote 打开实时活动，然后再试一次。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "請在「設定」中為 BitRemote 開啟即時動態，然後再試一次。" } }
@@ -807,6 +879,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Impossible de commencer à surveiller %@. Réessayez." } },
         "it": { "stringUnit": { "state": "translated", "value": "Impossibile avviare il monitoraggio di %@. Riprova." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%@ の監視を開始できませんでした。もう一度お試しください。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Não foi possível começar a acompanhar %@. Tente novamente." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Не удалось начать следить за загрузкой \"%@\". Повторите попытку." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "无法开始监控 %@。请再试一次。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "無法開始監控 %@。請再試一次。" } }
@@ -822,6 +895,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Surveiller le téléchargement" } },
         "it": { "stringUnit": { "state": "translated", "value": "Monitora download" } },
         "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを監視" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Acompanhar download" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Следить за загрузкой" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "监控下载" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "監控下載" } }
@@ -837,6 +911,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Essayer un autre mot" } },
         "it": { "stringUnit": { "state": "translated", "value": "Prova un’altra parola" } },
         "ja": { "stringUnit": { "state": "translated", "value": "別の単語で探す" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Tentar outra palavra" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Попробовать другое слово" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "换个关键词" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "換個關鍵字" } }
@@ -852,6 +927,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Quel mot plus précis de son nom voulez-vous utiliser ?" } },
         "it": { "stringUnit": { "state": "translated", "value": "Quale parola più specifica del nome vuoi usare?" } },
         "ja": { "stringUnit": { "state": "translated", "value": "名前に含まれる、もっと絞り込める単語は何ですか？" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Pode dizer uma palavra mais específica do nome?" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Какое более точное слово из названия использовать?" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "名称中更具体的关键词是什么？" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "名稱中更具體的關鍵字是什麼？" } }
@@ -867,6 +943,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Aucun téléchargement ne correspond à \"%@\". Essayez un autre mot de son nom." } },
         "it": { "stringUnit": { "state": "translated", "value": "Nessun download corrisponde a \"%@\". Prova con un’altra parola del nome." } },
         "ja": { "stringUnit": { "state": "translated", "value": "\"%@\" に一致するダウンロードはありません。名前の別の単語を試してください。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Nenhum download corresponde a “%@”. Tente outra palavra do nome." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Ни одна загрузка не соответствует \"%@\". Попробуйте другое слово из названия." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "没有与 \"%@\" 匹配的下载。请换一个名称中的关键词试试。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "沒有符合 \"%@\" 的下載。請換一個名稱中的關鍵字試試。" } }
@@ -882,6 +959,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Aucun téléchargement ne correspond à \"%@\"." } },
         "it": { "stringUnit": { "state": "translated", "value": "Nessun download corrisponde a \"%@\"." } },
         "ja": { "stringUnit": { "state": "translated", "value": "\"%@\" に一致するダウンロードはありません。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Nenhum download corresponde a “%@”." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Ни одна загрузка не соответствует \"%@\"." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "没有与 \"%@\" 匹配的下载。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "沒有符合 \"%@\" 的下載。" } }
@@ -897,6 +975,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Ajoutez d’abord un serveur dans BitRemote." } },
         "it": { "stringUnit": { "state": "translated", "value": "Prima aggiungi un server in BitRemote." } },
         "ja": { "stringUnit": { "state": "translated", "value": "先に BitRemote でサーバを追加してください。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Adicione um servidor no BitRemote primeiro." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Сначала добавьте сервер в BitRemote." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "请先在 BitRemote 中添加服务器。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "請先在 BitRemote 中新增伺服器。" } }
@@ -912,6 +991,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Aucun téléchargement choisi, je n’ai donc rien fait." } },
         "it": { "stringUnit": { "state": "translated", "value": "Nessun download scelto, quindi non ho fatto nulla." } },
         "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードが選ばれなかったため、何も行いませんでした。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Nenhum download foi selecionado. A ação foi encerrada." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Загрузка не выбрана, поэтому ничего не сделано." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "未选择下载，因此没有执行任何操作。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "未選擇下載，因此沒有執行任何操作。" } }
@@ -927,6 +1007,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Ouvrir le téléchargement" } },
         "it": { "stringUnit": { "state": "translated", "value": "Apri download" } },
         "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを開く" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Abrir download" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Открыть загрузку" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "打开下载" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "打開下載" } }
@@ -942,6 +1023,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Ouvrir BitRemote" } },
         "it": { "stringUnit": { "state": "translated", "value": "Apri BitRemote" } },
         "ja": { "stringUnit": { "state": "translated", "value": "BitRemote を開く" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Abrir BitRemote" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Открыть BitRemote" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "打开 BitRemote" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "打開 BitRemote" } }
@@ -957,6 +1039,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Siri et Raccourcis nécessitent BitRemote+. Ouvrir BitRemote pour l’obtenir ?" } },
         "it": { "stringUnit": { "state": "translated", "value": "Siri e Comandi rapidi richiedono BitRemote+. Vuoi aprire BitRemote per ottenerlo?" } },
         "ja": { "stringUnit": { "state": "translated", "value": "Siri とショートカットを使うには BitRemote+ が必要です。BitRemote を開いて入手しますか？" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "A Siri e os Atalhos precisam do BitRemote+. Quer abrir o BitRemote para assinar?" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Для Siri и Команд требуется BitRemote+. Открыть BitRemote, чтобы получить его?" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "Siri 与快捷指令需要 BitRemote+。要打开 BitRemote 获取吗？" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "Siri 與捷徑需要 BitRemote+。要打開 BitRemote 取得嗎？" } }
@@ -972,6 +1055,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Ouvrir BitRemote pour commencer à surveiller %@ ?" } },
         "it": { "stringUnit": { "state": "translated", "value": "Vuoi aprire BitRemote per avviare il monitoraggio di %@?" } },
         "ja": { "stringUnit": { "state": "translated", "value": "BitRemote を開いて、%@ の監視を開始しますか？" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Quer abrir o BitRemote para começar a acompanhar %@?" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Открыть BitRemote, чтобы начать следить за загрузкой \"%@\"?" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "要打开 BitRemote 开始监控 %@ 吗？" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "要打開 BitRemote 開始監控 %@ 嗎？" } }
@@ -987,6 +1071,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Vous n’avez encore ajouté aucun serveur. Ouvrir BitRemote pour en ajouter un ?" } },
         "it": { "stringUnit": { "state": "translated", "value": "Non hai ancora aggiunto nessun server. Vuoi aprire BitRemote per aggiungerne uno?" } },
         "ja": { "stringUnit": { "state": "translated", "value": "まだサーバが追加されていません。BitRemote を開いてサーバを追加しますか？" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Você ainda não adicionou um servidor. Quer abrir o BitRemote para adicionar um?" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Вы ещё не добавили ни одного сервера. Открыть BitRemote, чтобы добавить его?" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "你还没有添加服务器。要打开 BitRemote 添加吗？" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "你還沒有新增伺服器。要打開 BitRemote 新增嗎？" } }
@@ -1002,6 +1087,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Ouvrir BitRemote pour vous reconnecter à %@ ?" } },
         "it": { "stringUnit": { "state": "translated", "value": "Vuoi aprire BitRemote per accedere di nuovo a %@?" } },
         "ja": { "stringUnit": { "state": "translated", "value": "BitRemote を開いて、%@ にもう一度サインインしますか？" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Quer abrir o BitRemote para iniciar sessão em %@ novamente?" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Открыть BitRemote, чтобы снова войти в %@?" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "要打开 BitRemote 重新登录 %@ 吗？" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "要打開 BitRemote 重新登入 %@ 嗎？" } }
@@ -1017,6 +1103,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Ce serveur ne prend pas en charge cette action. Ouvrir BitRemote ?" } },
         "it": { "stringUnit": { "state": "translated", "value": "Questo server non può farlo. Vuoi aprire BitRemote?" } },
         "ja": { "stringUnit": { "state": "translated", "value": "このサーバではその操作を実行できません。BitRemote を開きますか？" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Esse servidor não permite essa ação. Quer abrir o BitRemote?" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Этот сервер не поддерживает это действие. Открыть BitRemote?" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "此服务器无法执行此操作。要打开 BitRemote 吗？" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "此伺服器無法執行該操作。要打開 BitRemote 嗎？" } }
@@ -1032,6 +1119,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Plus tard" } },
         "it": { "stringUnit": { "state": "translated", "value": "Non ora" } },
         "ja": { "stringUnit": { "state": "translated", "value": "今はしない" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Agora não" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Не сейчас" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "以后" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "現在不要" } }
@@ -1047,6 +1135,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "D’accord, je n’ai pas ouvert BitRemote." } },
         "it": { "stringUnit": { "state": "translated", "value": "Va bene, non ho aperto BitRemote." } },
         "ja": { "stringUnit": { "state": "translated", "value": "わかりました。BitRemote は開いていません。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Tudo bem, não abri o BitRemote." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Хорошо, BitRemote не открыт." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "好的，未打开 BitRemote。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "好的，未打開 BitRemote。" } }
@@ -1062,6 +1151,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Ouverture de BitRemote." } },
         "it": { "stringUnit": { "state": "translated", "value": "Apro BitRemote." } },
         "ja": { "stringUnit": { "state": "translated", "value": "BitRemote を開きます。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Abrindo o BitRemote." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Открываю BitRemote." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "正在打开 BitRemote。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "正在打開 BitRemote。" } }
@@ -1077,6 +1167,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Mot de passe à usage unique" } },
         "it": { "stringUnit": { "state": "translated", "value": "Password monouso" } },
         "ja": { "stringUnit": { "state": "translated", "value": "ワンタイムパスワード" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Código de uso único" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Одноразовый пароль" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "一次性密码" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "一次性密碼" } }
@@ -1092,6 +1183,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Fichier de la tâche" } },
         "it": { "stringUnit": { "state": "translated", "value": "File dell’attività" } },
         "ja": { "stringUnit": { "state": "translated", "value": "タスクファイル" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Arquivo da tarefa" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Файл задачи" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "任务文件" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "任務檔案" } }
@@ -1107,6 +1199,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Lien" } },
         "it": { "stringUnit": { "state": "translated", "value": "Link" } },
         "ja": { "stringUnit": { "state": "translated", "value": "リンク" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Link" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Ссылка" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "链接" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "連結" } }
@@ -1122,6 +1215,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Nom" } },
         "it": { "stringUnit": { "state": "translated", "value": "Nome" } },
         "ja": { "stringUnit": { "state": "translated", "value": "名前" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Nome" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Имя" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "名称" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "名稱" } }
@@ -1137,6 +1231,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Mot plus précis" } },
         "it": { "stringUnit": { "state": "translated", "value": "Parola più specifica" } },
         "ja": { "stringUnit": { "state": "translated", "value": "絞り込む単語" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Palavra mais específica" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Более точное слово" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "更具体的关键词" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "更具體的關鍵字" } }
@@ -1152,6 +1247,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Serveur" } },
         "it": { "stringUnit": { "state": "translated", "value": "Server" } },
         "ja": { "stringUnit": { "state": "translated", "value": "サーバ" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Servidor" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Сервер" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "服务器" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "伺服器" } }
@@ -1167,6 +1263,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Téléchargement" } },
         "it": { "stringUnit": { "state": "translated", "value": "Download" } },
         "ja": { "stringUnit": { "state": "translated", "value": "ダウンロード" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Download" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Загрузка" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "下载" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "下載" } }
@@ -1182,6 +1279,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Mettre en pause le téléchargement" } },
         "it": { "stringUnit": { "state": "translated", "value": "Sospendi download" } },
         "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを一時停止" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Pausar download" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Приостановить загрузку" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "暂停下载" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "暫停下載" } }
@@ -1197,6 +1295,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Tout mettre en pause" } },
         "it": { "stringUnit": { "state": "translated", "value": "Sospendi tutto" } },
         "ja": { "stringUnit": { "state": "translated", "value": "すべて一時停止" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Pausar tudo" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Приостановить все" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "全部暂停" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "全部暫停" } }
@@ -1212,6 +1311,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Annuler" } },
         "it": { "stringUnit": { "state": "translated", "value": "Annulla" } },
         "ja": { "stringUnit": { "state": "translated", "value": "キャンセル" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Cancelar" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Отмена" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "取消" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "取消" } }
@@ -1265,6 +1365,24 @@
           "variations": {
             "plural": {
               "other": { "stringUnit": { "state": "translated", "value": "%2$@ のダウンロード %1$lld 件を一時停止しますか？" } }
+            }
+          }
+        },
+        "pt-BR": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "Quer pausar %1$lld download em %2$@?"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "Quer pausar todos os %1$lld downloads em %2$@?"
+                }
+              }
             }
           }
         },
@@ -1345,6 +1463,24 @@
             }
           }
         },
+        "pt-BR": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "Pausei %1$lld download em %2$@."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "Pausei %1$lld downloads em %2$@."
+                }
+              }
+            }
+          }
+        },
         "ru": {
           "variations": {
             "plural": {
@@ -1381,6 +1517,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Aucun téléchargement en cours sur %@." } },
         "it": { "stringUnit": { "state": "translated", "value": "Nessun download in corso su %@." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%@ でダウンロード中のものはありません。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Não há downloads em andamento em %@." } },
         "ru": { "stringUnit": { "state": "translated", "value": "В %@ сейчас ничего не загружается." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%@ 上没有正在进行的下载。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%@ 上沒有正在下載的項目。" } }
@@ -1396,6 +1533,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Tout mettre en pause sur un serveur" } },
         "it": { "stringUnit": { "state": "translated", "value": "Sospendi tutto su un server" } },
         "ja": { "stringUnit": { "state": "translated", "value": "サーバ上のすべてを一時停止" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Pausar tudo em um servidor" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Приостановить все на сервере" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "暂停服务器上的所有下载" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "暫停伺服器上的所有下載" } }
@@ -1411,6 +1549,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "J’ai mis en pause %@." } },
         "it": { "stringUnit": { "state": "translated", "value": "Ho sospeso %@." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%@ を一時停止しました。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Pausei %@." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%@\" приостановлена." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "已暂停 %@。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "已暫停 %@。" } }
@@ -1426,6 +1565,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Reprendre le téléchargement" } },
         "it": { "stringUnit": { "state": "translated", "value": "Riprendi download" } },
         "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを再開" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Retomar download" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Возобновить загрузку" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "继续下载" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "繼續下載" } }
@@ -1441,6 +1581,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "J’ai repris %@." } },
         "it": { "stringUnit": { "state": "translated", "value": "Ho ripreso %@." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%@ を再開しました。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Retomei %@." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%@\" возобновлена." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "已继续 %@。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "已繼續 %@。" } }
@@ -1456,6 +1597,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Actifs" } },
         "it": { "stringUnit": { "state": "translated", "value": "Attivi" } },
         "ja": { "stringUnit": { "state": "translated", "value": "稼働中" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Em andamento" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Активные" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "工作中" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "運作中" } }
@@ -1471,6 +1613,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Terminés" } },
         "it": { "stringUnit": { "state": "translated", "value": "Completati" } },
         "ja": { "stringUnit": { "state": "translated", "value": "完了済み" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Concluído" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Завершённые" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "已完成" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "已完成" } }
@@ -1486,6 +1629,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "En pause" } },
         "it": { "stringUnit": { "state": "translated", "value": "In pausa" } },
         "ja": { "stringUnit": { "state": "translated", "value": "一時停止中" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Pausado" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Приостановленные" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "暂停中" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "已暫停" } }
@@ -1501,6 +1645,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Téléchargements" } },
         "it": { "stringUnit": { "state": "translated", "value": "Download" } },
         "ja": { "stringUnit": { "state": "translated", "value": "ダウンロード" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Downloads" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Загрузки" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "下载总数" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "下載數量" } }
@@ -1516,6 +1661,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Serveur" } },
         "it": { "stringUnit": { "state": "translated", "value": "Server" } },
         "ja": { "stringUnit": { "state": "translated", "value": "サーバ" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Servidor" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Сервер" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "服务器" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "伺服器" } }
@@ -1531,6 +1677,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Ce serveur n’est plus dans BitRemote. Quel serveur ?" } },
         "it": { "stringUnit": { "state": "translated", "value": "Questo server non è più in BitRemote. Quale server?" } },
         "ja": { "stringUnit": { "state": "translated", "value": "そのサーバは BitRemote から削除されています。どのサーバですか？" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Esse servidor não está mais no BitRemote. Qual servidor você quer usar?" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Этого сервера больше нет в BitRemote. Какой сервер?" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "该服务器已不在 BitRemote 中。哪台服务器？" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "該伺服器已不在 BitRemote 中。哪台伺服器？" } }
@@ -1546,6 +1693,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Ce serveur n’est plus dans BitRemote." } },
         "it": { "stringUnit": { "state": "translated", "value": "Questo server non è più in BitRemote." } },
         "ja": { "stringUnit": { "state": "translated", "value": "そのサーバは BitRemote から削除されています。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Esse servidor não está mais no BitRemote." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Этого сервера больше нет в BitRemote." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "该服务器已不在 BitRemote 中。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "該伺服器已不在 BitRemote 中。" } }
@@ -1561,6 +1709,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Le téléchargement %@ est terminé." } },
         "it": { "stringUnit": { "state": "translated", "value": "%@ è completato." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%@ は完了しました。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "%@ foi concluído." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%@\" завершена." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%@ 已完成。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%@ 已完成。" } }
@@ -1576,6 +1725,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "%1$@ en est à %2$@, à %3$@, il reste environ %4$@." } },
         "it": { "stringUnit": { "state": "translated", "value": "%1$@ è al %2$@ a %3$@, mancano circa %4$@." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%1$@ は %2$@ 完了、速度 %3$@、残り約 %4$@ です。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "%1$@ está em %2$@, %3$@. Faltam cerca de %4$@." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%1$@\": %2$@, %3$@, до завершения примерно %4$@." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@ 已下载 %2$@，速度 %3$@，大约还剩 %4$@。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@ 已完成 %2$@，速度 %3$@，大約還剩 %4$@。" } }
@@ -1591,6 +1741,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "%1$@ en est à %2$@, à %3$@." } },
         "it": { "stringUnit": { "state": "translated", "value": "%1$@ è al %2$@ a %3$@." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%1$@ は %2$@ 完了、速度 %3$@ です。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "%1$@ está em %2$@, %3$@." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%1$@\": %2$@, %3$@." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@ 已下载 %2$@，速度 %3$@。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@ 已完成 %2$@，速度 %3$@。" } }
@@ -1606,6 +1757,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "%1$@ est en pause à %2$@." } },
         "it": { "stringUnit": { "state": "translated", "value": "%1$@ è in pausa al %2$@." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%1$@ は %2$@ で一時停止中です。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "%1$@ está em pausa em %2$@." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%1$@\" приостановлена на отметке %2$@." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@ 已暂停，进度 %2$@。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@ 已暫停，進度 %2$@。" } }
@@ -1621,6 +1773,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "%1$@ n’a pas répondu ; voici le dernier état enregistré : %2$@" } },
         "it": { "stringUnit": { "state": "translated", "value": "%1$@ non ha risposto, quindi questo è l’ultimo stato salvato: %2$@" } },
         "ja": { "stringUnit": { "state": "translated", "value": "%1$@ から応答がなかったため、最後に保存された状態をお伝えします。%2$@" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "%1$@ não respondeu. Este é o último status salvo: %2$@" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Клиент \"%1$@\" не ответил, поэтому вот последний сохранённый статус: %2$@" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@ 没有响应，以下是最后保存的状态：%2$@" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@ 沒有回應，以下是最後儲存的狀態：%2$@" } }
@@ -1636,6 +1789,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "%1$@ : %2$@, %3$@." } },
         "it": { "stringUnit": { "state": "translated", "value": "%1$@: %2$@, %3$@." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%1$@: %2$@、%3$@ です。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "%1$@: %2$@, %3$@." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%1$@\": %2$@, %3$@." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@：%2$@，%3$@。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@：%2$@，進度 %3$@。" } }
@@ -1651,6 +1805,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Le téléchargement %1$@ est arrêté, %2$@ ne peut donc pas le mettre en pause." } },
         "it": { "stringUnit": { "state": "translated", "value": "Il download %1$@ si è fermato, quindi %2$@ non può sospenderlo." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%1$@ は停止しているため、%2$@ で一時停止できません。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "%1$@ parou, então %2$@ não consegue pausá-lo." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%1$@\" остановлена, поэтому %2$@ не может её приостановить." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@ 已停止，因此 %2$@ 无法暂停。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@ 已停止，因此 %2$@ 無法暫停。" } }
@@ -1666,6 +1821,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Le téléchargement %2$@ est arrêté, %1$@ ne peut donc pas le reprendre." } },
         "it": { "stringUnit": { "state": "translated", "value": "Il download %2$@ si è fermato, quindi %1$@ non può riprenderlo." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%2$@ は停止しているため、%1$@ で再開できません。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "%2$@ parou, então %1$@ não consegue retomá-lo." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Загрузка \"%2$@\" остановлена, поэтому %1$@ не может её возобновить." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%2$@ 已停止，因此 %1$@ 无法继续。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%2$@ 已停止，因此 %1$@ 無法繼續。" } }
@@ -1681,6 +1837,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "%1$@ n’est plus sur %2$@." } },
         "it": { "stringUnit": { "state": "translated", "value": "%1$@ non è più su %2$@." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%1$@ は %2$@ にもうありません。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "%1$@ não está mais em %2$@." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Загрузки \"%1$@\" больше нет в %2$@." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%1$@ 已不在 %2$@ 上。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%1$@ 已不在 %2$@ 上。" } }
@@ -1696,6 +1853,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "\"%@\" correspond à plus de 10 téléchargements. Choisissez-en un parmi ces 10, ou essayez un mot plus précis." } },
         "it": { "stringUnit": { "state": "translated", "value": "\"%@\" corrisponde a più di 10 download. Scegline uno tra questi 10 o prova con una parola più specifica." } },
         "ja": { "stringUnit": { "state": "translated", "value": "\"%@\" に一致するダウンロードが 10 件を超えています。この 10 件から選ぶか、もっと絞り込める単語を試してください。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "“%@” corresponde a mais de 10 downloads. Escolha um destes 10 ou tente uma palavra mais específica." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Под \"%@\" подходит больше 10 загрузок. Выберите одну из этих 10 или попробуйте более точное слово." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "与 \"%@\" 匹配的下载超过 10 个。请从这 10 个中选择，或换一个更具体的关键词。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "符合 \"%@\" 的下載超過 10 個。請從這 10 個中選擇，或換一個更具體的關鍵字。" } }
@@ -1711,6 +1869,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Plus de 10 téléchargements correspondent encore. Réessayez avec un mot plus précis." } },
         "it": { "stringUnit": { "state": "translated", "value": "Corrispondono ancora più di 10 download. Riprova con una parola più specifica." } },
         "ja": { "stringUnit": { "state": "translated", "value": "一致するダウンロードがまだ 10 件を超えています。もっと絞り込める単語で、もう一度お試しください。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Ainda há mais de 10 downloads correspondentes. Tente novamente com uma palavra mais específica." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Всё ещё подходит больше 10 загрузок. Повторите попытку с более точным словом." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "仍有超过 10 个下载匹配。请换一个更具体的关键词再试一次。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "仍有超過 10 個下載符合。請換一個更具體的關鍵字再試一次。" } }
@@ -1726,6 +1885,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Déverrouillez d’abord votre appareil, puis réessayez." } },
         "it": { "stringUnit": { "state": "translated", "value": "Prima sblocca il dispositivo, poi riprova." } },
         "ja": { "stringUnit": { "state": "translated", "value": "先にデバイスのロックを解除してから、もう一度お試しください。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Desbloqueie o dispositivo e tente novamente." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Сначала разблокируйте устройство, затем повторите попытку." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "请先解锁你的设备，然后再试一次。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "請先將裝置解鎖，然後再試一次。" } }
@@ -1741,6 +1901,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Aucun de vos serveurs n’a répondu. Réessayez plus tard." } },
         "it": { "stringUnit": { "state": "translated", "value": "Nessuno dei tuoi server ha risposto. Riprova più tardi." } },
         "ja": { "stringUnit": { "state": "translated", "value": "どのサーバからも応答がありませんでした。しばらくしてからもう一度お試しください。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Nenhum dos seus servidores respondeu. Tente novamente mais tarde." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Ни один из ваших серверов не ответил. Повторите попытку позже." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "你的服务器都没有响应。请稍后再试。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "你的伺服器都沒有回應。請稍後再試。" } }
@@ -1756,6 +1917,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "%@ n’a pas répondu. Réessayez plus tard." } },
         "it": { "stringUnit": { "state": "translated", "value": "%@ non ha risposto. Riprova più tardi." } },
         "ja": { "stringUnit": { "state": "translated", "value": "%@ から応答がありませんでした。しばらくしてからもう一度お試しください。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "%@ não respondeu. Tente novamente mais tarde." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Сервер \"%@\" не ответил. Повторите попытку позже." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "%@ 没有响应。请稍后再试。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "%@ 沒有回應。請稍後再試。" } }
@@ -1771,6 +1933,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Ces téléchargements correspondent à \"%@\". Lequel ?" } },
         "it": { "stringUnit": { "state": "translated", "value": "Questi download corrispondono a \"%@\". Quale?" } },
         "ja": { "stringUnit": { "state": "translated", "value": "\"%@\" に一致するダウンロードです。どれにしますか？" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Estes downloads correspondem a “%@”. Qual deles?" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Эти загрузки соответствуют \"%@\". Какую выбрать?" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "以下下载与 \"%@\" 匹配。选择哪一个？" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "以下下載符合 \"%@\"。要選擇哪一個？" } }
@@ -1786,6 +1949,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Quel téléchargement ? N’importe quel mot de son nom suffit." } },
         "it": { "stringUnit": { "state": "translated", "value": "Quale download? Basta una parola qualsiasi del nome." } },
         "ja": { "stringUnit": { "state": "translated", "value": "どのダウンロードですか？名前の一部の単語だけでもかまいません。" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Qual download? Pode dizer qualquer palavra do nome." } },
         "ru": { "stringUnit": { "state": "translated", "value": "Какую загрузку? Достаточно любого слова из названия." } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "哪个下载？名称中的任意关键词即可。" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "哪個下載項目？名稱中的任一關鍵字即可。" } }
@@ -1801,6 +1965,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Quel serveur ?" } },
         "it": { "stringUnit": { "state": "translated", "value": "Quale server?" } },
         "ja": { "stringUnit": { "state": "translated", "value": "どのサーバですか？" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Qual servidor?" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Какой сервер?" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "哪台服务器？" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "哪台伺服器？" } }
@@ -1811,6 +1976,7 @@
       "localizations": {
         "en": { "stringUnit": { "state": "translated", "value": "Cancel" } },
         "ja": { "stringUnit": { "state": "translated", "value": "キャンセル" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Cancelar" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Отмена" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "取消" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "取消" } },
@@ -1825,6 +1991,7 @@
       "localizations": {
         "en": { "stringUnit": { "state": "translated", "value": "Quit" } },
         "ja": { "stringUnit": { "state": "translated", "value": "終了" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Encerrar" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Выйти" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "退出" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "退出" } },
@@ -1846,6 +2013,24 @@
           }
         },
         "ja": { "stringUnit": { "state": "translated", "value": "%lld 件のタスクを監視中です。終了すると監視を停止します。" } },
+        "pt-BR": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "Ainda há %lld tarefa sendo acompanhada. Ao encerrar o app, o acompanhamento será interrompido."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "Ainda há %lld tarefas sendo acompanhadas. Ao encerrar o app, o acompanhamento será interrompido."
+                }
+              }
+            }
+          }
+        },
         "ru": {
           "variations": {
             "plural": {
@@ -1897,6 +2082,7 @@
       "localizations": {
         "en": { "stringUnit": { "state": "translated", "value": "Quit and stop monitoring?" } },
         "ja": { "stringUnit": { "state": "translated", "value": "終了して監視を停止しますか？" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Encerrar e parar de acompanhar?" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Выйти и остановить мониторинг?" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "退出并停止监控？" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "退出並停止監控？" } },
@@ -1916,6 +2102,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Ajouter un téléchargement" } },
         "it": { "stringUnit": { "state": "translated", "value": "Aggiungi download" } },
         "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを追加" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Adicionar download" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Добавить загрузку" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "添加下载" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "新增下載" } }
@@ -1931,6 +2118,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Vérifier le téléchargement" } },
         "it": { "stringUnit": { "state": "translated", "value": "Controlla download" } },
         "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを確認" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Consultar download" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Проверить загрузку" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "查看下载" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "檢查下載" } }
@@ -1946,6 +2134,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "État du serveur" } },
         "it": { "stringUnit": { "state": "translated", "value": "Stato del server" } },
         "ja": { "stringUnit": { "state": "translated", "value": "サーバの状態" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Status do servidor" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Статус сервера" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "服务器状态" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "伺服器狀態" } }
@@ -1961,6 +2150,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Surveiller le téléchargement" } },
         "it": { "stringUnit": { "state": "translated", "value": "Monitora download" } },
         "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを監視" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Acompanhar download" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Следить за загрузкой" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "监控下载" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "監控下載" } }
@@ -1976,6 +2166,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Ouvrir le téléchargement" } },
         "it": { "stringUnit": { "state": "translated", "value": "Apri download" } },
         "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを開く" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Abrir download" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Открыть загрузку" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "打开下载" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "打開下載" } }
@@ -1991,6 +2182,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Mettre en pause le téléchargement" } },
         "it": { "stringUnit": { "state": "translated", "value": "Sospendi download" } },
         "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを一時停止" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Pausar download" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Приостановить загрузку" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "暂停下载" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "暫停下載" } }
@@ -2006,6 +2198,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Tout mettre en pause" } },
         "it": { "stringUnit": { "state": "translated", "value": "Sospendi tutto" } },
         "ja": { "stringUnit": { "state": "translated", "value": "すべてを一時停止" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Pausar tudo" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Приостановить все" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "全部暂停" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "全部暫停" } }
@@ -2021,6 +2214,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Reprendre le téléchargement" } },
         "it": { "stringUnit": { "state": "translated", "value": "Riprendi download" } },
         "ja": { "stringUnit": { "state": "translated", "value": "ダウンロードを再開" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Retomar download" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Возобновить загрузку" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "继续下载" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "繼續下載" } }
@@ -2036,6 +2230,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Terminé" } },
         "it": { "stringUnit": { "state": "translated", "value": "Completato" } },
         "ja": { "stringUnit": { "state": "translated", "value": "完了" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Concluído" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Завершено" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "已完成" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "已完成" } }
@@ -2051,6 +2246,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "En pause à %@" } },
         "it": { "stringUnit": { "state": "translated", "value": "In pausa al %@" } },
         "ja": { "stringUnit": { "state": "translated", "value": "%@ で一時停止中" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Pausado em %@" } },
         "ru": { "stringUnit": { "state": "translated", "value": "На паузе: %@" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "暂停于 %@" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "已暫停於 %@" } }
@@ -2066,6 +2262,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Surveiller" } },
         "it": { "stringUnit": { "state": "translated", "value": "Monitora" } },
         "ja": { "stringUnit": { "state": "translated", "value": "監視" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Acompanhar" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Следить" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "监控" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "監控" } }
@@ -2081,6 +2278,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Ouvrir" } },
         "it": { "stringUnit": { "state": "translated", "value": "Apri" } },
         "ja": { "stringUnit": { "state": "translated", "value": "開く" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Abrir" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Открыть" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "打开" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "打開" } }
@@ -2096,6 +2294,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Mettre en pause" } },
         "it": { "stringUnit": { "state": "translated", "value": "Sospendi" } },
         "ja": { "stringUnit": { "state": "translated", "value": "一時停止" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Pausar" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Пауза" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "暂停" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "暫停" } }
@@ -2111,6 +2310,7 @@
         "fr": { "stringUnit": { "state": "translated", "value": "Reprendre" } },
         "it": { "stringUnit": { "state": "translated", "value": "Riprendi" } },
         "ja": { "stringUnit": { "state": "translated", "value": "再開" } },
+        "pt-BR": { "stringUnit": { "state": "machine_translated", "value": "Retomar" } },
         "ru": { "stringUnit": { "state": "translated", "value": "Возобновить" } },
         "zh-Hans": { "stringUnit": { "state": "translated", "value": "继续" } },
         "zh-Hant": { "stringUnit": { "state": "translated", "value": "繼續" } }
