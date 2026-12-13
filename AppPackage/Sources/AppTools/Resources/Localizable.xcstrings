@@ -16,6 +16,12 @@
             "value": "%@/s"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "%@/s"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",

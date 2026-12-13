@@ -34,6 +34,7 @@ GitHub Readme: [README.{lang}.md](/READMEs)
 | - | - |
 | 🇹🇼 正體中文 | [Y.C. Otter](https://github.com/otteryc) |
 | 🇷🇺 Русский | [Sharkboy](https://github.com/Sharkboy-j) |
+| 🇧🇷 Português (Brasil) | [Mateus Cardoso Ferreira](https://github.com/mateuscarfer) |
 
 ### コントリビューター特典
 以下の条件をすべて満たしたコントリビューターは、毎年最大 3つの BitRemote+ 年額会員引換コードを請求することができます。

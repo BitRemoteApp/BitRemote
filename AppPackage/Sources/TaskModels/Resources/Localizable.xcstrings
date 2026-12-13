@@ -16,6 +16,12 @@
             "value": "合計 %@"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "%@ no total"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",

@@ -16,6 +16,12 @@
             "value": "クライアント"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Cliente"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -73,6 +79,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@、アクティブ %lld 件"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "%@, %lld em andamento"
           }
         },
         "ru": {
@@ -134,6 +146,12 @@
             "value": "選択したクライアントのタスク数、空き容量、共有比を表示します。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Mostra o número de tarefas, o espaço livre e a proporção de compartilhamento dos clientes selecionados."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -191,6 +209,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "クライアントダッシュボード"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Painel do cliente"
           }
         },
         "ru": {
@@ -252,6 +276,12 @@
             "value": "%@: アクティブ %lld 件、%@"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "%@: %lld em andamento, %@"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -309,6 +339,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@: アクティブ %lld 件"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "%@: %lld em andamento"
           }
         },
         "ru": {
@@ -370,6 +406,12 @@
             "value": "クライアント"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Clientes"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -429,6 +471,12 @@
             "value": "このウィジェットに表示する BitRemote クライアントを選択します。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Selecione os clientes do BitRemote para este widget."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -486,6 +534,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "選択したクライアント"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Cliente selecionado"
           }
         },
         "ru": {

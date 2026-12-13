@@ -41,6 +41,12 @@
             "value" : "${applicationName} にダウンロードを追加"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Adicione um download ao ${applicationName}"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -99,6 +105,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "${applicationName} で ${task} を確認"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Consulte ${task} no ${applicationName}"
           }
         },
         "ru" : {
@@ -161,6 +173,12 @@
             "value" : "${applicationName} でダウンロードを確認"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Consulte um download no ${applicationName}"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -219,6 +237,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "${applicationName} でサーバの状態を確認"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Consulte o status do servidor no ${applicationName}"
           }
         },
         "ru" : {
@@ -281,6 +305,12 @@
             "value" : "${applicationName} で ${task} を監視"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Acompanhe ${task} no ${applicationName}"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -339,6 +369,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "${applicationName} でダウンロードを監視"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Acompanhe um download no ${applicationName}"
           }
         },
         "ru" : {
@@ -401,6 +437,12 @@
             "value" : "${applicationName} で ${target} を開く"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Abra ${target} no ${applicationName}"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -459,6 +501,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "${applicationName} でダウンロードを開く"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Abra um download no ${applicationName}"
           }
         },
         "ru" : {
@@ -521,6 +569,12 @@
             "value" : "${applicationName} で ${task} を一時停止"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pause ${task} no ${applicationName}"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -579,6 +633,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "${applicationName} でダウンロードを一時停止"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pause um download no ${applicationName}"
           }
         },
         "ru" : {
@@ -641,6 +701,12 @@
             "value" : "${applicationName} ですべてを一時停止"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pause tudo no ${applicationName}"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -701,6 +767,12 @@
             "value" : "${applicationName} で ${task} を再開"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Retome ${task} no ${applicationName}"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -759,6 +831,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "${applicationName} でダウンロードを再開"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Retome um download no ${applicationName}"
           }
         },
         "ru" : {

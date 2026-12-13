@@ -16,6 +16,12 @@
             "value": "データベースを削除"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Apagar banco de dados"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -75,6 +81,12 @@
             "value": "本アプリでのすべてのデータを失うことになります。\n本当にデータベースを削除してもよろしいですか？"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Você perderá todos os seus dados neste app.\nQuer mesmo apagar o banco de dados?"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -132,6 +144,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "データベース準備中..."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Preparando o banco de dados…"
           }
         },
         "ru": {

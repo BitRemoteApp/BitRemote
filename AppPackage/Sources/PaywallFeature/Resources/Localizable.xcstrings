@@ -16,6 +16,12 @@
             "value" : "免責事項"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aviso"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -73,6 +79,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "BitRemote+ Advanced は、一度のご購入で、購入時点でアプリ内にて提供されている限定機能をご利用いただけるプランです。継続してご利用いただけるかどうかは、アプリの提供が継続されること、および対応プラットフォームや対応デバイスとの互換性が維持されることに依存します。機能やサービスは、今後変更または終了となる場合があります。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "O BitRemote+ Advanced é uma compra única que libera os recursos exclusivos disponíveis no app no momento da compra. O acesso depende de o app continuar disponível e funcionar nas plataformas e nos dispositivos compatíveis. Recursos e serviços podem mudar ou ser descontinuados com o tempo."
           }
         },
         "ru" : {
@@ -134,6 +146,12 @@
             "value" : "サブスクにはもううんざり？"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Prefere evitar assinaturas?"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -191,6 +209,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "一度のお支払いで、すべての機能を利用可能"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pague uma vez e libere todos os recursos"
           }
         },
         "ru" : {
@@ -276,6 +300,12 @@
             "value" : "BitRemote+ のクライアント設定"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ajustes do cliente com BitRemote+"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -333,6 +363,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "クライアントの速度上限やキューなどを変更できます。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Altere limites de velocidade, filas e outros ajustes do cliente."
           }
         },
         "ru" : {
@@ -394,6 +430,12 @@
             "value" : "クライアント設定"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ajustes do cliente"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -427,6 +469,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "購入する"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Comprar"
           }
         },
         "ru" : {
@@ -488,6 +536,12 @@
             "value" : "購入済み"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Comprado"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -547,6 +601,12 @@
             "value" : "一度購入プラン"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Compra única"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -604,6 +664,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "こちらの一度購入プランもご覧ください。より気に入っていただけるかもしれません。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Conheça a opção de compra única."
           }
         },
         "ru" : {
@@ -701,6 +767,12 @@
             "value" : "Fino a un mese gratis"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Até um mês grátis"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -758,6 +830,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Gestisci tutti i server"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Gerencie todos os seus servidores"
           }
         },
         "ru" : {
@@ -819,6 +897,12 @@
             "value" : "Client illimitati, supporto per Download Station di Synology e QNAP e, dall’app, controllo delle impostazioni di ogni server, come i limiti di velocità e di distribuzione."
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Use clientes sem limite, conecte-se ao Synology Download Station e ao QNAP Download Station e gerencie os ajustes de cada servidor, como limites de velocidade e compartilhamento."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -876,6 +960,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Segui ogni attività"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Acompanhe cada tarefa"
           }
         },
         "ru" : {
@@ -937,6 +1027,12 @@
             "value" : "Monitoraggio in background, widget e, per ogni attività, peer, tracker e file."
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Acompanhe tarefas em segundo plano, use widgets e consulte os pares, rastreadores e arquivos de cada tarefa."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -994,6 +1090,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Automatizza i download"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Automatize seus downloads"
           }
         },
         "ru" : {
@@ -1055,6 +1157,12 @@
             "value" : "Feed RSS con regole che scaricano automaticamente gli elementi corrispondenti, e azioni di Siri e Comandi rapidi per aggiungere attività."
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Use regras de feeds RSS para baixar itens que atendem aos critérios e adicione tarefas com a Siri e os Atalhos."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1114,6 +1222,12 @@
             "value" : "Sincronizza tutti i tuoi dispositivi"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sincronize entre dispositivos"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1171,6 +1285,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "I tuoi client si sincronizzano tramite iCloud su ogni iPhone, iPad e Mac che usi."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Seus clientes são sincronizados pelo iCloud em todos os iPhones, iPads e Macs que você usa."
           }
         },
         "ru" : {

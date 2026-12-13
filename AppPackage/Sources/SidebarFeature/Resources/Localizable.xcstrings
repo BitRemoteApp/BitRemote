@@ -16,6 +16,12 @@
             "value" : "BitRemote+ の詳しい情報"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Saiba mais sobre o BitRemote+"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -73,6 +79,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "読み込み中"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Carregando"
           }
         },
         "ru" : {
@@ -134,6 +146,12 @@
             "value" : "警告発生"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aviso"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -191,6 +209,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "すべてのデバイスから削除"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apagar de todos os dispositivos"
           }
         },
         "ru" : {
@@ -252,6 +276,12 @@
             "value" : "クライアントを削除"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apagar cliente"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -309,6 +339,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "編集"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Editar"
           }
         },
         "ru" : {
@@ -370,6 +406,12 @@
             "value" : "新規クライアント"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Novo cliente"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -427,6 +469,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ワンタイムパスワードを入力"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Insira o código de uso único"
           }
         },
         "ru" : {
@@ -488,6 +536,12 @@
             "value" : "ログイン処理中に問題が発生したようです。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pode ter ocorrido um problema ao iniciar sessão."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -545,6 +599,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "このデバイスから削除"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Remover deste dispositivo"
           }
         },
         "ru" : {
@@ -606,6 +666,12 @@
             "value" : "ログインを再試行"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tentar iniciar sessão novamente"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -663,6 +729,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"%@\" を削除してもよろしいですか？iCloud 上のコピーを今すぐ削除できない場合は、次に iCloud 同期をオンにしたときに削除されます。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Quer mesmo apagar “%@”? Se a cópia na nuvem não puder ser apagada agora, ela será apagada na próxima vez que você ativar a sincronização pelo iCloud."
           }
         },
         "ru" : {
@@ -724,6 +796,12 @@
             "value" : "クライアントが見つかりません。以前にクライアントがあった場合は、iCloud 同期のページを確認するか、バックアップを復元してください。下から新しいクライアントを追加することもできます。"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nenhum cliente encontrado. Se você já tinha clientes, consulte a tela de sincronização pelo iCloud ou restaure um backup. Você também pode adicionar um cliente abaixo."
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -783,6 +861,12 @@
             "value" : "iCloud 同期を確認"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Consultar sincronização pelo iCloud"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -840,6 +924,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "バックアップの復元"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Restaurar backup"
           }
         },
         "ru" : {

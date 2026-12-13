@@ -16,6 +16,12 @@
             "value": "%@\n新機能紹介"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Conheça os recursos do\n%@"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -73,6 +79,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "App Store デビュー"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Estreia na App Store"
           }
         },
         "ru": {
@@ -134,6 +146,12 @@
             "value": "BitRemote が App Store でダウンロード可能になりました。アプリの初回リリースを体験してみましょう。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "A primeira versão do app já está disponível para baixar na App Store."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -191,6 +209,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "アプリ動作記録"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Registros de atividade do app"
           }
         },
         "ru": {
@@ -252,6 +276,12 @@
             "value": "詳細なログを簡単に閲覧・検索でき、アプリの動作を完全に把握できます。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Navegue pelos registros detalhados e faça buscas para ver o que acontece no app."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -309,6 +339,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "クライアントのバックアップと復元"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Backup e restauração de clientes"
           }
         },
         "ru": {
@@ -370,6 +406,12 @@
             "value": "統一された JSON フォーマットでクライアントをバックアップ・復元し、アプリのバージョン間で円滑に転送できます。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Exporte e importe clientes em um formato JSON comum às versões do app."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -427,6 +469,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "新機能紹介画面"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Novidades em destaque"
           }
         },
         "ru": {
@@ -488,6 +536,12 @@
             "value": "最近のバージョンで追加された新機能や改善点を簡単に確認できます。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Veja os novos recursos e aprimoramentos das versões recentes."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -545,6 +599,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "不具合修正"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Correção de erro"
           }
         },
         "ru": {
@@ -606,6 +666,12 @@
             "value": "フィルター適用が正しくない問題を修正し、より正確にタスクを管理できます。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Corrigimos um problema que aplicava filtros incorretamente às tarefas."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -663,6 +729,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "カテゴリとタグの機能改善"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Melhorias nas categorias e etiquetas"
           }
         },
         "ru": {
@@ -724,6 +796,12 @@
             "value": "カテゴリの作成、編集、削除機能、さらにタグの作成と削除機能を追加し、対応クライアントでの管理をより包括的に。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Crie, edite e apague categorias e adicione ou remova etiquetas nos clientes compatíveis."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -781,6 +859,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "クライアントホストのフォーマットチェック"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Verificação do formato do host"
           }
         },
         "ru": {
@@ -842,6 +926,12 @@
             "value": "チェッカーが改善され、フォーマットが正しくない可能性がある場合に警告メッセージを表示します。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "A verificação agora avisa quando o formato do host parece incorreto."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -899,6 +989,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "選択的証明書認証"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Validação de certificados opcional"
           }
         },
         "ru": {
@@ -960,6 +1056,12 @@
             "value": "クライアントホストの証明書認証をスキップする新しいオプションが追加され、自己署名証明書を使用するサーバーへの接続が可能になります。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Você pode desativar a validação de certificados do cliente para se conectar a servidores com certificados autoassinados."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1017,6 +1119,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "その他の軽微な変更"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Outras melhorias"
           }
         },
         "ru": {
@@ -1078,6 +1186,12 @@
             "value": "リンク入力用の貼り付けボタン、タスクの一括選択オプション、より滑らかな数字アニメーション、非対応フィルターを非表示にする改良されたインターフェース。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Um novo botão permite colar links rapidamente. Também incluímos seleção de tarefas em lote, transições mais suaves entre números e uma interface que oculta filtros incompatíveis."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1135,6 +1249,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "不具合修正"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Correção de erro"
           }
         },
         "ru": {
@@ -1196,6 +1316,12 @@
             "value": "新規タスク追加時のクラッシュや、特定のクライアントでタスクがない場合の読み込みが終わらない問題を修正しました。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Corrigimos falhas que às vezes fechavam o app ao adicionar tarefas e deixavam alguns clientes carregando indefinidamente quando não havia tarefas."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1253,6 +1379,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "洗練されたインターフェース"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Interface aprimorada"
           }
         },
         "ru": {
@@ -1314,6 +1446,12 @@
             "value": "より情報量の多いタスク一覧画面にソートキー / 列数も 2 倍になりました。アクセシビリティが向上し、どのフォントサイズでも見やすく調整されます。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "A tela de tarefas tem o dobro de critérios de ordenação e colunas. Também melhoramos a acessibilidade em diferentes tamanhos de texto."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1371,6 +1509,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "不具合修正"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Correção de erro"
           }
         },
         "ru": {
@@ -1432,6 +1576,12 @@
             "value": "QNAP クライアントにログインできない問題を修正しました。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Corrigimos um problema que impedia iniciar sessão em clientes QNAP."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1489,6 +1639,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "対応クライアントの拡張"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Compatibilidade com mais clientes"
           }
         },
         "ru": {
@@ -1550,6 +1706,12 @@
             "value": "qBittorrent 5.x クライアントに対応しました。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Adicionamos compatibilidade com clientes qBittorrent 5.x."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1607,6 +1769,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "タスクの詳細情報パネル"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Painel de detalhes da tarefa"
           }
         },
         "ru": {
@@ -1668,6 +1836,12 @@
             "value": "ダウンロードタスクの進行状況や動作の傾向を直感的に把握できます。さらにトラッカーやピア、ファイル情報も確認でき、全体像を見渡せます。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Acompanhe o progresso e o desempenho dos downloads em tempo real e consulte rastreadores, pares e arquivos."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1725,6 +1899,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "アクセシビリティの改善"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Melhorias de acessibilidade"
           }
         },
         "ru": {
@@ -1786,6 +1966,12 @@
             "value": "VoiceOver、音声コントロールと視差効果を減らす機能への対応を改善しました。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Aprimoramos a compatibilidade com o VoiceOver, o Controle por Voz e a opção Reduzir Movimento."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1843,6 +2029,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ファイルシステム連携"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Integração com arquivos do sistema"
           }
         },
         "ru": {
@@ -1904,6 +2096,12 @@
             "value": "OS から BitRemote でファイルを直接開く、または BitRemote に共有して、新規タスクを追加できます。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Abra arquivos no BitRemote diretamente do sistema ou compartilhe-os com o app para adicionar uma tarefa."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1961,6 +2159,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "フォルダ候補"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Sugestões de pasta de destino"
           }
         },
         "ru": {
@@ -2022,6 +2226,12 @@
             "value": "候補からファイルの保存先をすばやく選べるので、毎回入力する必要がありません。ブックマークの保存先に加え、カテゴリで設定した保存先も、入力候補に表示されます。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Escolha uma pasta de destino com as sugestões e evite digitar o caminho toda vez. Use pastas favoritas e inclua as pastas das categorias na ordem que preferir."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2081,6 +2291,12 @@
             "value": "トラッカーで絞り込み"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Filtro por rastreador"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2138,6 +2354,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "トラッカーでタスクを絞り込み、特定のトラッカーのタスクを表示・管理できます。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Filtre as tarefas para ver e gerenciar as de um rastreador específico."
           }
         },
         "ru": {
@@ -2217,6 +2439,12 @@
             "value": "Widget dell’app"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Widgets do app"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2274,6 +2502,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aggiungi il widget “Dashboard client” per controllare il numero di attività, lo spazio libero e il rapporto di condivisione dei client che scegli."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Adicione o widget Painel do cliente para ver o número de tarefas, o espaço livre e a proporção de compartilhamento dos clientes que você escolher."
           }
         },
         "ru": {
@@ -2335,6 +2569,12 @@
             "value": "Monitoraggio in background"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Acompanhamento em segundo plano"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2392,6 +2632,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Avvia il monitoraggio di un’attività per seguirne l’avanzamento nella schermata di blocco, nella Dynamic Island o nella barra dei menu del Mac, e ricevi una notifica al termine."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Comece a acompanhar uma tarefa para ver o progresso na Tela Bloqueada, na Dynamic Island ou na barra de menus do Mac e receber uma notificação quando ela terminar."
           }
         },
         "ru": {
@@ -2453,6 +2699,12 @@
             "value": "Correzione di errori"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Correção de erro"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2510,6 +2762,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sono stati risolti problemi di accesso a Download Station con password monouso che iniziano con 0, il numero di peer e il tempo rimanente errati su Synology e le attività QNAP non riuscite mostrate come in pausa."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Corrigimos problemas ao iniciar sessão no Download Station com códigos de uso único que começam com 0, contagens de pares e tempos restantes incorretos em clientes Synology e tarefas com falha que apareciam como pausadas em clientes QNAP."
           }
         },
         "ru": {
@@ -2571,6 +2829,12 @@
             "value": "Più lingue"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Mais idiomas"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2628,6 +2892,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "BitRemote è ora disponibile in tedesco, spagnolo, francese e italiano."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "O BitRemote agora está disponível em alemão, espanhol, francês e italiano."
           }
         },
         "ru": {
@@ -2689,6 +2959,12 @@
             "value": "Sincronizzazione iCloud"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Sincronização pelo iCloud"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2746,6 +3022,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mantieni i client sincronizzati su iPhone, iPad e Mac, con le password cifrate prima ancora che lascino il dispositivo."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Mantenha os clientes sincronizados entre iPhone, iPad e Mac. As senhas são criptografadas antes de sair do dispositivo."
           }
         },
         "ru": {
@@ -2807,6 +3089,12 @@
             "value": "Supporto per iPhone Duo"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Compatibilidade com o iPhone Duo"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2864,6 +3152,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apri iPhone Duo per vedere client e attività affiancati, poi chiudilo e riprendi esattamente da dove eri rimasto."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Abra o iPhone Duo para ver clientes e tarefas lado a lado. Ao dobrá-lo, continue de onde parou."
           }
         },
         "ru": {
@@ -2925,6 +3219,12 @@
             "value": "Credenziali più protette"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Mais proteção para dados de acesso"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2982,6 +3282,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Le password dei client ora sono conservate nel portachiavi e ogni backup esportato è cifrato con una password dedicata."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "As senhas dos clientes agora ficam nas chaves do sistema, e cada backup exportado é criptografado com uma senha própria."
           }
         },
         "ru": {
@@ -3044,6 +3350,12 @@
             "value": "Rinomina, sposta, imposta limiti, riordina la coda e altro ancora, se il tuo client lo supporta."
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Renomeie, mova, defina limites, reordene a fila e muito mais, de acordo com o que cada cliente permite."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3102,6 +3414,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Più azioni sulle attività"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Mais ações para tarefas"
           }
         },
         "ru": {
@@ -3170,6 +3488,12 @@
             "value": "アップデート後も「分析データを共有」の設定はそのまま引き継がれ、「設定」の「全般」でいつでも変更できます。クラッシュレポートはどちらの場合も送信されます。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Ao atualizar, sua opção “Compartilhar dados de análise” é mantida. Você pode alterá-la nos ajustes gerais a qualquer momento. Os relatórios de falhas são enviados em qualquer caso."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3228,6 +3552,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "分析データの設定"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Seu ajuste de análise"
           }
         },
         "ru": {
@@ -3290,6 +3620,12 @@
             "value": "クライアントの速度上限、シード上限、キューなどを、Web ページを開かずにどのデバイスからでも変更できます。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Altere filas, limites de velocidade e de compartilhamento e outros ajustes do cliente de qualquer dispositivo, sem abrir a interface web."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3348,6 +3684,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "クライアント設定"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Ajustes do cliente"
           }
         },
         "ru": {
@@ -3410,6 +3752,12 @@
             "value": "サーバのフィードとダウンロードルールを、どのデバイスからでも管理できます。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Gerencie os feeds e as regras de download do servidor de qualquer dispositivo."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3470,6 +3818,12 @@
             "value": "サーバ上のフィード"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Feeds no servidor"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3522,6 +3876,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Il nuovo menu Attività su Mac e iPad usa i tasti standard, come ⌘. per sospendere e ⌘/ per riprendere. Le vecchie abbreviazioni Maiuscole-Comando non funzionano più."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "O novo menu Tarefas no Mac e no iPad usa atalhos padrão, como ⌘. para pausar e ⌘/ para retomar. Os atalhos antigos com Shift e Comando deixaram de funcionar."
           }
         },
         "ru": {
@@ -3582,6 +3942,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Abbreviazioni da tastiera"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Atalhos de teclado"
           }
         },
         "ru": {
@@ -3650,6 +4016,12 @@
             "value": "BitRemote は広告を一切表示しなくなりました。アプリには Google 製のコンポーネントも一切含まれていません。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "O BitRemote deixou de exibir anúncios e removeu todos os componentes do Google."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3710,6 +4082,12 @@
             "value": "広告の廃止"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Fim dos anúncios"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3762,6 +4140,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sono stati risolti problemi con qBittorrent e Transmission."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Corrigimos problemas com o qBittorrent e o Transmission."
           }
         },
         "ru": {
@@ -3822,6 +4206,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Correzione di errori"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Correção de erro"
           }
         },
         "ru": {
@@ -3890,6 +4280,12 @@
             "value": "Siri やショートカット App で、ダウンロードの進み具合を確認したり、一時停止したり、新しいダウンロードを追加したりできます。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Consulte o progresso de um download, pause ou adicione um download com a Siri ou o app Atalhos."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -3948,6 +4344,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Siri とショートカット"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Siri e Atalhos"
           }
         },
         "ru": {
@@ -4010,6 +4412,12 @@
             "value": "ダウンロードを名前で検索できます。「連携」設定の「Spotlight」で「Spotlight にダウンロードを表示」をオンにしてください。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Busque downloads pelo nome. Ative o recurso na seção Spotlight dos ajustes de integração."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "needs_review",
@@ -4068,6 +4476,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Spotlight でダウンロードを検索"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Encontre downloads no Spotlight"
           }
         },
         "ru": {

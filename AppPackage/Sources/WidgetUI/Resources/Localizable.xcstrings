@@ -16,6 +16,12 @@
             "value": "アップロード済み: %@"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Enviado: %@"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -73,6 +79,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "稼働 %lld | 完了 %lld"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "%lld em andamento | %lld concluídos"
           }
         },
         "ru": {
@@ -134,6 +146,12 @@
             "value": "App Group を利用できません"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Grupo de apps indisponível"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -191,6 +209,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "BitRemote+ が必要"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Requer BitRemote+"
           }
         },
         "ru": {
@@ -252,6 +276,12 @@
             "value": "クライアントを選択"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Selecionar clientes"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -309,6 +339,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "予想残り時間 %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Restam %@"
           }
         },
         "ru": {
@@ -370,6 +406,12 @@
             "value": "%@ 空き"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Espaço livre: %@"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -429,6 +471,12 @@
             "value": "%@ 空き / %@"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Espaço livre: %@ de %@"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -486,6 +534,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "たった今"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Agora mesmo"
           }
         },
         "ru": {
@@ -557,6 +611,30 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld 件のタスク"
+          }
+        },
+        "pt-BR": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "%lld tarefa"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "%lld tarefas"
+                }
+              },
+              "zero": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "%lld tarefas"
+                }
+              }
+            }
           }
         },
         "ru": {
@@ -690,6 +768,12 @@
             "value": "ほか %lld 件"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "+%lld"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -747,6 +831,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "更新停止中"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Sem atualização"
           }
         },
         "ru": {
@@ -808,6 +898,12 @@
             "value": "共有比 %@"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Proporção %@"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -865,6 +961,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "更新"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Atualizar"
           }
         },
         "ru": {
@@ -926,6 +1028,12 @@
             "value": "スナップショットを利用できません"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Registro indisponível"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -983,6 +1091,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "スナップショットを読み取れません"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Não foi possível ler o registro"
           }
         },
         "ru": {
@@ -1044,6 +1158,12 @@
             "value": "たった今更新"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Atualizado agora mesmo"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1103,6 +1223,12 @@
             "value": "%@ に更新"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Atualizado: %@"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1160,6 +1286,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "更新を待機中"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Aguardando atualização"
           }
         },
         "ru": {

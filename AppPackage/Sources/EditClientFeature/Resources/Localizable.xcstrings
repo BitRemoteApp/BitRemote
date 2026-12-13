@@ -16,6 +16,12 @@
             "value": "利用不可: BitRemote+ 専用クライアントタイプ"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Indisponível: tipo de cliente exclusivo do BitRemote+."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -73,6 +79,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "続行する前に、次のメッセージをご確認ください:"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Leia o aviso antes de continuar:"
           }
         },
         "ru": {
@@ -134,6 +146,12 @@
             "value": "証明書の検証を無効化"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Desativar validação de certificados"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -191,6 +209,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "新規クライアント"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Novo cliente"
           }
         },
         "ru": {
@@ -252,6 +276,12 @@
             "value": "ホスト"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Host"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -309,6 +339,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ワンタイムパスワード"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Código de uso único"
           }
         },
         "ru": {
@@ -370,6 +406,12 @@
             "value": "任意"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Opcional"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -427,6 +469,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "証明書の検証を無効にすると、中間者攻撃やデータの傍受など、重大なセキュリティリスクにさらされる可能性があります。この設定は、影響を完全に理解した前提でご利用ください。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Desativar a validação de certificados pode comprometer sua segurança e permitir que terceiros interceptem a conexão e os dados. Continue somente se entender as consequências."
           }
         },
         "ru": {
@@ -488,6 +536,12 @@
             "value": "この専用クライアントタイプを利用するには、BitRemote+ が必要です。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "É preciso assinar o BitRemote+ para usar este tipo de cliente."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -545,6 +599,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "HTTP は、データを安全に伝送する方法ではありません。お客様の情報の安全性を確保し、プライバシーを保護するために、HTTPS を使用することを強くお勧めします。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "O HTTP não oferece uma conexão segura. Use HTTPS para proteger seus dados e sua privacidade."
           }
         },
         "ru": {
@@ -606,6 +666,12 @@
             "value": "ホストのフォーマットは **\"%@\"** が想定されています。入力した情報が正しくない可能性があるため、もう一度ご確認ください。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Use o formato **“%@”** para o host. Confira os dados inseridos."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -663,6 +729,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ワンタイムパスワードは、二要素認証などのセキュリティ機能の一部として利用される場合があります。ログインが成功した後、このフィールドは自動的にリセットされます。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Alguns recursos de segurança, como a autenticação de dois fatores, podem exigir um código de uso único. Depois que você iniciar sessão, o app limpa este campo automaticamente."
           }
         },
         "ru": {
@@ -724,6 +796,12 @@
             "value": "種類"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Tipo"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -781,6 +859,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "既定のファイルの保存先"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Pasta de destino padrão"
           }
         },
         "ru": {
@@ -842,6 +926,12 @@
             "value": "ファイルの一時保存先"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Pasta temporária"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -901,6 +991,12 @@
             "value": "例：SharedFolder/Downloads"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Ex.: SharedFolder/Downloads"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -958,6 +1054,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Siri とショートカットは BitRemote を開かずにここへダウンロードを追加し、新規タスクにもこの保存先があらかじめ入力されます。ファイルの保存先を空欄にすると、一時保存先と同じ場所が使用されます。ファイルの一時保存先が空欄の場合は、Siri とショートカットが NAS の既定のフォルダを使うかどうかを確認します。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "A Siri e os Atalhos adicionam downloads nestas pastas sem abrir o BitRemote. As novas tarefas também começam com esses caminhos. Se você deixar a pasta de destino em branco, será usada a pasta temporária. Se a pasta temporária estiver em branco, a Siri e os Atalhos perguntam se podem usar a pasta padrão do NAS."
           }
         },
         "ru": {
@@ -1044,6 +1146,12 @@
             "value": "NAS の既定値を使用"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Usar padrão do NAS"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1102,6 +1210,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "HTTP ヘッダー"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Cabeçalhos HTTP"
           }
         },
         "ru": {
@@ -1164,6 +1278,12 @@
             "value": "ヘッダーを追加"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Adicionar cabeçalho"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1222,6 +1342,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "このサーバーへのすべてのリクエストに付けて送信され、Cloudflare Access 経由の接続などに使われます。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "O BitRemote envia estes cabeçalhos em todas as solicitações, por exemplo, para passar pelo Cloudflare Access."
           }
         },
         "ru": {
@@ -1284,6 +1410,12 @@
             "value": "名前なし"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Sem nome"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1342,6 +1474,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "値は非表示"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Valor oculto"
           }
         },
         "ru": {
@@ -1404,6 +1542,12 @@
             "value": "ヘッダー"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Cabeçalho"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1462,6 +1606,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "名前"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Nome"
           }
         },
         "ru": {
@@ -1524,6 +1674,12 @@
             "value": "値"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Valor"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1582,6 +1738,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "値"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Valor"
           }
         },
         "ru": {
@@ -1644,6 +1806,12 @@
             "value": "値を表示"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Mostrar valor"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1702,6 +1870,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "値を非表示"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Ocultar valor"
           }
         },
         "ru": {
@@ -1764,6 +1938,12 @@
             "value": "ヘッダーを削除"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Remover cabeçalho"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1822,6 +2002,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "上へ移動"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Mover para cima"
           }
         },
         "ru": {
@@ -1884,6 +2070,12 @@
             "value": "下へ移動"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Mover para baixo"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -1942,6 +2134,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ヘッダー名が入力されていません。名前を入力するか、このヘッダーを削除してください。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "O cabeçalho precisa de um nome. Insira um nome ou remova o cabeçalho."
           }
         },
         "ru": {
@@ -2004,6 +2202,12 @@
             "value": "「%@」はヘッダー名として使用できません。半角英数字と、ハイフン（-）やアンダースコア（_）などの一部の記号だけを使い、スペースは入れないでください。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "“%@” não é um nome de cabeçalho válido. Use apenas letras de A a Z, números e símbolos permitidos, como hífen (-) e sublinhado (_). Não use espaços."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2062,6 +2266,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "「%@」は BitRemote が自動で設定するため、ここでは追加できません。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "O BitRemote define “%@” automaticamente. Esse cabeçalho não pode ser adicionado aqui."
           }
         },
         "ru": {
@@ -2124,6 +2334,12 @@
             "value": "「%@」の値には、半角の英数字、記号、スペースのみを使用できます。改行を含めることはできません。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "O valor de “%@” pode conter apenas letras de A a Z, números, espaços e símbolos comuns. Não use quebras de linha, letras com acentos ou emojis."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2182,6 +2398,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "「%@」はすでに追加されています。どちらか一方を削除してください。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "“%@” já está na lista. Remova a duplicata."
           }
         },
         "ru": {
@@ -2244,6 +2466,12 @@
             "value": "このクライアントは「%@」をすでに共有ヘッダーとして送信しています。こちらのヘッダーを削除するか、共有ヘッダーをオフにしてください。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Este cliente já envia “%@” como cabeçalho compartilhado. Remova este cabeçalho ou desative o compartilhado."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2302,6 +2530,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "共有ヘッダー"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Cabeçalhos compartilhados"
           }
         },
         "ru": {
@@ -2364,6 +2598,12 @@
             "value": "共有ヘッダーを編集"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Editar cabeçalhos compartilhados"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2422,6 +2662,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "共有ヘッダーは一度設定すればすべてのクライアントで使用でき、ここでオンにしたものだけが送信されます。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Configure os cabeçalhos compartilhados uma vez para todos os clientes. Este cliente envia apenas os que você ativar aqui."
           }
         },
         "ru": {
@@ -2484,6 +2730,12 @@
             "value": "各クライアントは、そのクライアントでオンにした共有ヘッダーだけを送信します。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Cada cliente envia apenas os cabeçalhos compartilhados que você ativar para ele."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2542,6 +2794,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "共有ヘッダー"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Cabeçalho compartilhado"
           }
         },
         "ru": {
@@ -2604,6 +2862,12 @@
             "value": "新規共有ヘッダー"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Novo cabeçalho compartilhado"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2662,6 +2926,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ヘッダーを削除"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Apagar cabeçalho"
           }
         },
         "ru": {
@@ -2724,6 +2994,12 @@
             "value": "このヘッダーを送信しているクライアント：%@"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Enviado por %@."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2784,6 +3060,12 @@
             "value": "このヘッダーを送信しているクライアントはまだありません。"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Nenhum cliente envia este cabeçalho."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
@@ -2842,6 +3124,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "「%@」を削除しますか？"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Apagar “%@”?"
           }
         },
         "ru": {
@@ -2965,6 +3253,24 @@
                 "stringUnit": {
                   "state": "translated",
                   "value": "%lld 個のクライアントがこのヘッダーを送信しています。削除すると送信されなくなります。"
+                }
+              }
+            }
+          }
+        },
+        "pt-BR": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "%lld cliente usa este cabeçalho e vai parar de enviá-lo."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "%lld clientes usam este cabeçalho e vão parar de enviá-lo."
                 }
               }
             }
