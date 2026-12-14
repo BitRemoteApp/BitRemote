@@ -32,7 +32,7 @@ GitHub Readme: [README.{lang}.md](/READMEs)
 ### コントリビューター
 | | |
 | - | - |
-| 🇹🇼 正體中文 | [Y.C. Otter](https://github.com/otteryc) |
+| 🇹🇼 台灣華語 | [Y.C. Otter](https://github.com/otteryc) |
 | 🇷🇺 Русский | [Sharkboy](https://github.com/Sharkboy-j) |
 | 🇧🇷 Português (Brasil) | [Mateus Cardoso Ferreira](https://github.com/mateuscarfer) |
 
