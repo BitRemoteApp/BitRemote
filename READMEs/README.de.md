@@ -13,7 +13,8 @@
   <a href="/READMEs/README.ko.md">한국어</a>・
   <a href="/READMEs/README.jpn.md">日本語</a>・
   <a href="/READMEs/README.cht.md">繁體中文</a>・
-  <a href="/READMEs/README.chs.md">简体中文</a>
+  <a href="/READMEs/README.chs.md">简体中文</a>・
+  <a href="/READMEs/README.pt-BR.md">Português (Brasil)</a>
 </p>
 
 ## App Store
@@ -25,23 +26,33 @@ https://bitremote.app
 ## 📢 Übersetzer gesucht 📢
 Stelle eine Pull-Request wenn du bei der Übersetzung mithelfen möchtest.
 
-App Strings: [{module}/Resources/Localizable.xcstrings](/AppPackage/Sources), [App/Localizable.xcstrings](/App/Localizable.xcstrings), [WidgetExtension/Localizable.xcstrings](/WidgetExtension/Localizable.xcstrings)
+<!-- translation-steps:start -->
+So übersetzt du die App-Texte:
+
+1. Öffne den Ordner [Translations](/Translations) und wähle die `.xliff`-Datei für deine Sprache (benannt nach dem Sprachcode).
+2. Bearbeite die Übersetzungen in einem Übersetzungseditor wie Poedit, einem einfachen Texteditor oder direkt im GitHub-Webeditor, ohne Platzhalter zu verändern.
+3. Reiche deine Änderungen als Pull Request ein; alle Details zu Editoren, Review, Namensnennung und Belohnungen findest du in [CONTRIBUTING.md](/CONTRIBUTING.md).
+<!-- translation-steps:end -->
 
 GitHub Readme: [README.{lang}.md](/READMEs)
 
-### Contributors
+### Mitwirkende
 | | |
 | - | - |
 | 🇹🇼 台灣華語 | [Y.C. Otter](https://github.com/otteryc) |
 | 🇷🇺 Русский | [Sharkboy](https://github.com/Sharkboy-j) |
 | 🇧🇷 Português (Brasil) | [Mateus Cardoso Ferreira](https://github.com/mateuscarfer) |
 
-### Contributor Reward
-Contributors who meet all the following criteria are eligible to request up to 3 redeem codes each year for a BitRemote+ yearly membership:
-- The contributor must have made at least one contribution within the past year that has been included in a BitRemote public release
-- The contributor's total contributions must exceed 300 lines
+<!-- contributor-reward:start -->
+### Belohnung für Mitwirkende
 
-If redeem codes are temporarily unavailable, eligible contributors will need to wait until codes are restocked. Contributors can still inquire about the remaining available codes prior to making a contribution.
+Wenn du beide folgenden Voraussetzungen erfüllst, kannst du pro Jahr bis zu 3 Einlösecodes für eine Jahresmitgliedschaft bei BitRemote+ anfordern:
+
+- Du hast innerhalb des letzten Jahres mindestens einen Beitrag geleistet, der in eine öffentliche Version von BitRemote aufgenommen wurde.
+- Deine Beiträge umfassen insgesamt mehr als 300 Zeilen.
+
+Sollten Einlösecodes vorübergehend vergriffen sein, warte bitte, bis wieder neue bereitstehen. Bevor du beginnst, kannst du jederzeit nachfragen, wie viele Codes aktuell noch verfügbar sind.
+<!-- contributor-reward:end -->
 
 ## Supported Downloaders
 - aria2

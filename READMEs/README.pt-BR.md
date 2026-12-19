@@ -26,7 +26,13 @@ https://bitremote.app
 ## 📢 Ajude a traduzir o BitRemote 📢
 Se você quiser ajudar com a tradução, envie um pull request.
 
-Os textos do app ficam nos catálogos [Localizable.xcstrings dos módulos](/AppPackage/Sources), [App/Localizable.xcstrings](/App/Localizable.xcstrings) e [WidgetExtension/Localizable.xcstrings](/WidgetExtension/Localizable.xcstrings).
+<!-- translation-steps:start -->
+Para traduzir os textos do app:
+
+1. Abra a pasta [Translations](/Translations) e escolha o único arquivo `.xliff` do seu idioma (nomeado com o código do idioma).
+2. Edite os textos traduzidos em um editor de tradução (como o Poedit), em um editor de texto simples ou no editor web do GitHub, sem alterar os placeholders.
+3. Envie um pull request com suas alterações e consulte [CONTRIBUTING.md](/CONTRIBUTING.md) para ver todos os detalhes sobre editores, revisão, créditos e recompensas.
+<!-- translation-steps:end -->
 
 As traduções deste README ficam em [README.{lang}.md](/READMEs).
 

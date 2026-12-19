@@ -13,7 +13,8 @@
   <a href="/READMEs/README.ko.md">한국어</a>・
   <a href="/READMEs/README.jpn.md">日本語</a>・
   <a href="/READMEs/README.cht.md">繁體中文</a>・
-  <a href="/READMEs/README.chs.md">简体中文</a>
+  <a href="/READMEs/README.chs.md">简体中文</a>・
+  <a href="/READMEs/README.pt-BR.md">Português (Brasil)</a>
 </p>
 
 ## App Store
@@ -25,7 +26,12 @@ https://bitremote.app
 ## 📢 募集翻译 📢
 如果你想帮助翻译这个应用程序，请提交一个 Pull Request。
 
-App Strings: [{module}/Resources/Localizable.xcstrings](/AppPackage/Sources), [App/Localizable.xcstrings](/App/Localizable.xcstrings), [WidgetExtension/Localizable.xcstrings](/WidgetExtension/Localizable.xcstrings)
+<!-- translation-steps:start -->
+应用文案翻译步骤：
+1. 打开 [Translations](/Translations) 文件夹，找到你所用语言对应的 `.xliff` 文件（以语言代码命名，每种语言只有一个文件）。
+2. 使用 Poedit 等翻译工具、纯文本编辑器或 GitHub 网页编辑器编辑译文，注意不要改动其中的占位符。
+3. 修改完成后提交 Pull Request；关于编辑工具、审核流程、贡献者署名和奖励的完整说明，请查看 [CONTRIBUTING.md](/CONTRIBUTING.md)。
+<!-- translation-steps:end -->
 
 GitHub Readme: [README.{lang}.md](/READMEs)
 

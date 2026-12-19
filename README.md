@@ -26,7 +26,13 @@ https://bitremote.app
 ## 📢 Translations Wanted 📢
 Please submit a pull request if you want to help with translation.
 
-App Strings: [{module}/Resources/Localizable.xcstrings](/AppPackage/Sources), [App/Localizable.xcstrings](/App/Localizable.xcstrings), [WidgetExtension/Localizable.xcstrings](/WidgetExtension/Localizable.xcstrings)
+<!-- translation-steps:start -->
+To translate the app:
+
+1. Open the [Translations](/Translations) folder and pick your language's `.xliff` file (one file per language, named by language code).
+2. Edit the translated text in a translation editor (such as Poedit), a plain text editor, or GitHub's web editor, keeping placeholders untouched.
+3. Open a pull request with your edits, and see [CONTRIBUTING.md](/CONTRIBUTING.md) for full details on editors, review, credit, and rewards.
+<!-- translation-steps:end -->
 
 GitHub Readme: [README.{lang}.md](/READMEs)
 
